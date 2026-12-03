@@ -32,14 +32,14 @@ export function AuthForm({ lang, next, dict, initial = "login", linkError }: { l
   );
 
   return (
-    <div className="flex flex-col gap-6">
+    <div className="flex flex-col gap-4">
       <div role="tablist" aria-label={a.loginTitle} className="seg w-full">
         {tab("login", a.tabLogin)}
         {tab("signup", a.tabSignup)}
       </div>
 
       {state.info === "checkEmail" ? (
-        <div role="status" className="rounded-[1.25rem] border border-[#bfe5cc] bg-[#e7f5ec] p-5 text-[15px] leading-relaxed">{a.checkEmail}</div>
+        <div role="status" className="rounded-[1.25rem] border border-[#bfe5cc] bg-[#e7f5ec] p-4 text-[15px] leading-[1.55]">{a.checkEmail}</div>
       ) : (
         <form
           key={mode}
@@ -49,7 +49,7 @@ export function AuthForm({ lang, next, dict, initial = "login", linkError }: { l
             const fd = new FormData(e.currentTarget);
             startTransition(() => action(fd));
           }}
-          className="flex flex-col gap-4"
+          className="flex flex-col gap-3"
         >
           {mode === "signup" && (
             <>
@@ -75,7 +75,7 @@ export function AuthForm({ lang, next, dict, initial = "login", linkError }: { l
           {mode === "signup" && (
             <div className="flex items-start gap-2.5">
               <input id="au-consent" name="consent" type="checkbox" required aria-invalid={state.error === "consent" || undefined} className="mt-0.5 size-5 shrink-0" />
-              <label htmlFor="au-consent" className="text-sm leading-relaxed text-muted">
+              <label htmlFor="au-consent" className="text-sm leading-[1.55] text-muted">
                 {a.consent}{" "}
                 <Link href={`/${lang}/terms`} className="font-semibold text-ember underline underline-offset-2">{a.terms}</Link>
                 {" · "}

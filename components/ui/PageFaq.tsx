@@ -36,9 +36,9 @@ export async function PageFaq({
       }
     : null;
   return (
-    <section className="mx-auto w-full max-w-[960px] px-5 pb-9 md:px-8 md:pb-14">
-      <h2 className="font-display text-[1.5rem] font-bold leading-[1.1] tracking-tight md:text-[1.875rem]">{title}</h2>
-      <div className="mt-5">
+    <section className="mx-auto w-full max-w-[960px] px-5 pb-7 md:px-8 md:pb-10">
+      <h2 className="font-display text-[1.5rem] font-bold leading-[1.1] tracking-tight md:text-[1.75rem]">{title}</h2>
+      <div className="mt-4">
         <FaqList items={faqs.map((q) => ({ q: q.question[lang], a: q.answer[lang], sample: q.isSample }))} firstOpen={false} />
       </div>
       {ld && <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(ld)} />}

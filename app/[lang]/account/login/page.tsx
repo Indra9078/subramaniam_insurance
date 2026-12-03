@@ -28,8 +28,8 @@ async function LoginContent({ params, searchParams }: PageProps<"/[lang]/account
     <>
       <main id="main" className="flex flex-1 flex-col">
         <PageHeader lang={lang} dict={dict} crumbs={[{ label: dict.account.loginTitle }]} eyebrow={dict.nav.account} title={dict.account.loginTitle} sub={dict.account.loginSub} />
-        <div className="mx-auto w-full max-w-[520px] px-5 py-8 md:py-12">
-          <div className="rounded-[2rem] border border-line bg-white p-6 shadow-[0_30px_60px_rgba(43,35,80,.12)] md:p-7">
+        <div className="mx-auto w-full max-w-[520px] px-5 py-6 md:py-9">
+          <div className="rounded-[1.75rem] border border-line bg-white p-5 shadow-[0_30px_60px_rgba(43,35,80,.12)] md:p-6">
             <AuthForm lang={lang} next={next} dict={dict} initial={sp.mode === "signup" ? "signup" : "login"} linkError={sp.error === "link"} />
           </div>
         </div>
@@ -41,7 +41,7 @@ async function LoginContent({ params, searchParams }: PageProps<"/[lang]/account
 
 export default function LoginPage(props: PageProps<"/[lang]/account/login">) {
   return (
-    <Suspense fallback={<main id="main" className="flex flex-1 items-center justify-center p-7 text-muted">…</main>}>
+    <Suspense fallback={<main id="main" className="flex flex-1 items-center justify-center p-6 text-muted">…</main>}>
       <LoginContent {...props} />
     </Suspense>
   );

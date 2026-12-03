@@ -18,7 +18,7 @@ export function ProfileForm({ lang, dict, name, phone, email }: { lang: string; 
         const fd = new FormData(e.currentTarget);
         startTransition(() => action(fd));
       }}
-      className="grid gap-4 sm:grid-cols-2"
+      className="grid gap-3 sm:grid-cols-2"
     >
       <div className="flex flex-col gap-1.5">
         <label htmlFor="pf-name" className="text-sm font-semibold">{a.name}</label>

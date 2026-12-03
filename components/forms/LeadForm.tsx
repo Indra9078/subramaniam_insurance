@@ -88,9 +88,9 @@ export function LeadForm(props: Props) {
   if (state.ok && state !== dismissed) {
     const time = (state.time && state.time in f.successTime ? state.time : "any") as keyof typeof f.successTime;
     return (
-      <div role="status" className="flex flex-col gap-4 rounded-[1.5rem] border border-[#bfe5cc] bg-[#e7f5ec] p-6 text-ink md:p-6">
-        <p className="font-display text-2xl font-bold">{f.successTitle}</p>
-        <p className="text-base leading-7">
+      <div role="status" className="flex flex-col gap-3 rounded-[1.5rem] border border-[#bfe5cc] bg-[#e7f5ec] p-5 text-ink md:p-5">
+        <p className="font-display text-[1.3125rem] font-bold">{f.successTitle}</p>
+        <p className="text-base leading-6">
           {f.successTime[time]} {f.successText}
         </p>
         <div className="flex flex-wrap gap-3">
@@ -230,7 +230,7 @@ export function LeadForm(props: Props) {
       <div className="flex items-start gap-2.5">
         <input id={id("consent")} name="consent" type="checkbox" required
           aria-invalid={state.error === "consent" || undefined} className="mt-0.5 size-5 shrink-0" />
-        <label htmlFor={id("consent")} className="text-sm leading-relaxed text-muted">
+        <label htmlFor={id("consent")} className="text-sm leading-[1.55] text-muted">
           {f.consent}{" "}
           <Link href={`/${lang}/privacy`} className="font-semibold text-ember underline underline-offset-2">
             {f.consentLink}

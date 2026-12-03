@@ -28,7 +28,7 @@ export function Navbar({ lang, nav }: NavbarProps) {
 
   return (
     <header className="relative z-20">
-      <div className="mx-auto flex max-w-[1240px] items-center justify-between gap-2 px-3 py-4 sm:gap-3 sm:px-5 sm:py-5 md:px-8">
+      <div className="mx-auto flex max-w-[1240px] items-center justify-between gap-2 px-3 py-3 sm:gap-3 sm:px-5 sm:py-4 md:px-8">
         <Link
           href={`/${lang}`}
           className="min-w-0 font-display text-[15px] font-bold leading-tight text-white sm:text-xl md:text-[22px]"

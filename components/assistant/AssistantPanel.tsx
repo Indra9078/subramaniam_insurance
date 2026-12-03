@@ -190,7 +190,7 @@ export function AssistantPanel({
 
   // ---- Rendering helpers ---------------------------------------------------
   const Bubble = ({ children }: { children: ReactNode }) => (
-    <div className="max-w-[92%] self-start rounded-[18px_18px_18px_6px] bg-white px-4 py-3 text-[15px] leading-relaxed text-ink shadow-[0_2px_10px_rgba(43,35,80,.06)]">
+    <div className="max-w-[92%] self-start rounded-[18px_18px_18px_6px] bg-white px-4 py-3 text-[15px] leading-[1.55] text-ink shadow-[0_2px_10px_rgba(43,35,80,.06)]">
       {children}
     </div>
   );
@@ -301,7 +301,7 @@ export function AssistantPanel({
           body: (
             <>
               <Bubble>{intro}</Bubble>
-              <div className="w-full rounded-[18px] border border-line bg-white p-4">
+              <div className="w-full rounded-[18px] border border-line bg-white p-3.5">
                 {isProduct(node.ctx) ? (
                   <LeadForm kind="product" product={node.ctx} lang={lang} dict={d.form} idPrefix="assistant" source="Assistant" waHref={waLink(d.products[node.ctx].name)} />
                 ) : (
@@ -391,7 +391,7 @@ export function AssistantPanel({
               <Bubble>{c.intro}</Bubble>
               <div data-placeholder className="tag-glow tag-glow-block w-full max-w-[92%] self-start !rounded-[18px] text-[15px]">
                 {[c.cashless, c.reimbursement].map((s) => (
-                  <div key={s.t} className="mb-3">
+                  <div key={s.t} className="mb-2">
                     <strong className="block">{s.t}</strong>
                     <ol className="mt-1 list-decimal pl-5">
                       {s.steps.map((x) => <li key={x}>{x}</li>)}

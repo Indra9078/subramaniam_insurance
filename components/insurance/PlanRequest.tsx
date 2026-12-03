@@ -28,16 +28,16 @@ export async function PlanRequest({ lang, dict, plan }: { lang: "en" | "ta"; dic
   }
   if (!canTrack) {
     return (
-      <div className="flex flex-col gap-4">
+      <div className="flex flex-col gap-3">
         <p className="text-sm leading-6 text-muted">{p.notReady}</p>
         {callback}
       </div>
     );
   }
   return (
-    <div className="flex flex-col gap-5">
-      <div className="flex flex-col gap-3 rounded-[1.25rem] bg-iris-50 p-5">
-        <p className="text-[15px] leading-relaxed">{p.loginPrompt}</p>
+    <div className="flex flex-col gap-4">
+      <div className="flex flex-col gap-3 rounded-[1.25rem] bg-iris-50 p-4">
+        <p className="text-[15px] leading-[1.55]">{p.loginPrompt}</p>
         <Link
           href={`/${lang}/account/login?next=${encodeURIComponent(`/${lang}/insurance/plans/${plan.slug}`)}`}
           className="btn-sheen inline-flex min-h-12 items-center justify-center rounded-full px-6 font-semibold text-white"

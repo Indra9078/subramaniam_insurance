@@ -37,17 +37,17 @@ async function EditListing({ params, searchParams }: PageProps<"/[lang]/account/
           eyebrow={dict.account.listingStatus[data.status as keyof typeof dict.account.listingStatus] ?? data.status}
           title={pick("title") || f.editTitle}
         />
-        <div className="mx-auto flex w-full max-w-[760px] flex-col gap-5 px-5 py-8 md:px-8 md:py-12">
+        <div className="mx-auto flex w-full max-w-[760px] flex-col gap-4 px-5 py-6 md:px-8 md:py-9">
           {(sp.created || sp.saved) && (
-            <p role="status" className="rounded-[12px] bg-[#e1f4e8] p-4 text-sm font-semibold text-[#1f7a46]">{sp.created ? f.created : dict.account.saved}</p>
+            <p role="status" className="rounded-[12px] bg-[#e1f4e8] p-3.5 text-sm font-semibold text-[#1f7a46]">{sp.created ? f.created : dict.account.saved}</p>
           )}
           {data.review_note && (
-            <p className="rounded-[12px] bg-[#ffe3e0] p-4 text-sm"><strong>{dict.account.reviewNote}:</strong> {data.review_note}</p>
+            <p className="rounded-[12px] bg-[#ffe3e0] p-3.5 text-sm"><strong>{dict.account.reviewNote}:</strong> {data.review_note}</p>
           )}
           {editable ? (
             <>
               <UserPhotos listingId={id} photos={photos} dict={dict} />
-              <div className="rounded-[1.75rem] border border-line bg-white p-6 md:p-7">
+              <div className="rounded-[1.5rem] border border-line bg-white p-5 md:p-6">
                 <UserListingForm
                   lang={lang}
                   dict={dict}
@@ -56,7 +56,7 @@ async function EditListing({ params, searchParams }: PageProps<"/[lang]/account/
               </div>
             </>
           ) : (
-            <p className="rounded-[1.25rem] border border-line bg-white p-6 text-muted">{dict.account.lockedNote}</p>
+            <p className="rounded-[1.25rem] border border-line bg-white p-5 text-muted">{dict.account.lockedNote}</p>
           )}
           <Link href={`/${lang}/account`} className="inline-flex min-h-11 items-center font-semibold text-ember underline-offset-4 hover:underline">← {f.back}</Link>
         </div>
@@ -68,7 +68,7 @@ async function EditListing({ params, searchParams }: PageProps<"/[lang]/account/
 
 export default function EditListingPage(props: PageProps<"/[lang]/account/listings/[id]">) {
   return (
-    <Suspense fallback={<main id="main" className="flex flex-1 items-center justify-center p-7 text-muted">…</main>}>
+    <Suspense fallback={<main id="main" className="flex flex-1 items-center justify-center p-6 text-muted">…</main>}>
       <EditListing {...props} />
     </Suspense>
   );

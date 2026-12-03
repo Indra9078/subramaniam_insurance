@@ -60,28 +60,28 @@ async function Dashboard({ params }: Pick<PageProps<"/[lang]/account">, "params"
           </form>
         </PageHeader>
 
-        <div className="mx-auto flex w-full max-w-[1000px] flex-col gap-6 px-5 py-8 md:px-8 md:py-12">
-          <section className="flex flex-col gap-5 rounded-[1.75rem] border border-line bg-white p-6 md:p-6">
-            <h2 className="font-display text-2xl font-bold">{a.detailsTitle}</h2>
+        <div className="mx-auto flex w-full max-w-[1000px] flex-col gap-4 px-5 py-6 md:px-8 md:py-9">
+          <section className="flex flex-col gap-4 rounded-[1.5rem] border border-line bg-white p-5 md:p-5">
+            <h2 className="font-display text-[1.3125rem] font-bold">{a.detailsTitle}</h2>
             <ProfileForm lang={lang} dict={dict} name={profile.full_name} phone={profile.phone} email={profile.email || user.email} />
           </section>
 
-          <section className="flex flex-col gap-5">
+          <section className="flex flex-col gap-4">
             <div className="flex flex-wrap items-center justify-between gap-3">
-              <h2 className="font-display text-2xl font-bold">{a.requestsTitle}</h2>
+              <h2 className="font-display text-[1.3125rem] font-bold">{a.requestsTitle}</h2>
               <Link href={`/${lang}/insurance#plans`} className="inline-flex min-h-11 items-center rounded-full border border-line bg-white px-5 text-sm font-semibold hover:border-ink">{a.browse}</Link>
             </div>
             {reqs.error ? (
-              <p className="rounded-[1.25rem] border border-dashed border-line bg-white p-6 text-muted">{a.errors.generic}</p>
+              <p className="rounded-[1.25rem] border border-dashed border-line bg-white p-5 text-muted">{a.errors.generic}</p>
             ) : reqs.data.length === 0 ? (
-              <p className="rounded-[1.25rem] border border-dashed border-line bg-white p-6 text-muted">{a.noRequests}</p>
+              <p className="rounded-[1.25rem] border border-dashed border-line bg-white p-5 text-muted">{a.noRequests}</p>
             ) : (
               <ul className="flex flex-col gap-3">
                 {reqs.data.map((r) => {
                   const plan = r.plan as { slug: string } | { slug: string }[] | null;
                   const slug = Array.isArray(plan) ? plan[0]?.slug : plan?.slug;
                   return (
-                    <li key={r.id} className="flex flex-col gap-2 rounded-[1.25rem] border border-line bg-white p-5">
+                    <li key={r.id} className="flex flex-col gap-2 rounded-[1.25rem] border border-line bg-white p-4">
                       <div className="flex flex-wrap items-center justify-between gap-2">
                         <span className="font-semibold">
                           {slug ? <Link href={`/${lang}/insurance/plans/${slug}`} className="underline-offset-4 hover:underline">{r.product_name}</Link> : r.product_name}
@@ -100,15 +100,15 @@ async function Dashboard({ params }: Pick<PageProps<"/[lang]/account">, "params"
             )}
           </section>
 
-          <section className="flex flex-col gap-5">
+          <section className="flex flex-col gap-4">
             <div className="flex flex-wrap items-center justify-between gap-3">
-              <h2 className="font-display text-2xl font-bold">{a.listingsTitle}</h2>
+              <h2 className="font-display text-[1.3125rem] font-bold">{a.listingsTitle}</h2>
               <Link href={`/${lang}/account/listings/new`} className="btn-sheen inline-flex min-h-12 items-center rounded-full px-6 font-semibold text-white">+ {a.list}</Link>
             </div>
             {lists.error ? (
-              <p className="rounded-[1.25rem] border border-dashed border-line bg-white p-6 text-muted">{a.errors.generic}</p>
+              <p className="rounded-[1.25rem] border border-dashed border-line bg-white p-5 text-muted">{a.errors.generic}</p>
             ) : lists.data.length === 0 ? (
-              <p className="rounded-[1.25rem] border border-dashed border-line bg-white p-6 text-muted">{a.noListings}</p>
+              <p className="rounded-[1.25rem] border border-dashed border-line bg-white p-5 text-muted">{a.noListings}</p>
             ) : (
               <ul className="flex flex-col gap-3">
                 {lists.data.map((l) => {
@@ -117,7 +117,7 @@ async function Dashboard({ params }: Pick<PageProps<"/[lang]/account">, "params"
                   const photos = (l.listing_photos as { count: number }[])[0]?.count ?? 0;
                   const editable = l.status === "pending" || l.status === "rejected";
                   return (
-                    <li key={l.id} className="flex flex-col gap-3 rounded-[1.25rem] border border-line bg-white p-5">
+                    <li key={l.id} className="flex flex-col gap-3 rounded-[1.25rem] border border-line bg-white p-4">
                       <div className="flex flex-wrap items-center justify-between gap-2">
                         <span className="font-semibold">{title}</span>
                         <Chip kind={l.status}>{a.listingStatus[l.status as keyof typeof a.listingStatus] ?? l.status}</Chip>
@@ -153,7 +153,7 @@ const fillName = (t: string, name: string) => t.replace("{name}", name);
 
 export default function AccountPage(props: PageProps<"/[lang]/account">) {
   return (
-    <Suspense fallback={<main id="main" className="flex flex-1 items-center justify-center p-7 text-muted">…</main>}>
+    <Suspense fallback={<main id="main" className="flex flex-1 items-center justify-center p-6 text-muted">…</main>}>
       <Dashboard params={props.params} />
     </Suspense>
   );

@@ -53,7 +53,7 @@ export default async function PlanPage({ params }: PageProps<"/[lang]/insurance/
               <Button href={`/${lang}/insurance#plans`} variant="light">{p.back}</Button>
             </div>
           </PageHeader>
-          <div className="flex-1 pt-9 md:pt-14">
+          <div className="flex-1 pt-7 md:pt-10">
             <CtaBand lang={lang} dict={dict} />
           </div>
         </main>
@@ -83,9 +83,9 @@ export default async function PlanPage({ params }: PageProps<"/[lang]/insurance/
             </div>
           )}
         </PageHeader>
-        <div className="mx-auto grid w-full max-w-[1240px] gap-6 px-5 py-8 md:px-8 md:py-14 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] lg:gap-8">
-          <div className="flex min-w-0 flex-col gap-6">
-            <div className="relative h-56 overflow-hidden rounded-[1.75rem] md:h-80">
+        <div className="mx-auto grid w-full max-w-[1240px] gap-4 px-5 py-6 md:px-8 md:py-10 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] lg:gap-6">
+          <div className="flex min-w-0 flex-col gap-4">
+            <div className="relative h-56 overflow-hidden rounded-[1.5rem] md:h-80">
               {plan.image ? (
                 <Image src={plan.image} alt={name} fill priority sizes="(min-width: 1024px) 700px, 100vw" className="object-cover" />
               ) : (
@@ -93,19 +93,19 @@ export default async function PlanPage({ params }: PageProps<"/[lang]/insurance/
               )}
             </div>
             {plan.description[lang] && (
-              <section className="flex flex-col gap-4">
-                <h2 className="font-display text-2xl font-bold md:text-2xl">{p.about}</h2>
-                <p className="whitespace-pre-line text-base leading-7 text-muted md:text-[1.0625rem]">
+              <section className="flex flex-col gap-3">
+                <h2 className="font-display text-[1.3125rem] font-bold md:text-[1.3125rem]">{p.about}</h2>
+                <p className="whitespace-pre-line text-base leading-6 text-muted md:text-base">
                   {val(plan.description[lang])}
                 </p>
               </section>
             )}
             {plan.features[lang].length > 0 && (
-              <section className="flex flex-col gap-4">
-                <h2 className="font-display text-2xl font-bold md:text-2xl">{p.features}</h2>
+              <section className="flex flex-col gap-3">
+                <h2 className="font-display text-[1.3125rem] font-bold md:text-[1.3125rem]">{p.features}</h2>
                 <ul className="grid gap-3 sm:grid-cols-2">
                   {plan.features[lang].map((f) => (
-                    <li key={f} className="flex gap-3 rounded-2xl border border-line bg-white p-4 text-[15px]">
+                    <li key={f} className="flex gap-3 rounded-2xl border border-line bg-white p-3.5 text-[15px]">
                       <span aria-hidden="true" className="mt-2 size-2 shrink-0 rounded-full bg-ember" />
                       {val(f)}
                     </li>
@@ -119,10 +119,10 @@ export default async function PlanPage({ params }: PageProps<"/[lang]/insurance/
             </Link>
           </div>
 
-          <aside id="request" className="flex min-w-0 scroll-mt-4 flex-col gap-5 lg:sticky lg:top-6 lg:self-start">
-            <div className="flex flex-col gap-4 rounded-[1.75rem] border border-line bg-white p-6 shadow-[0_20px_50px_rgba(43,35,80,.1)] md:p-6">
-              <h2 className="font-display text-2xl font-bold">{p.requestTitle}</h2>
-              <p className="text-[15px] leading-relaxed text-muted">{p.requestSub}</p>
+          <aside id="request" className="flex min-w-0 scroll-mt-4 flex-col gap-4 lg:sticky lg:top-6 lg:self-start">
+            <div className="flex flex-col gap-3 rounded-[1.5rem] border border-line bg-white p-5 shadow-[0_20px_50px_rgba(43,35,80,.1)] md:p-5">
+              <h2 className="font-display text-[1.3125rem] font-bold">{p.requestTitle}</h2>
+              <p className="text-[15px] leading-[1.55] text-muted">{p.requestSub}</p>
               <Suspense fallback={<p className="text-sm text-muted">…</p>}>
                 <PlanRequest lang={lang} dict={dict} plan={plan} />
               </Suspense>

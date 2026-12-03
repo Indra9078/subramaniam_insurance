@@ -61,9 +61,9 @@ export function UserPhotos({ listingId, photos, dict }: { listingId: string; pho
   }
 
   return (
-    <section className="flex flex-col gap-4 rounded-[1.5rem] border border-line bg-white p-5 md:p-6">
+    <section className="flex flex-col gap-3 rounded-[1.5rem] border border-line bg-white p-4 md:p-5">
       <div className="flex flex-wrap items-center justify-between gap-3">
-        <h2 className="font-display text-xl font-bold">{f.photosTitle}</h2>
+        <h2 className="font-display text-lg font-bold">{f.photosTitle}</h2>
         {photos.length < 10 && (
           <label className="btn-sheen inline-flex min-h-12 cursor-pointer items-center rounded-full px-6 font-semibold text-white has-[:disabled]:opacity-60">
             {busy ? f.adding : f.add}
@@ -74,7 +74,7 @@ export function UserPhotos({ listingId, photos, dict }: { listingId: string; pho
       <p className="text-xs text-muted">{f.photoHint}</p>
       {status && <p aria-live="polite" className="text-sm font-semibold text-ember">{status}</p>}
       {photos.length === 0 ? (
-        <p className="rounded-[12px] border border-dashed border-line p-6 text-center text-sm text-muted">{f.noPhotos}</p>
+        <p className="rounded-[12px] border border-dashed border-line p-5 text-center text-sm text-muted">{f.noPhotos}</p>
       ) : (
         <ul className="grid grid-cols-2 gap-3 md:grid-cols-4">
           {photos.map((p, i) => (

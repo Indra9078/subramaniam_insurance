@@ -16,24 +16,24 @@ export function Listings({
   const l = dict.listings;
   const shown = listings.filter((x) => x.status === "published").slice(0, 3);
   return (
-    <section className="mx-auto w-full max-w-[1240px] px-5 py-8 md:px-8 md:py-16">
-      <h2 className="font-display text-[1.625rem] font-bold leading-[1.1] tracking-tight md:text-4xl">
+    <section className="mx-auto w-full max-w-[1240px] px-5 py-6 md:px-8 md:py-12">
+      <h2 className="font-display text-[1.5rem] font-bold leading-[1.1] tracking-tight md:text-[1.875rem]">
         {l.title}
       </h2>
       {shown.length > 0 ? (
-        <div className="mt-7 grid gap-6 sm:grid-cols-2 lg:grid-cols-3 md:mt-11">
+        <div className="mt-7 grid gap-4 sm:grid-cols-2 lg:grid-cols-3 md:mt-11">
           {shown.map((item, i) => (
             <ListingCard key={item.id} lang={lang} listing={item} labels={dict.realEstate} index={i} />
           ))}
         </div>
       ) : (
-        <p className="mt-6 rounded-[1.5rem] border border-dashed border-line bg-white p-6 text-muted">
+        <p className="mt-5 rounded-[1.5rem] border border-dashed border-line bg-white p-5 text-muted">
           {dict.realEstate.noListings}
         </p>
       )}
       <Link
         href={`/${lang}/real-estate`}
-        className="mt-6 inline-flex min-h-11 items-center font-semibold text-ember underline-offset-4 hover:underline"
+        className="mt-5 inline-flex min-h-11 items-center font-semibold text-ember underline-offset-4 hover:underline"
       >
         {l.viewAll} →
       </Link>

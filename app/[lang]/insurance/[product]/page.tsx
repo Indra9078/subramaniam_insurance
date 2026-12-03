@@ -31,11 +31,11 @@ export async function generateMetadata({
 
 function ListCard({ title, items, className }: { title: string; items: string[]; className: string }) {
   return (
-    <div className={`flex flex-col gap-4 rounded-[1.75rem] p-5 md:p-6 ${className}`}>
-      <h2 className="font-display text-xl font-bold md:text-2xl">{title}</h2>
+    <div className={`flex flex-col gap-3 rounded-[1.5rem] p-4 md:p-5 ${className}`}>
+      <h2 className="font-display text-lg font-bold md:text-[1.3125rem]">{title}</h2>
       <ul className="flex flex-col gap-2.5">
         {items.map((item) => (
-          <li key={item} className="flex gap-3 text-[15px] leading-relaxed md:text-base">
+          <li key={item} className="flex gap-3 text-[15px] leading-[1.55] md:text-base">
             <span aria-hidden="true" className="mt-2 size-2 shrink-0 rounded-full bg-ember" />
             <span>{item}</span>
           </li>
@@ -85,17 +85,17 @@ export default async function ProductPage({ params }: PageProps<"/[lang]/insuran
 
       <div className="flex-1">
         {plans.length > 0 && (
-          <section id="plans" className="mx-auto w-full max-w-[1240px] scroll-mt-4 px-5 pt-9 md:px-8 md:pt-14">
-            <h2 className="font-display text-[1.5rem] font-bold leading-[1.1] tracking-tight md:text-[1.875rem]">
+          <section id="plans" className="mx-auto w-full max-w-[1240px] scroll-mt-4 px-5 pt-7 md:px-8 md:pt-10">
+            <h2 className="font-display text-[1.5rem] font-bold leading-[1.1] tracking-tight md:text-[1.75rem]">
               {dict.plans.categoryTitle} ({plans.length})
             </h2>
             <p className="mt-3 max-w-2xl text-muted">{dict.plans.categorySub}</p>
-            <div className="mt-5">
+            <div className="mt-4">
               <PlanBrowser lang={lang} plans={plans} dict={dict} lockCategory={product} />
             </div>
           </section>
         )}
-        <section className="mx-auto grid w-full max-w-[1240px] gap-5 px-5 py-9 md:px-8 md:py-14 lg:grid-cols-3">
+        <section className="mx-auto grid w-full max-w-[1240px] gap-4 px-5 py-7 md:px-8 md:py-10 lg:grid-cols-3">
           <ListCard title={l.covers} items={p.covers} className={productAccent[product]} />
           <ListCard title={l.suits} items={p.suits} className="border border-line bg-white" />
           <ListCard title={l.documents} items={p.documents} className="border border-line bg-white" />
@@ -103,22 +103,22 @@ export default async function ProductPage({ params }: PageProps<"/[lang]/insuran
         </section>
 
         {faqs.length > 0 && (
-          <section className="mx-auto w-full max-w-[960px] px-5 pb-9 md:px-8 md:pb-14">
-            <h2 className="font-display text-[1.5rem] font-bold leading-[1.1] tracking-tight md:text-[1.875rem]">
+          <section className="mx-auto w-full max-w-[960px] px-5 pb-7 md:px-8 md:pb-10">
+            <h2 className="font-display text-[1.5rem] font-bold leading-[1.1] tracking-tight md:text-[1.75rem]">
               {l.faq}
             </h2>
-            <div className="mt-5">
+            <div className="mt-4">
               <FaqList items={faqs} />
             </div>
           </section>
         )}
 
-        <section id="enquire" className="mx-auto w-full max-w-[1240px] scroll-mt-4 px-5 pb-9 md:px-8 md:pb-14">
-          <div className="relative grid gap-5 overflow-hidden rounded-[2rem] bg-gradient-to-br from-iris-800 to-iris-950 p-6 text-iris-50 md:p-8 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:gap-8">
+        <section id="enquire" className="mx-auto w-full max-w-[1240px] scroll-mt-4 px-5 pb-7 md:px-8 md:pb-10">
+          <div className="relative grid gap-4 overflow-hidden rounded-[1.75rem] bg-gradient-to-br from-iris-800 to-iris-950 p-5 text-iris-50 md:p-7 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:gap-6">
             <div className="pointer-events-none absolute -bottom-24 -left-16 size-80 animate-drift rounded-full bg-[radial-gradient(circle,rgba(242,96,43,.3),transparent_70%)]" />
-            <div className="relative flex flex-col gap-4">
-              <h2 className="font-display text-[1.5rem] font-bold leading-tight md:text-[1.875rem]">{pf.title}</h2>
-              <p className="text-base leading-7 text-iris-100">{pf.sub}</p>
+            <div className="relative flex flex-col gap-3">
+              <h2 className="font-display text-[1.5rem] font-bold leading-tight md:text-[1.75rem]">{pf.title}</h2>
+              <p className="text-base leading-6 text-iris-100">{pf.sub}</p>
               <p className="text-sm text-iris-200">
                 {dict.hero.phone}{" "}
                 <a href={site.phoneHref} className="font-semibold text-white underline-offset-4 hover:underline">
@@ -130,15 +130,15 @@ export default async function ProductPage({ params }: PageProps<"/[lang]/insuran
                 <Button href={wa} variant="outlineLight">{dict.cta.whatsapp}</Button>
               </div>
             </div>
-            <div className="relative min-w-0 rounded-[1.5rem] bg-white p-5 text-ink md:p-6">
+            <div className="relative min-w-0 rounded-[1.5rem] bg-white p-4 text-ink md:p-5">
               <LeadForm kind="product" product={product} lang={lang} dict={dict} waHref={wa} />
             </div>
           </div>
         </section>
 
-        <section className="mx-auto w-full max-w-[1240px] px-5 pb-10 md:px-8 md:pb-16">
-          <h2 className="font-display text-2xl font-bold md:text-2xl">{l.others}</h2>
-          <ul className="mt-6 flex flex-wrap gap-3">
+        <section className="mx-auto w-full max-w-[1240px] px-5 pb-7 md:px-8 md:pb-12">
+          <h2 className="font-display text-[1.3125rem] font-bold md:text-[1.3125rem]">{l.others}</h2>
+          <ul className="mt-5 flex flex-wrap gap-3">
             {productSlugs
               .filter((s) => s !== product)
               .map((s) => (

@@ -19,7 +19,7 @@ export function ListingCard({
   const title = listing.title[lang];
   const photo = listing.photos[0];
   return (
-    <article className="group relative flex flex-col overflow-hidden rounded-[1.75rem] border border-line bg-white transition-transform duration-300 hover:-translate-y-2">
+    <article className="group relative flex flex-col overflow-hidden rounded-[1.5rem] border border-line bg-white transition-transform duration-300 hover:-translate-y-2">
       <div
         className={`relative flex h-32 items-center justify-center bg-gradient-to-br sm:h-44 md:h-48 ${listingCovers[index % listingCovers.length]}`}
       >
@@ -43,8 +43,8 @@ export function ListingCard({
           </span>
         )}
       </div>
-      <div className="flex flex-1 flex-col gap-2.5 p-6">
-        <h3 className="font-display text-xl font-bold md:text-[22px]">
+      <div className="flex flex-1 flex-col gap-2.5 p-5">
+        <h3 className="font-display text-lg font-bold md:text-[22px]">
           <Link
             href={`/${lang}/real-estate/${listing.slug}`}
             className="after:absolute after:inset-0 after:content-['']"

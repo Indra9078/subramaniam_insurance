@@ -27,8 +27,8 @@ export function PlanRequestForm({
 
   if (state.ok) {
     return (
-      <div role="status" className="flex flex-col gap-3 rounded-[1.25rem] border border-[#bfe5cc] bg-[#e7f5ec] p-5 text-ink">
-        <p className="font-display text-xl font-bold">{p.sent}</p>
+      <div role="status" className="flex flex-col gap-3 rounded-[1.25rem] border border-[#bfe5cc] bg-[#e7f5ec] p-4 text-ink">
+        <p className="font-display text-lg font-bold">{p.sent}</p>
         <Link href={`/${lang}/account`} className="font-semibold text-ember underline underline-offset-4">
           {p.track} →
         </Link>
@@ -43,7 +43,7 @@ export function PlanRequestForm({
         const fd = new FormData(e.currentTarget);
         startTransition(() => action(fd));
       }}
-      className="flex flex-col gap-4"
+      className="flex flex-col gap-3"
     >
       <div className="flex flex-col gap-1.5">
         <label htmlFor="rq-phone" className="text-sm font-semibold">{p.phone}</label>
@@ -66,7 +66,7 @@ export function PlanRequestForm({
       </div>
       <div className="flex items-start gap-2.5">
         <input id="rq-consent" name="consent" type="checkbox" required aria-invalid={state.error === "consent" || undefined} className="mt-0.5 size-5 shrink-0" />
-        <label htmlFor="rq-consent" className="text-sm leading-relaxed text-muted">
+        <label htmlFor="rq-consent" className="text-sm leading-[1.55] text-muted">
           {p.consent}{" "}
           <Link href={`/${lang}/privacy`} className="font-semibold text-ember underline underline-offset-2">{p.privacy}</Link>
         </label>

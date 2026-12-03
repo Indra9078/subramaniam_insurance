@@ -17,16 +17,16 @@ export function Faq({ lang, title, empty, faqs }: FaqProps) {
   return (
     <section
       id="faq"
-      className="mx-auto w-full max-w-[960px] scroll-mt-4 px-5 py-8 md:px-8 md:py-14"
+      className="mx-auto w-full max-w-[960px] scroll-mt-4 px-5 py-6 md:px-8 md:py-10"
     >
-      <h2 className="font-display text-[1.625rem] font-bold leading-[1.1] tracking-tight md:text-4xl">
+      <h2 className="font-display text-[1.5rem] font-bold leading-[1.1] tracking-tight md:text-[1.875rem]">
         {title}
       </h2>
-      <div className="mt-6 md:mt-9">
+      <div className="mt-5 md:mt-9">
         {items.length > 0 ? (
           <FaqList items={items} />
         ) : (
-          <p className="rounded-[22px] border border-dashed border-line bg-white p-6 text-muted">{empty}</p>
+          <p className="rounded-[22px] border border-dashed border-line bg-white p-5 text-muted">{empty}</p>
         )}
       </div>
     </section>

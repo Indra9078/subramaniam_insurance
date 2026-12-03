@@ -32,7 +32,7 @@ export function FaqList({
                 aria-expanded={isOpen}
                 aria-controls={panelId}
                 onClick={() => setOpen(isOpen ? null : i)}
-                className="flex min-h-[68px] w-full items-center justify-between gap-4 px-6 py-3 text-left text-base font-semibold md:px-7 md:text-[1.0625rem]"
+                className="flex min-h-[68px] w-full items-center justify-between gap-3 px-6 py-3 text-left text-base font-semibold md:px-7 md:text-base"
               >
                 <span>{item.q}</span>
                 <span
@@ -48,7 +48,7 @@ export function FaqList({
                 {item.sample ? (
                   <PlaceholderTag block>{item.a}</PlaceholderTag>
                 ) : (
-                  <p className="whitespace-pre-line text-base leading-7 text-muted">{item.a}</p>
+                  <p className="whitespace-pre-line text-base leading-6 text-muted">{item.a}</p>
                 )}
               </div>
             )}

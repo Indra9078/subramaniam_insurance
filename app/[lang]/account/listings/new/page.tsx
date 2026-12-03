@@ -32,11 +32,11 @@ async function NewListing({ params }: Pick<PageProps<"/[lang]/account/listings/n
           title={f.newTitle}
           sub={f.intro}
         />
-        <div className="mx-auto w-full max-w-[760px] px-5 py-8 md:px-8 md:py-12">
-          <div className="rounded-[1.75rem] border border-line bg-white p-6 md:p-7">
+        <div className="mx-auto w-full max-w-[760px] px-5 py-6 md:px-8 md:py-9">
+          <div className="rounded-[1.5rem] border border-line bg-white p-5 md:p-6">
             <UserListingForm lang={lang} dict={dict} />
           </div>
-          <Link href={`/${lang}/account`} className="mt-6 inline-flex min-h-11 items-center font-semibold text-ember underline-offset-4 hover:underline">← {f.back}</Link>
+          <Link href={`/${lang}/account`} className="mt-5 inline-flex min-h-11 items-center font-semibold text-ember underline-offset-4 hover:underline">← {f.back}</Link>
         </div>
       </main>
       <Footer lang={lang} dict={dict} />
@@ -46,7 +46,7 @@ async function NewListing({ params }: Pick<PageProps<"/[lang]/account/listings/n
 
 export default function NewListingPage(props: PageProps<"/[lang]/account/listings/new">) {
   return (
-    <Suspense fallback={<main id="main" className="flex flex-1 items-center justify-center p-7 text-muted">…</main>}>
+    <Suspense fallback={<main id="main" className="flex flex-1 items-center justify-center p-6 text-muted">…</main>}>
       <NewListing params={props.params} />
     </Suspense>
   );

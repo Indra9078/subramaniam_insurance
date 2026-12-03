@@ -46,14 +46,14 @@ export default async function ContactPage({ params }: PageProps<"/[lang]/contact
         bgTone="warm"
       />
       <div className="flex-1">
-        <section className="mx-auto w-full max-w-[1240px] px-5 pt-9 md:px-8 md:pt-14">
-          <h2 className="font-display text-[1.5rem] font-bold leading-tight tracking-tight md:text-[1.875rem]">
+        <section className="mx-auto w-full max-w-[1240px] px-5 pt-7 md:px-8 md:pt-10">
+          <h2 className="font-display text-[1.5rem] font-bold leading-tight tracking-tight md:text-[1.75rem]">
             {cp.channelsTitle}
           </h2>
-          <ul className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          <ul className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
             {channels.map((ch) => (
-              <li key={ch.t} className={`relative flex flex-col gap-2 rounded-[1.75rem] p-6 transition-transform duration-300 hover:-translate-y-2 ${ch.cls}`}>
-                <h3 className="font-display text-xl font-bold">
+              <li key={ch.t} className={`relative flex flex-col gap-2 rounded-[1.5rem] p-5 transition-transform duration-300 hover:-translate-y-2 ${ch.cls}`}>
+                <h3 className="font-display text-lg font-bold">
                   {ch.href ? (
                     <a href={ch.href} className="after:absolute after:inset-0 after:content-['']">
                       {ch.t}
@@ -77,12 +77,12 @@ export default async function ContactPage({ params }: PageProps<"/[lang]/contact
 
         <Contact lang={lang} dict={dict} />
 
-        <section className="mx-auto w-full max-w-[1240px] px-5 pb-10 md:px-8 md:pb-16">
-          <h2 className="font-display text-[1.5rem] font-bold leading-tight tracking-tight md:text-[1.875rem]">
+        <section className="mx-auto w-full max-w-[1240px] px-5 pb-7 md:px-8 md:pb-12">
+          <h2 className="font-display text-[1.5rem] font-bold leading-tight tracking-tight md:text-[1.75rem]">
             {cp.mapTitle}
           </h2>
-          <div className="mt-5 grid gap-5 lg:grid-cols-[1fr_340px]">
-            <div className="h-72 overflow-hidden rounded-[2rem] border border-white/70 shadow-[0_14px_36px_rgba(60,40,120,.12)] md:h-96">
+          <div className="mt-4 grid gap-4 lg:grid-cols-[1fr_340px]">
+            <div className="h-72 overflow-hidden rounded-[1.75rem] border border-white/70 shadow-[0_14px_36px_rgba(60,40,120,.12)] md:h-96">
               <iframe
                 title={cp.mapFrame}
                 src={site.mapsEmbed}
@@ -91,8 +91,8 @@ export default async function ContactPage({ params }: PageProps<"/[lang]/contact
                 className="size-full border-0"
               />
             </div>
-            <div className="flex flex-col gap-4 rounded-[1.75rem] border border-line bg-white p-6">
-              <h3 className="font-display text-xl font-bold">{cp.hoursTitle}</h3>
+            <div className="flex flex-col gap-3 rounded-[1.5rem] border border-line bg-white p-5">
+              <h3 className="font-display text-lg font-bold">{cp.hoursTitle}</h3>
               <dl className="flex flex-col gap-2 text-[15px]">
                 {cp.days.map(([day, time]) => (
                   <div key={day} className="flex justify-between gap-3">

@@ -25,14 +25,14 @@ export function LegalPage({
         title={doc.title}
       />
       <div className="flex-1">
-        <article className="mx-auto flex w-full max-w-[820px] flex-col gap-6 px-5 py-9 md:px-8 md:py-14">
+        <article className="mx-auto flex w-full max-w-[820px] flex-col gap-4 px-5 py-7 md:px-8 md:py-10">
           <PlaceholderTag block>{l.draftNote}</PlaceholderTag>
           {doc.sections.map((s, i) => (
             <section key={s.h} className="flex flex-col gap-3">
-              <h2 className="font-display text-xl font-bold md:text-2xl">
+              <h2 className="font-display text-lg font-bold md:text-[1.3125rem]">
                 {i + 1}. {s.h}
               </h2>
-              <p className="text-base leading-7 text-muted">{s.p}</p>
+              <p className="text-base leading-6 text-muted">{s.p}</p>
             </section>
           ))}
         </article>

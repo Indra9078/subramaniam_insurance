@@ -61,7 +61,7 @@ export default async function ContactPage({ params }: PageProps<"/[lang]/contact
                   )}
                 </h3>
                 <p className="text-[15px] text-muted">{ch.d}</p>
-                <p className="mt-1 break-all text-sm">
+                <p className="mt-1 break-words text-sm">
                   {ch.ph ? (
                     <PlaceholderTag className="!rounded-xl">{ch.v}</PlaceholderTag>
                   ) : (

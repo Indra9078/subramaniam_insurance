@@ -699,3 +699,22 @@ li.rounded-full.bg-paper:not(#_) { background: rgba(255, 255, 255, 0.6); }
 [class*="bg-[#e7f5ec]"]:not(#_) { --tint-a: rgba(214, 242, 226, 0.82); --tint-b: rgba(236, 249, 242, 0.55); --tint-shadow: rgba(31, 122, 70, 0.14); }
 [class*="bg-[#fff3cf]"]:not(#_) { --tint-a: rgba(255, 238, 190, 0.84); --tint-b: rgba(255, 247, 224, 0.55); --tint-shadow: rgba(160, 120, 0, 0.14); }
 .bg-iris-100:not(#_) { --tint-a: rgba(222, 217, 255, 0.82); --tint-b: rgba(240, 238, 255, 0.55); --tint-shadow: rgba(98, 80, 214, 0.16); }
+
+/* Wrapping: never split inside a word; balance headings and avoid one-word last lines */
+:where(p, li, dd, dt, h1, h2, h3, h4, a, span, label, summary, blockquote) { overflow-wrap: break-word; hyphens: manual; }
+:where(h1, h2, h3, h4) { text-wrap: balance; }
+:where(p, li, dd, blockquote) { text-wrap: pretty; }
+
+/* Tamil words are long: on phones shrink the biggest type so a word never has to be cut */
+@media (max-width: 480px) {
+  html[lang="ta"] h1:not(#_) { font-size: clamp(1.3rem, 6vw, 1.95rem); line-height: 1.2; }
+  html[lang="ta"] h2:not(#_) { font-size: clamp(1.15rem, 5.4vw, 1.6rem); line-height: 1.25; }
+  html[lang="ta"] h3:not(#_) { font-size: clamp(1.1rem, 5vw, 1.35rem); }
+  html[lang="ta"] [class*="text-[11px]"]:not(#_) { font-size: 10px; }
+  html[lang="ta"] li.min-w-\[140px\] .text-sm:not(#_) { font-size: 12.5px; }
+}
+@media (max-width: 380px) {
+  header a.min-w-0:not(#_) { font-size: 11px; }
+}
+html[lang="ta"] h3.text-xl:not(#_) { font-size: 1.1rem; }
+@media (max-width: 340px) { html[lang="ta"] [class*="text-[11px]"]:not(#_) { font-size: 9.5px; } }

@@ -132,7 +132,7 @@
     "office": "Office",
     "address": "Opp. Kanna Tiles Mart, near Indian Oil petrol bunk, Mettupalayam Main Road.",
     "hours": "Hours",
-    "hoursValue": "Mon–Sat 9 AM–6 PM · Sun 10 AM–5 PM",
+    "hoursValue": "Mon⁠–⁠Sat 9 AM⁠–⁠6 PM · Sun 10 AM⁠–⁠5 PM",
     "mapOpen": "Open in Google Maps",
     "form": {
       "name": "Your name",
@@ -469,7 +469,7 @@
     "mapTitle": "Find the office",
     "mapFrame": "Map showing the office location",
     "hoursTitle": "Working hours",
-    "days": [["Monday","9 AM–6 PM"],["Tuesday","9 AM–6 PM"],["Wednesday","9 AM–6 PM"],["Thursday","9 AM–6 PM"],["Friday","9 AM–6 PM"],["Saturday","9 AM–6 PM"],["Sunday","10 AM–5 PM"]]
+    "days": [["Monday","9 AM⁠–⁠6 PM"],["Tuesday","9 AM⁠–⁠6 PM"],["Wednesday","9 AM⁠–⁠6 PM"],["Thursday","9 AM⁠–⁠6 PM"],["Friday","9 AM⁠–⁠6 PM"],["Saturday","9 AM⁠–⁠6 PM"],["Sunday","10 AM⁠–⁠5 PM"]]
   },
   "legal": {
     "updated": "Last updated",

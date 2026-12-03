@@ -10,21 +10,20 @@ import type { Dictionary } from "@/app/[lang]/dictionaries";
 export function Hero({ lang, dict }: { lang: string; dict: Dictionary }) {
   const { hero } = dict;
   return (
-    <div className="relative overflow-hidden bg-gradient-to-br from-iris-900 via-iris-800 to-iris-950 text-iris-50">
-      {/* Blurred insurance + real-estate scene (public/images/hero-bg.jpg: swap in a real photo any time). */}
+    <div className="relative overflow-hidden bg-[#0a3a6b] text-iris-50">
+      {/* Ice-blue marketing background (public/images/hero-ice.webp), softened with a slight blur and a navy scrim so the text stays readable. */}
       <Image
-        src="/images/hero-bg.jpg"
+        src="/images/hero-ice.webp"
         alt=""
         fill
         priority
         sizes="100vw"
-        className="pointer-events-none select-none object-cover opacity-55"
+        className="pointer-events-none select-none object-cover object-[72%_center] blur-[2px] scale-105 lg:object-center"
       />
-      <div className="pointer-events-none absolute inset-0 bg-gradient-to-r from-iris-950/90 via-iris-900/55 to-iris-900/10 lg:via-iris-900/45" />
-      <div className="pointer-events-none absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-iris-950/80 to-transparent" />
-      <div className="pointer-events-none absolute -left-32 -top-20 size-[520px] animate-drift rounded-full bg-[radial-gradient(circle,rgba(142,124,255,.55),transparent_65%)]" />
-      <div className="pointer-events-none absolute -right-24 top-44 size-[620px] animate-drift rounded-full bg-[radial-gradient(circle,rgba(242,96,43,.32),transparent_65%)] [animation-direction:reverse] [animation-duration:18s]" />
-      <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(rgba(255,255,255,.12)_1px,transparent_1px)] [background-size:32px_32px] opacity-50" />
+      <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-[#06223f]/80 via-[#0a3a6b]/70 to-[#0b4a85]/60 lg:bg-gradient-to-r lg:from-[#06223f]/90 lg:via-[#0a3a6b]/60 lg:to-[#0b4a85]/10" />
+      <div className="pointer-events-none absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-[#06223f]/70 to-transparent" />
+      <div className="pointer-events-none absolute -left-32 -top-20 size-[520px] animate-drift rounded-full bg-[radial-gradient(circle,rgba(120,200,255,.4),transparent_65%)]" />
+      <div className="pointer-events-none absolute -right-24 top-44 size-[620px] animate-drift rounded-full bg-[radial-gradient(circle,rgba(242,96,43,.18),transparent_65%)] [animation-direction:reverse] [animation-duration:18s]" />
 
       <Navbar lang={lang} nav={dict.nav} />
 

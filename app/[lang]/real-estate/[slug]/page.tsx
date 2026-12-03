@@ -123,6 +123,8 @@ export default async function ListingPage({ params }: PageProps<"/[lang]/real-es
         ]}
         eyebrow={`${r.types[listing.type]} · ${listing.location[lang]}${listing.status === "sold" ? ` · ${r.sold}` : ""}`}
         title={title}
+        bg="/images/realestate-bg.webp"
+        bgTone="teal"
       >
         {sample && (
           <div>

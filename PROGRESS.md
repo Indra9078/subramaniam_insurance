@@ -161,3 +161,4 @@ Twelve client changes built and deployed together. Everything works before the n
 - 8 more Star Health plans written (EN + TA): Senior Citizens Red Carpet, Young Star, Women Care, Health Premier, Medi Classic, Arogya Sanjeevani, Diabetes Safe, Hospital Cash. Definitions in `docs/insurer-plans.json`; loaded into the database via the admin account, with relevant illustrations (elder, woman, bed, drop).
 - Home hero now uses the ice-blue marketing background (`public/images/hero-ice.webp`, 38 KB) with a slight blur and a navy scrim for readable text. Inner page headers still use the purple theme.
 - Insurance page and the four insurance category pages use the family photo header (`public/images/insurance-bg.webp`) via a new `bg` option on `PageHeader`.
+- Real estate pages (listing page and each listing) use the futuristic land/buildings photo header (`public/images/realestate-bg.webp`) with a teal tint (`bgTone="teal"` on `PageHeader`).

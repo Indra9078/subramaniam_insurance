@@ -19,6 +19,7 @@ export function PageHeader({
   sub,
   children,
   bg,
+  bgTone = "blue",
 }: {
   lang: string;
   dict: Dictionary;
@@ -29,6 +30,7 @@ export function PageHeader({
   children?: ReactNode;
   /** Optional photo background (path under /public), softened and tinted for readability. */
   bg?: string;
+  bgTone?: "blue" | "teal";
 }) {
   const trail: Crumb[] = [{ href: `/${lang}`, label: dict.common.home }, ...crumbs];
   const base = siteUrl();
@@ -49,7 +51,13 @@ export function PageHeader({
       {bg ? (
         <>
           <Image src={bg} alt="" fill priority sizes="100vw" className="pointer-events-none select-none scale-105 object-cover object-[68%_30%] blur-[2px]" />
-          <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-[#06223f]/85 via-[#0a3a6b]/70 to-[#0b4a85]/45 lg:bg-gradient-to-r lg:from-[#06223f]/90 lg:via-[#0a3a6b]/55 lg:to-[#0b4a85]/5" />
+          <div
+            className={
+              bgTone === "teal"
+                ? "pointer-events-none absolute inset-0 bg-gradient-to-b from-[#03231f]/85 via-[#07403a]/70 to-[#0a5a50]/40 lg:bg-gradient-to-r lg:from-[#03231f]/92 lg:via-[#07403a]/55 lg:to-[#0a5a50]/0"
+                : "pointer-events-none absolute inset-0 bg-gradient-to-b from-[#06223f]/85 via-[#0a3a6b]/70 to-[#0b4a85]/45 lg:bg-gradient-to-r lg:from-[#06223f]/90 lg:via-[#0a3a6b]/55 lg:to-[#0b4a85]/5"
+            }
+          />
         </>
       ) : (
         <>

@@ -37,6 +37,8 @@ export default async function RealEstatePage({ params }: PageProps<"/[lang]/real
         eyebrow={r.eyebrow}
         title={r.title}
         sub={r.sub}
+        bg="/images/realestate-bg.webp"
+        bgTone="teal"
       >
         <div>
           <PlaceholderTag tone="dark">{r.areasPh}</PlaceholderTag>

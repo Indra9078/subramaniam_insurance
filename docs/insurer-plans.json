@@ -251,7 +251,7 @@
   "slug": "star-senior-citizens-red-carpet",
   "category": "health",
   "insurer": "Star Health Insurance",
-  "motif": "sun",
+  "motif": "senior",
   "badge": "shield",
   "featured": true,
   "en": {
@@ -287,7 +287,7 @@
   "slug": "star-young-star",
   "category": "health",
   "insurer": "Star Health Insurance",
-  "motif": "star",
+  "motif": "young",
   "badge": "heart",
   "featured": false,
   "en": {
@@ -321,7 +321,7 @@
   "slug": "star-women-care",
   "category": "health",
   "insurer": "Star Health Insurance",
-  "motif": "ribbon",
+  "motif": "woman",
   "badge": "heart",
   "featured": false,
   "en": {
@@ -457,7 +457,7 @@
   "slug": "star-diabetes-safe",
   "category": "health",
   "insurer": "Star Health Insurance",
-  "motif": "pulse",
+  "motif": "drop",
   "badge": "heart",
   "featured": false,
   "en": {
@@ -491,7 +491,7 @@
   "slug": "star-hospital-cash",
   "category": "health",
   "insurer": "Star Health Insurance",
-  "motif": "coins",
+  "motif": "bed",
   "badge": "coins",
   "featured": false,
   "en": {

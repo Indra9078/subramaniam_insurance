@@ -1,7 +1,7 @@
 # Placeholders to replace before launch
 
 Everything below still shows a glowing purple tag (or sample content) on the site.
-Nothing on this list may go live. Last checked: Stage 9 batch 1 (2026-11-17).
+Nothing on this list may go live. Last checked: Stage 9 batch 5 (2026-12-03).
 
 How to find them on a page: every placeholder carries `data-placeholder`. In the browser
 console, `document.querySelectorAll('[data-placeholder]').length` should be `0` on every page before launch.
@@ -38,7 +38,7 @@ console, `document.querySelectorAll('[data-placeholder]').length` should be `0` 
 | # | Item | Where it appears | How to replace |
 |---|---|---|---|
 | 21 | 6 sample listings (prices `[00,00,000]`) | Home featured, Real estate, listing pages, assistant | Admin → Listings: edit and save (marks real) or delete |
-| 21b | 8 sample insurance plans (glow with a "Sample" tag) | Insurance page, plan pages | Admin → Plans: edit and save (marks real) or delete. Built-in fallback samples show only until the database file is run |
+| 21b | 27 insurance plans loaded from the insurers' own sites (names, features, ages). Plan images are original illustrations, not insurer artwork | Insurance page, plan pages | Admin → Plans: confirm each plan is one the client sells, edit wording, upload real brochure images only with the insurer's permission. Source copy is in `docs/insurer-plans.json`. United India details come from its public documents and listings (its site blocks automated reading), so check them first |
 | 21c | Six praise placeholders | About | Admin → Testimonials (real quotes with written permission) |
 | 21d | Hero backdrop is an illustration | Home and page headers | Replace `public/images/hero-bg.jpg` and `hero-bg-small.jpg` with a real photo if wanted |
 

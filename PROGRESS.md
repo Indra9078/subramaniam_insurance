@@ -121,6 +121,12 @@ Twelve client changes built and deployed together. Everything works before the n
 - Real working hours added (Mon–Sat 9 AM–6 PM, Sun 10 AM–5 PM) in the home contact block, the Contact page (day-by-day card) and the assistant.
 - Contact page now has a live Google map of the office plus an "Open in Google Maps" button; the Visit card links to the map. The written address is now real (Opp. Kanna Tiles Mart, near Indian Oil petrol bunk, Mettupalayam Main Road); its Tamil wording is mine and needs the native-speaker review.
 
+## Stage 9: batch 5 (2026-12-03)
+- Words no longer split inside cards: removed `break-all` (it was cutting the new address), added safe wrapping rules, balanced headings, non-breaking times in the hours, and smaller Tamil headings on phones. A script checked 9 pages at 4 widths in EN and TA; only natural hyphen wraps remain.
+- Plan catalogue: 27 real plans added through the admin account (9 health, 13 life, 3 vehicle, 2 group), each with English and Tamil text and its own illustration. The 8 sample plans were removed. Sources: Star Health, Tata AIA, HDFC Life, LIC (brochures), IFFCO-Tokio sites; United India from public documents and listings because its site blocks automated reading.
+- Copy of the plan data: `docs/insurer-plans.json`. Environment network allowlist now includes the insurer sites (can be removed).
+- Tamil plan text is my translation and needs the native-speaker review.
+
 ## Open items and risks
 
 - Tamil text is my translation. A native speaker must review it before launch.

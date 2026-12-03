@@ -1,0 +1,920 @@
+[
+ {
+  "slug": "star-family-health-optima",
+  "category": "health",
+  "insurer": "Star Health Insurance",
+  "motif": "family",
+  "badge": "shield",
+  "featured": true,
+  "en": {
+   "name": "Family Health Optima Insurance Plan",
+   "summary": "One floater cover for you, your spouse, children and parents.",
+   "desc": "A floater plan from Star Health that protects the whole family under a single sum insured, including hospital stays, day care procedures and pre and post hospital costs. Details are from the insurer's own website; benefits, limits and premiums depend on the policy terms, so confirm with your advisor before buying.",
+   "features": [
+    "Floater cover for self, spouse, up to 3 children, parents and parents-in-law",
+    "Entry age 18 to 65 years; dependent children from day 16 up to 25 years",
+    "Pre-hospitalisation 60 days and post-hospitalisation 90 days",
+    "Sum insured restored 100%, up to 3 times in a policy year",
+    "Loyalty bonus of 10% a year, up to 100% (sum insured ₹3 lakh and above)",
+    "Preventive health check-up, organ donor expenses and air ambulance",
+    "Policy term of 1 or 2 years"
+   ]
+  },
+  "ta": {
+   "name": "Family Health Optima Insurance Plan",
+   "summary": "உங்களுக்கும் துணைவர், குழந்தைகள் மற்றும் பெற்றோருக்கும் ஒரே குடும்ப காப்பீடு.",
+   "desc": "ஸ்டார் ஹெல்த் வழங்கும் இந்த குடும்ப திட்டம், மருத்துவமனை தங்குதல், பகல்நேர சிகிச்சைகள், மருத்துவமனைக்கு முன் மற்றும் பின் செலவுகள் உட்பட முழு குடும்பத்தையும் ஒரே காப்பீட்டு தொகையில் பாதுகாக்கிறது. விவரங்கள் காப்பீட்டு நிறுவனத்தின் இணையதளத்தில் இருந்து எடுக்கப்பட்டவை; பலன்கள், வரம்புகள் மற்றும் பிரீமியம் பாலிசி விதிமுறைகளைப் பொறுத்தது, வாங்கும் முன் ஆலோசகரிடம் உறுதிப்படுத்தவும்.",
+   "features": [
+    "நீங்கள், துணைவர், 3 குழந்தைகள் வரை, பெற்றோர் மற்றும் மாமனார்/மாமியாருக்கான குடும்ப காப்பீடு",
+    "சேரும் வயது 18 முதல் 65; சார்ந்த குழந்தைகள் 16வது நாள் முதல் 25 வயது வரை",
+    "மருத்துவமனைக்கு முன் 60 நாட்கள், பின் 90 நாட்கள் செலவுகள்",
+    "காப்பீட்டு தொகை ஒரு பாலிசி ஆண்டில் 3 முறை வரை 100% மீண்டும் கிடைக்கும்",
+    "ஆண்டுக்கு 10% விசுவாச போனஸ், அதிகபட்சம் 100% (₹3 லட்சம் மற்றும் அதற்கு மேல்)",
+    "தடுப்பு உடல்நல பரிசோதனை, உறுப்பு தானம் செலவுகள் மற்றும் ஏர் ஆம்புலன்ஸ்",
+    "பாலிசி காலம் 1 அல்லது 2 ஆண்டுகள்"
+   ]
+  }
+ },
+ {
+  "slug": "star-comprehensive",
+  "category": "health",
+  "insurer": "Star Health Insurance",
+  "motif": "cross",
+  "badge": "shield",
+  "featured": false,
+  "en": {
+   "name": "Star Comprehensive Insurance Policy",
+   "summary": "Wide health cover with outpatient care, AYUSH and maternity benefits.",
+   "desc": "A broad plan for individuals and families covering hospitalisation, pre and post hospital costs, day care, AYUSH treatments, delivery and selected outpatient care. Details are from the insurer's own website; benefits, limits and premiums depend on the policy terms, so confirm with your advisor before buying.",
+   "features": [
+    "Individual or floater basis; entry age 18 to 65 years",
+    "Children covered from the 91st day up to 25 years",
+    "Pre-hospitalisation 60 days and post-hospitalisation 90 days",
+    "Outpatient dental and eye care within policy limits",
+    "Normal and C-section delivery benefit within limits",
+    "Cumulative bonus after claim-free years (up to 100%)",
+    "Optional buy-back to cut the pre-existing disease wait from 3 years to 1 year",
+    "Worldwide personal accident cover included"
+   ]
+  },
+  "ta": {
+   "name": "Star Comprehensive Insurance Policy",
+   "summary": "வெளிநோயாளி சிகிச்சை, ஆயுஷ் மற்றும் பிரசவ நன்மைகளுடன் பரந்த உடல்நல காப்பீடு.",
+   "desc": "தனிநபர் மற்றும் குடும்பங்களுக்கான பரந்த திட்டம்: மருத்துவமனை தங்குதல், முன் மற்றும் பின் செலவுகள், பகல்நேர சிகிச்சை, ஆயுஷ் சிகிச்சைகள், பிரசவம் மற்றும் தேர்ந்தெடுத்த வெளிநோயாளி சிகிச்சை. விவரங்கள் காப்பீட்டு நிறுவனத்தின் இணையதளத்தில் இருந்து எடுக்கப்பட்டவை; பலன்கள், வரம்புகள் மற்றும் பிரீமியம் பாலிசி விதிமுறைகளைப் பொறுத்தது, வாங்கும் முன் ஆலோசகரிடம் உறுதிப்படுத்தவும்.",
+   "features": [
+    "தனிநபர் அல்லது குடும்ப அடிப்படை; சேரும் வயது 18 முதல் 65",
+    "குழந்தைகள் 91வது நாள் முதல் 25 வயது வரை",
+    "மருத்துவமனைக்கு முன் 60 நாட்கள், பின் 90 நாட்கள் செலவுகள்",
+    "வரம்புகளுக்குள் பல் மற்றும் கண் வெளிநோயாளி சிகிச்சை",
+    "வரம்புகளுக்குள் சாதாரண மற்றும் சிசேரியன் பிரசவ நன்மை",
+    "கிளைம் இல்லாத ஆண்டுகளுக்கு திரள் போனஸ் (100% வரை)",
+    "முன்பே உள்ள நோய் காத்திருப்பு 3 ஆண்டில் இருந்து 1 ஆண்டாக குறைக்க விருப்ப பை-பேக்",
+    "உலகளாவிய தனிநபர் விபத்து காப்பீடு உள்ளடக்கம்"
+   ]
+  }
+ },
+ {
+  "slug": "star-super-star",
+  "category": "health",
+  "insurer": "Star Health Insurance",
+  "motif": "star",
+  "badge": "shield",
+  "featured": false,
+  "en": {
+   "name": "Super Star",
+   "summary": "Long-term, customisable cover with freeze-your-age and unlimited restoration.",
+   "desc": "A highly customisable health plan built for long-term protection, with up to 21 optional covers, unlimited restoration of the sum insured and the option to freeze your entry age for premium purposes. Details are from the insurer's own website; benefits, limits and premiums depend on the policy terms, so confirm with your advisor before buying.",
+   "features": [
+    "Individual, floater or multi-individual basis; entry age 18 years and above",
+    "Sum insured from ₹5 lakh up to ₹1 crore, plus an unlimited option",
+    "Freeze Your Age: premium stays on entry age until a claim is paid or age 55",
+    "Sum insured restored up to 100%, unlimited times",
+    "Any room category at no extra cost at network hospitals",
+    "Up to 21 optional covers; terms of 1 to 5 years",
+    "Waiting periods: 30 days initial, 24 months specified conditions, 36 months pre-existing diseases",
+    "Unlimited tele-consultation through the Star Health app"
+   ]
+  },
+  "ta": {
+   "name": "Super Star",
+   "summary": "வயதை முடக்கும் வசதி மற்றும் வரம்பற்ற மீட்புடன் நீண்டகால, தனிப்பயன் காப்பீடு.",
+   "desc": "நீண்டகால பாதுகாப்புக்கான மிகவும் தனிப்பயனாக்கக்கூடிய உடல்நல திட்டம்; 21 வரை விருப்ப காப்புகள், வரம்பற்ற தொகை மீட்பு மற்றும் பிரீமியத்துக்கு சேரும் வயதை முடக்கும் வசதி. விவரங்கள் காப்பீட்டு நிறுவனத்தின் இணையதளத்தில் இருந்து எடுக்கப்பட்டவை; பலன்கள், வரம்புகள் மற்றும் பிரீமியம் பாலிசி விதிமுறைகளைப் பொறுத்தது, வாங்கும் முன் ஆலோசகரிடம் உறுதிப்படுத்தவும்.",
+   "features": [
+    "தனிநபர், குடும்பம் அல்லது பல-தனிநபர் அடிப்படை; சேரும் வயது 18 மற்றும் அதற்கு மேல்",
+    "காப்பீட்டு தொகை ₹5 லட்சம் முதல் ₹1 கோடி வரை, மேலும் வரம்பற்ற விருப்பம்",
+    "வயதை முடக்கு: கிளைம் வழங்கப்படும் வரை அல்லது 55 வயது வரை பிரீமியம் சேரும் வயதிலேயே",
+    "காப்பீட்டு தொகை 100% வரை, வரம்பற்ற முறை மீண்டும் கிடைக்கும்",
+    "நெட்வொர்க் மருத்துவமனைகளில் கூடுதல் செலவின்றி எந்த அறை வகையும்",
+    "21 வரை விருப்ப காப்புகள்; 1 முதல் 5 ஆண்டு காலம்",
+    "காத்திருப்பு: 30 நாள் தொடக்கம், குறிப்பிட்ட நிலைகளுக்கு 24 மாதம், முன்பே உள்ள நோய்களுக்கு 36 மாதம்",
+    "ஸ்டார் ஹெல்த் செயலி மூலம் வரம்பற்ற டெலி-ஆலோசனை"
+   ]
+  }
+ },
+ {
+  "slug": "star-health-assure",
+  "category": "health",
+  "insurer": "Star Health Insurance",
+  "motif": "heart",
+  "badge": "shield",
+  "featured": false,
+  "en": {
+   "name": "Star Health Assure Insurance Policy",
+   "summary": "Wide cover for the family with delivery, newborn and home care benefits.",
+   "desc": "A wide health plan that can cover you, your spouse, children, parents and parents-in-law, with delivery and newborn cover, home care treatment and unlimited restoration of the sum insured. Details are from the insurer's own website; benefits, limits and premiums depend on the policy terms, so confirm with your advisor before buying.",
+   "features": [
+    "Individual entry age 91 days to 75 years; floater entry 18 to 75 years",
+    "Up to 3 dependent children (16 days to 25 years) on floater",
+    "Delivery expenses including C-section up to 10% of the sum insured",
+    "Newborn hospitalisation covered from day one, within limits",
+    "Sum insured restored 100%, unlimited times in the policy year",
+    "Home care treatment up to 10% of the sum insured (max ₹5 lakh), cashless",
+    "Pre-hospitalisation 60 days and post-hospitalisation 180 days"
+   ]
+  },
+  "ta": {
+   "name": "Star Health Assure Insurance Policy",
+   "summary": "பிரசவம், பிறந்த குழந்தை மற்றும் வீட்டு சிகிச்சை நன்மைகளுடன் குடும்பத்துக்கான பரந்த காப்பீடு.",
+   "desc": "நீங்கள், துணைவர், குழந்தைகள், பெற்றோர் மற்றும் மாமனார்/மாமியாரை உள்ளடக்கக்கூடிய பரந்த உடல்நல திட்டம்; பிரசவம் மற்றும் பிறந்த குழந்தை காப்பீடு, வீட்டு சிகிச்சை மற்றும் தொகையின் வரம்பற்ற மீட்புடன். விவரங்கள் காப்பீட்டு நிறுவனத்தின் இணையதளத்தில் இருந்து எடுக்கப்பட்டவை; பலன்கள், வரம்புகள் மற்றும் பிரீமியம் பாலிசி விதிமுறைகளைப் பொறுத்தது, வாங்கும் முன் ஆலோசகரிடம் உறுதிப்படுத்தவும்.",
+   "features": [
+    "தனிநபர் சேரும் வயது 91 நாள் முதல் 75; குடும்ப அடிப்படையில் 18 முதல் 75",
+    "குடும்ப அடிப்படையில் 3 சார்ந்த குழந்தைகள் வரை (16 நாள் முதல் 25 வயது)",
+    "சிசேரியன் உட்பட பிரசவ செலவுகள் காப்பீட்டு தொகையின் 10% வரை",
+    "பிறந்த குழந்தை மருத்துவமனை செலவுகள் முதல் நாள் முதல், வரம்புகளுடன்",
+    "காப்பீட்டு தொகை பாலிசி ஆண்டில் வரம்பற்ற முறை 100% மீண்டும் கிடைக்கும்",
+    "வீட்டு சிகிச்சை தொகையின் 10% வரை (அதிகபட்சம் ₹5 லட்சம்), பணமில்லா",
+    "மருத்துவமனைக்கு முன் 60 நாட்கள், பின் 180 நாட்கள் செலவுகள்"
+   ]
+  }
+ },
+ {
+  "slug": "star-cardiac-care",
+  "category": "health",
+  "insurer": "Star Health Insurance",
+  "motif": "pulse",
+  "badge": "heart",
+  "featured": false,
+  "en": {
+   "name": "Star Cardiac Care Insurance Policy",
+   "summary": "Health cover designed for people with a history of heart conditions.",
+   "desc": "A policy specially designed for people aged 10 to 65 with a history of cardiac ailments, covering surgical and non-surgical treatment with outpatient and worldwide personal accident cover. Details are from the insurer's own website; benefits, limits and premiums depend on the policy terms, so confirm with your advisor before buying.",
+   "features": [
+    "Entry age 10 to 65 years for people with a cardiac history",
+    "Sum insured options of ₹3 lakh and ₹4 lakh",
+    "Policy term of 1, 2 or 3 years",
+    "Cardiac ailments covered after 90 days",
+    "Surgical and non-surgical treatment, cardiac and non-cardiac",
+    "Outpatient cover at network hospitals within limits",
+    "Premium can be paid in instalments"
+   ]
+  },
+  "ta": {
+   "name": "Star Cardiac Care Insurance Policy",
+   "summary": "இதய நோய் வரலாறு உள்ளவர்களுக்காக வடிவமைக்கப்பட்ட உடல்நல காப்பீடு.",
+   "desc": "இதய நோய் வரலாறு உள்ள 10 முதல் 65 வயதினருக்காக வடிவமைக்கப்பட்ட பாலிசி; அறுவை மற்றும் அறுவையற்ற சிகிச்சை, வெளிநோயாளி மற்றும் உலகளாவிய தனிநபர் விபத்து காப்பீடுடன். விவரங்கள் காப்பீட்டு நிறுவனத்தின் இணையதளத்தில் இருந்து எடுக்கப்பட்டவை; பலன்கள், வரம்புகள் மற்றும் பிரீமியம் பாலிசி விதிமுறைகளைப் பொறுத்தது, வாங்கும் முன் ஆலோசகரிடம் உறுதிப்படுத்தவும்.",
+   "features": [
+    "இதய நோய் வரலாறு உள்ளவர்களுக்கு சேரும் வயது 10 முதல் 65",
+    "காப்பீட்டு தொகை ₹3 லட்சம் மற்றும் ₹4 லட்சம் விருப்பங்கள்",
+    "பாலிசி காலம் 1, 2 அல்லது 3 ஆண்டுகள்",
+    "இதய நோய்கள் 90 நாட்களுக்குப் பிறகு காப்பீடு",
+    "இதய மற்றும் இதயம் அல்லாத அறுவை மற்றும் அறுவையற்ற சிகிச்சை",
+    "நெட்வொர்க் மருத்துவமனைகளில் வரம்புகளுக்குள் வெளிநோயாளி காப்பீடு",
+    "பிரீமியத்தை தவணைகளில் செலுத்தலாம்"
+   ]
+  }
+ },
+ {
+  "slug": "star-group-health",
+  "category": "corporate",
+  "insurer": "Star Health Insurance",
+  "motif": "building",
+  "badge": "cross",
+  "featured": true,
+  "en": {
+   "name": "Star Group Health Insurance",
+   "summary": "Employer health cover for teams, with cashless treatment at network hospitals.",
+   "desc": "Group (corporate) health insurance for employees and members of an organisation under a single policy, covering surgeries, hospitalisation and other medical costs at an affordable cost per person. Details are from the insurer's own website; benefits, limits and premiums depend on the policy terms, so confirm with your advisor before buying.",
+   "features": [
+    "One policy for a company or registered group",
+    "Hospitalisation, surgery and day care cover",
+    "Cashless treatment at network hospitals",
+    "Employer chooses the level of cover to suit staff needs",
+    "Suits companies, associations and other existing groups"
+   ]
+  },
+  "ta": {
+   "name": "Star Group Health Insurance",
+   "summary": "ஊழியர் குழுவுக்கான நிறுவன உடல்நல காப்பீடு, நெட்வொர்க் மருத்துவமனைகளில் பணமில்லா சிகிச்சையுடன்.",
+   "desc": "ஒரு நிறுவனத்தின் ஊழியர்கள் மற்றும் உறுப்பினர்களுக்கு ஒரே பாலிசியில் வழங்கப்படும் குழு (கார்ப்பரேட்) உடல்நல காப்பீடு; அறுவை சிகிச்சை, மருத்துவமனை தங்குதல் மற்றும் பிற மருத்துவ செலவுகளை ஒருவருக்கு குறைந்த செலவில் உள்ளடக்கும். விவரங்கள் காப்பீட்டு நிறுவனத்தின் இணையதளத்தில் இருந்து எடுக்கப்பட்டவை; பலன்கள், வரம்புகள் மற்றும் பிரீமியம் பாலிசி விதிமுறைகளைப் பொறுத்தது, வாங்கும் முன் ஆலோசகரிடம் உறுதிப்படுத்தவும்.",
+   "features": [
+    "நிறுவனம் அல்லது பதிவு பெற்ற குழுவுக்கு ஒரே பாலிசி",
+    "மருத்துவமனை தங்குதல், அறுவை மற்றும் பகல்நேர சிகிச்சை காப்பீடு",
+    "நெட்வொர்க் மருத்துவமனைகளில் பணமில்லா சிகிச்சை",
+    "ஊழியர் தேவைக்கேற்ப காப்பீட்டு அளவை நிறுவனம் தேர்வு செய்யலாம்",
+    "நிறுவனங்கள், சங்கங்கள் மற்றும் பிற குழுக்களுக்கு ஏற்றது"
+   ]
+  }
+ },
+ {
+  "slug": "star-group-arogya-sanjeevani",
+  "category": "corporate",
+  "insurer": "Star Health Insurance",
+  "motif": "building",
+  "badge": "shield",
+  "featured": false,
+  "en": {
+   "name": "Group Arogya Sanjeevani Policy",
+   "summary": "Standard group hospital cover with day care and pre and post hospital costs.",
+   "desc": "A standard group health policy covering hospitalisation, day care procedures and pre and post hospitalisation expenses for the members of a group. Details are from the insurer's own website; benefits, limits and premiums depend on the policy terms, so confirm with your advisor before buying.",
+   "features": [
+    "Standard-product group health cover",
+    "Hospitalisation and day care procedures",
+    "Pre and post hospitalisation expenses",
+    "Room rent limit of 2% of the sum insured per day (max ₹5,000)",
+    "Issued to employers and other existing groups"
+   ]
+  },
+  "ta": {
+   "name": "Group Arogya Sanjeevani Policy",
+   "summary": "பகல்நேர சிகிச்சை மற்றும் முன்/பின் செலவுகளுடன் நிலையான குழு மருத்துவமனை காப்பீடு.",
+   "desc": "ஒரு குழுவின் உறுப்பினர்களுக்கான மருத்துவமனை தங்குதல், பகல்நேர சிகிச்சைகள் மற்றும் மருத்துவமனைக்கு முன் மற்றும் பின் செலவுகளை உள்ளடக்கும் நிலையான குழு உடல்நல பாலிசி. விவரங்கள் காப்பீட்டு நிறுவனத்தின் இணையதளத்தில் இருந்து எடுக்கப்பட்டவை; பலன்கள், வரம்புகள் மற்றும் பிரீமியம் பாலிசி விதிமுறைகளைப் பொறுத்தது, வாங்கும் முன் ஆலோசகரிடம் உறுதிப்படுத்தவும்.",
+   "features": [
+    "நிலையான தயாரிப்பு குழு உடல்நல காப்பீடு",
+    "மருத்துவமனை தங்குதல் மற்றும் பகல்நேர சிகிச்சைகள்",
+    "மருத்துவமனைக்கு முன் மற்றும் பின் செலவுகள்",
+    "அறை வாடகை வரம்பு நாளுக்கு காப்பீட்டு தொகையின் 2% (அதிகபட்சம் ₹5,000)",
+    "நிறுவனங்கள் மற்றும் பிற குழுக்களுக்கு வழங்கப்படும்"
+   ]
+  }
+ },
+ {
+  "slug": "tata-sampoorna-raksha-promise",
+  "category": "life",
+  "insurer": "Tata AIA Life Insurance",
+  "motif": "umbrella",
+  "badge": "shield",
+  "featured": true,
+  "en": {
+   "name": "Tata AIA Sampoorna Raksha Promise",
+   "summary": "A pure term plan that protects your family's income and future.",
+   "desc": "A non-linked, non-participating, pure risk individual life insurance (term) plan from Tata AIA that pays your family a sum assured if you are not around, with a Life Promise option. Details are from the insurer's own website; benefits, limits and premiums depend on the policy terms, so confirm with your advisor before buying.",
+   "features": [
+    "Pure risk term plan: no maturity benefit",
+    "Life Promise option available",
+    "Premium discounts for digital purchase and for salaried persons (conditions apply)",
+    "Riders can be added for extra protection",
+    "Choose the sum assured and policy term to match your family's needs"
+   ]
+  },
+  "ta": {
+   "name": "Tata AIA Sampoorna Raksha Promise",
+   "summary": "உங்கள் குடும்பத்தின் வருமானம் மற்றும் எதிர்காலத்தை பாதுகாக்கும் தூய டெர்ம் திட்டம்.",
+   "desc": "டாடா ஏஐஏ வழங்கும் இணைக்கப்படாத, பங்கேற்பு இல்லாத தூய ஆபத்து தனிநபர் ஆயுள் காப்பீடு (டெர்ம்) திட்டம்; நீங்கள் இல்லாத நிலையில் குடும்பத்துக்கு காப்பீட்டு தொகை வழங்கும், லைஃப் பிராமிஸ் விருப்பத்துடன். விவரங்கள் காப்பீட்டு நிறுவனத்தின் இணையதளத்தில் இருந்து எடுக்கப்பட்டவை; பலன்கள், வரம்புகள் மற்றும் பிரீமியம் பாலிசி விதிமுறைகளைப் பொறுத்தது, வாங்கும் முன் ஆலோசகரிடம் உறுதிப்படுத்தவும்.",
+   "features": [
+    "தூய ஆபத்து டெர்ம் திட்டம்: முதிர்வு பலன் இல்லை",
+    "லைஃப் பிராமிஸ் விருப்பம் உண்டு",
+    "டிஜிட்டல் வாங்குதலுக்கும் சம்பளதாரர்களுக்கும் பிரீமியம் தள்ளுபடி (நிபந்தனைகள் உண்டு)",
+    "கூடுதல் பாதுகாப்புக்கு ரைடர்களை சேர்க்கலாம்",
+    "குடும்ப தேவைக்கேற்ப காப்பீட்டு தொகை மற்றும் பாலிசி காலத்தை தேர்வு செய்யுங்கள்"
+   ]
+  }
+ },
+ {
+  "slug": "tata-fortune-guarantee-plus",
+  "category": "life",
+  "insurer": "Tata AIA Life Insurance",
+  "motif": "coins",
+  "badge": "shield",
+  "featured": false,
+  "en": {
+   "name": "Tata AIA Fortune Guarantee Plus",
+   "summary": "A savings plan with guaranteed benefits and an optional regular income.",
+   "desc": "A savings insurance plan that builds a corpus for your life goals with guaranteed benefits, a basic life cover and a choice of regular income, with an optional critical illness benefit. Details are from the insurer's own website; benefits, limits and premiums depend on the policy terms, so confirm with your advisor before buying.",
+   "features": [
+    "Savings plan with guaranteed benefits",
+    "Regular Income option for a steady income later",
+    "Regular Income + Critical Illness option",
+    "Basic life cover for your family",
+    "Riders for accidental death, disability and critical illness can be added"
+   ]
+  },
+  "ta": {
+   "name": "Tata AIA Fortune Guarantee Plus",
+   "summary": "உத்தரவாத பலன்களுடனும் விருப்ப வழக்கமான வருமானத்துடனும் கூடிய சேமிப்பு திட்டம்.",
+   "desc": "உத்தரவாத பலன்கள், அடிப்படை ஆயுள் காப்பீடு மற்றும் வழக்கமான வருமான தேர்வுடன் வாழ்க்கை இலக்குகளுக்கான சேமிப்பை உருவாக்கும் காப்பீட்டு சேமிப்பு திட்டம்; விருப்ப தீவிர நோய் பலனுடன். விவரங்கள் காப்பீட்டு நிறுவனத்தின் இணையதளத்தில் இருந்து எடுக்கப்பட்டவை; பலன்கள், வரம்புகள் மற்றும் பிரீமியம் பாலிசி விதிமுறைகளைப் பொறுத்தது, வாங்கும் முன் ஆலோசகரிடம் உறுதிப்படுத்தவும்.",
+   "features": [
+    "உத்தரவாத பலன்களுடன் சேமிப்பு திட்டம்",
+    "பின்னாளில் நிலையான வருமானத்துக்கு வழக்கமான வருமான விருப்பம்",
+    "வழக்கமான வருமானம் + தீவிர நோய் விருப்பம்",
+    "குடும்பத்துக்கு அடிப்படை ஆயுள் காப்பீடு",
+    "விபத்து மரணம், ஊனம் மற்றும் தீவிர நோய்க்கான ரைடர்களை சேர்க்கலாம்"
+   ]
+  }
+ },
+ {
+  "slug": "tata-smart-value-income",
+  "category": "life",
+  "insurer": "Tata AIA Life Insurance",
+  "motif": "coins",
+  "badge": "chart",
+  "featured": false,
+  "en": {
+   "name": "Tata AIA Smart Value Income Plan",
+   "summary": "A participating savings plan with cash bonus options and life cover up to age 100.",
+   "desc": "A non-linked, participating savings plan that gives life cover up to age 100 along with a cash bonus (if declared) that you can take as regular income or let accumulate. Details are from the insurer's own website; benefits, limits and premiums depend on the policy terms, so confirm with your advisor before buying.",
+   "features": [
+    "Life cover up to 100 years of age",
+    "Two savings options: Cash Bonus and Accumulating Cash Bonus (if declared)",
+    "Payouts annual, half-yearly, quarterly or monthly",
+    "Sub-Wallet: withdraw part or all of your cash bonus anytime",
+    "Maturity sum assured plus declared or accumulated bonuses",
+    "Premium modes: single, annual, half-yearly, quarterly or monthly"
+   ]
+  },
+  "ta": {
+   "name": "Tata AIA Smart Value Income Plan",
+   "summary": "பணம் போனஸ் விருப்பங்கள் மற்றும் 100 வயது வரை ஆயுள் காப்பீட்டுடன் பங்கேற்பு சேமிப்பு திட்டம்.",
+   "desc": "100 வயது வரை ஆயுள் காப்பீடும், (அறிவிக்கப்பட்டால்) பண போனஸும் வழங்கும் இணைக்கப்படாத, பங்கேற்பு சேமிப்பு திட்டம்; போனஸை வழக்கமான வருமானமாகப் பெறலாம் அல்லது சேர்த்து வைக்கலாம். விவரங்கள் காப்பீட்டு நிறுவனத்தின் இணையதளத்தில் இருந்து எடுக்கப்பட்டவை; பலன்கள், வரம்புகள் மற்றும் பிரீமியம் பாலிசி விதிமுறைகளைப் பொறுத்தது, வாங்கும் முன் ஆலோசகரிடம் உறுதிப்படுத்தவும்.",
+   "features": [
+    "100 வயது வரை ஆயுள் காப்பீடு",
+    "இரு சேமிப்பு விருப்பங்கள்: பண போனஸ் மற்றும் சேரும் பண போனஸ் (அறிவிக்கப்பட்டால்)",
+    "ஆண்டு, அரையாண்டு, காலாண்டு அல்லது மாதாந்திர வழங்கல்",
+    "சப்-வாலட்: பண போனஸில் ஒரு பகுதி அல்லது முழுவதையும் எப்போது வேண்டுமானாலும் எடுக்கலாம்",
+    "முதிர்வு காப்பீட்டு தொகை மற்றும் அறிவிக்கப்பட்ட அல்லது சேர்ந்த போனஸ்",
+    "பிரீமியம் முறைகள்: ஒற்றை, ஆண்டு, அரையாண்டு, காலாண்டு அல்லது மாதாந்திர"
+   ]
+  }
+ },
+ {
+  "slug": "tata-smart-pension-secure",
+  "category": "life",
+  "insurer": "Tata AIA Life Insurance",
+  "motif": "sun",
+  "badge": "chart",
+  "featured": false,
+  "en": {
+   "name": "Tata AIA Smart Pension Secure",
+   "summary": "A market-linked pension plan with loyalty additions to build your retirement fund.",
+   "desc": "A unit linked pension plan that invests your premium in market-linked funds to build a retirement corpus, with flexibility to switch between funds. It comes in two benefit options, Secure and Secure Plus. Details are from the insurer's own website; benefits, limits and premiums depend on the policy terms, so confirm with your advisor before buying. Unit linked plans carry market risk.",
+   "features": [
+    "Unit linked pension plan: returns depend on fund performance",
+    "Unlimited fund switches (Smart Pension Secure option)",
+    "Loyalty Additions to the fund value from the end of the 6th policy year",
+    "Maturity Booster to enhance the retirement corpus",
+    "Secure Plus option keeps your benefits going if you pass away",
+    "Tax benefits as per prevailing tax laws"
+   ]
+  },
+  "ta": {
+   "name": "Tata AIA Smart Pension Secure",
+   "summary": "ஓய்வு நிதியை உருவாக்க லாயல்டி சேர்க்கைகளுடன் சந்தை இணைந்த ஓய்வூதிய திட்டம்.",
+   "desc": "உங்கள் பிரீமியத்தை சந்தை இணைந்த நிதிகளில் முதலீடு செய்து ஓய்வு நிதியை உருவாக்கும் யூனிட் இணைந்த ஓய்வூதிய திட்டம்; நிதிகளுக்கிடையே மாற்றும் வசதியுடன். இது செக்யூர் மற்றும் செக்யூர் பிளஸ் என இரு பலன் விருப்பங்களில் கிடைக்கும். விவரங்கள் காப்பீட்டு நிறுவனத்தின் இணையதளத்தில் இருந்து எடுக்கப்பட்டவை; பலன்கள், வரம்புகள் மற்றும் பிரீமியம் பாலிசி விதிமுறைகளைப் பொறுத்தது, வாங்கும் முன் ஆலோசகரிடம் உறுதிப்படுத்தவும். யூனிட் இணைந்த திட்டங்களில் சந்தை ஆபத்து உண்டு.",
+   "features": [
+    "யூனிட் இணைந்த ஓய்வூதிய திட்டம்: வருமானம் நிதி செயல்பாட்டைப் பொறுத்தது",
+    "வரம்பற்ற நிதி மாற்றங்கள் (ஸ்மார்ட் பென்ஷன் செக்யூர் விருப்பம்)",
+    "6வது பாலிசி ஆண்டு முடிவு முதல் நிதி மதிப்பில் லாயல்டி சேர்க்கைகள்",
+    "ஓய்வு நிதியை உயர்த்த முதிர்வு பூஸ்டர்",
+    "நீங்கள் இல்லாத நிலையில் பலன்கள் தொடர செக்யூர் பிளஸ் விருப்பம்",
+    "நடைமுறை வரி சட்டப்படி வரி சலுகைகள்"
+   ]
+  }
+ },
+ {
+  "slug": "tata-sampoorna-care-cancer",
+  "category": "health",
+  "insurer": "Tata AIA Life Insurance",
+  "motif": "ribbon",
+  "badge": "shield",
+  "featured": false,
+  "en": {
+   "name": "Tata AIA Sampoorna Care – Cancer",
+   "summary": "Multi-stage cancer cover that can pay out as lump sum or income.",
+   "desc": "A health plan that protects against cancer with multi-stage cover. It pays part of the sum assured for a covered minor cancer and the full amount for a covered major cancer. Details are from the insurer's own website; benefits, limits and premiums depend on the policy terms, so confirm with your advisor before buying.",
+   "features": [
+    "Entry age 18 to 65 years (age last birthday)",
+    "Minor cancer: 25% of the sum assured, up to ₹10 lakh",
+    "Major cancer: 100% of the sum assured",
+    "On major cancer, choose the benefit as income for 1 to 5 years instead of a lump sum",
+    "Multi-stage cover with income benefit support"
+   ]
+  },
+  "ta": {
+   "name": "Tata AIA Sampoorna Care – Cancer",
+   "summary": "ஒரே தொகையாகவோ வருமானமாகவோ பெறக்கூடிய பல-நிலை புற்றுநோய் காப்பீடு.",
+   "desc": "பல-நிலை காப்பீட்டுடன் புற்றுநோயிலிருந்து பாதுகாக்கும் உடல்நல திட்டம். காப்பீடு பெறும் சிறிய புற்றுநோய்க்கு காப்பீட்டு தொகையின் ஒரு பகுதியையும், பெரிய புற்றுநோய்க்கு முழுத் தொகையையும் வழங்கும். விவரங்கள் காப்பீட்டு நிறுவனத்தின் இணையதளத்தில் இருந்து எடுக்கப்பட்டவை; பலன்கள், வரம்புகள் மற்றும் பிரீமியம் பாலிசி விதிமுறைகளைப் பொறுத்தது, வாங்கும் முன் ஆலோசகரிடம் உறுதிப்படுத்தவும்.",
+   "features": [
+    "சேரும் வயது 18 முதல் 65 (கடைசி பிறந்தநாள் வயது)",
+    "சிறிய புற்றுநோய்: காப்பீட்டு தொகையின் 25%, ₹10 லட்சம் வரை",
+    "பெரிய புற்றுநோய்: காப்பீட்டு தொகையின் 100%",
+    "பெரிய புற்றுநோயில் ஒரே தொகைக்கு பதிலாக 1 முதல் 5 ஆண்டு வருமானமாகப் பெறலாம்",
+    "வருமான பலன் ஆதரவுடன் பல-நிலை காப்பீடு"
+   ]
+  }
+ },
+ {
+  "slug": "hdfc-click-2-protect-ultimate",
+  "category": "life",
+  "insurer": "HDFC Life Insurance",
+  "motif": "umbrella",
+  "badge": "shield",
+  "featured": true,
+  "en": {
+   "name": "HDFC Life Click 2 Protect Ultimate",
+   "summary": "Term cover with terminal illness benefit and an optional return of premium.",
+   "desc": "A term plan tailored to your needs that gives life cover with a terminal illness benefit, with optional return of premium and the choice to receive death benefits in instalments. Details are from the insurer's own website; benefits, limits and premiums depend on the policy terms, so confirm with your advisor before buying.",
+   "features": [
+    "Life cover with terminal illness benefit",
+    "Death benefit brought forward on diagnosis of a specified terminal illness (not above age 80)",
+    "Return of Premium option: get back all premiums on survival to maturity",
+    "Option to receive death benefits in instalments",
+    "Cover starts from policy commencement, including minors (vests at age 18)"
+   ]
+  },
+  "ta": {
+   "name": "HDFC Life Click 2 Protect Ultimate",
+   "summary": "முனைய நோய் பலனுடன் டெர்ம் காப்பீடு மற்றும் விருப்ப பிரீமியம் திரும்பப் பெறுதல்.",
+   "desc": "உங்கள் தேவைக்கேற்ப வடிவமைக்கப்பட்ட டெர்ம் திட்டம்; முனைய நோய் பலனுடன் ஆயுள் காப்பீடு, விருப்ப பிரீமியம் திரும்பப் பெறுதல் மற்றும் இறப்பு பலனை தவணைகளில் பெறும் தேர்வுடன். விவரங்கள் காப்பீட்டு நிறுவனத்தின் இணையதளத்தில் இருந்து எடுக்கப்பட்டவை; பலன்கள், வரம்புகள் மற்றும் பிரீமியம் பாலிசி விதிமுறைகளைப் பொறுத்தது, வாங்கும் முன் ஆலோசகரிடம் உறுதிப்படுத்தவும்.",
+   "features": [
+    "முனைய நோய் பலனுடன் ஆயுள் காப்பீடு",
+    "குறிப்பிட்ட முனைய நோய் கண்டறியப்பட்டால் இறப்பு பலன் முன்கூட்டியே (80 வயதுக்கு மேல் இல்லை)",
+    "பிரீமியம் திரும்பப் பெறும் விருப்பம்: முதிர்வு வரை உயிருடன் இருந்தால் செலுத்திய அனைத்து பிரீமியமும் திரும்ப",
+    "இறப்பு பலனை தவணைகளில் பெறும் விருப்பம்",
+    "பாலிசி தொடக்கம் முதல் காப்பீடு, சிறாருக்கும் (18 வயதில் உரிமை)"
+   ]
+  }
+ },
+ {
+  "slug": "hdfc-sanchay-plus",
+  "category": "life",
+  "insurer": "HDFC Life Insurance",
+  "motif": "coins",
+  "badge": "tree",
+  "featured": false,
+  "en": {
+   "name": "HDFC Life Sanchay Plus",
+   "summary": "Guaranteed lump sum or guaranteed yearly income, with life cover.",
+   "desc": "A guaranteed savings plan with life cover. Choose a guaranteed lump sum at the end of the policy term, or a fixed yearly income for 10 or 12 years after the term. Details are from the insurer's own website; benefits, limits and premiums depend on the policy terms, so confirm with your advisor before buying.",
+   "features": [
+    "Guaranteed Maturity: a lump sum at the end of the term, no market risk",
+    "Guaranteed Income: fixed yearly income for 10 or 12 years after the term",
+    "Life cover throughout",
+    "Death benefit: sum assured on death plus accrued guaranteed additions",
+    "Tax benefits as per the Income Tax Act (subject to change)"
+   ]
+  },
+  "ta": {
+   "name": "HDFC Life Sanchay Plus",
+   "summary": "உத்தரவாத ஒரே தொகை அல்லது உத்தரவாத ஆண்டு வருமானம், ஆயுள் காப்பீட்டுடன்.",
+   "desc": "ஆயுள் காப்பீட்டுடன் கூடிய உத்தரவாத சேமிப்பு திட்டம். பாலிசி காலம் முடிவில் உத்தரவாத ஒரே தொகை அல்லது காலத்துக்குப் பிறகு 10 அல்லது 12 ஆண்டுகள் நிலையான ஆண்டு வருமானத்தை தேர்வு செய்யலாம். விவரங்கள் காப்பீட்டு நிறுவனத்தின் இணையதளத்தில் இருந்து எடுக்கப்பட்டவை; பலன்கள், வரம்புகள் மற்றும் பிரீமியம் பாலிசி விதிமுறைகளைப் பொறுத்தது, வாங்கும் முன் ஆலோசகரிடம் உறுதிப்படுத்தவும்.",
+   "features": [
+    "உத்தரவாத முதிர்வு: காலம் முடிவில் ஒரே தொகை, சந்தை ஆபத்து இல்லை",
+    "உத்தரவாத வருமானம்: காலத்துக்குப் பிறகு 10 அல்லது 12 ஆண்டுகள் நிலையான ஆண்டு வருமானம்",
+    "முழுவதும் ஆயுள் காப்பீடு",
+    "இறப்பு பலன்: இறப்பு காப்பீட்டு தொகை மற்றும் சேர்ந்த உத்தரவாத கூடுதல்",
+    "வருமான வரி சட்டப்படி வரி சலுகைகள் (மாறக்கூடும்)"
+   ]
+  }
+ },
+ {
+  "slug": "hdfc-click-2-invest-plus",
+  "category": "life",
+  "insurer": "HDFC Life Insurance",
+  "motif": "chart",
+  "badge": "shield",
+  "featured": false,
+  "en": {
+   "name": "HDFC Life Click 2 Invest Plus",
+   "summary": "A unit linked plan with 12 fund options and protection for your family.",
+   "desc": "A unit linked, non-participating individual life insurance savings plan that offers market-linked returns along with financial protection for your family. Details are from the insurer's own website; benefits, limits and premiums depend on the policy terms, so confirm with your advisor before buying. Unit linked plans carry market risk.",
+   "features": [
+    "12 fund options to match your preference",
+    "Switch between funds at any time",
+    "Fund value at maturity, or take it in instalments with the Settlement Option",
+    "Partial withdrawals after 5 policy years (life assured at least 18)",
+    "Flexible policy and premium payment terms",
+    "Tax benefits as per prevailing tax laws"
+   ]
+  },
+  "ta": {
+   "name": "HDFC Life Click 2 Invest Plus",
+   "summary": "12 நிதி விருப்பங்களுடனும் குடும்ப பாதுகாப்புடனும் யூனிட் இணைந்த திட்டம்.",
+   "desc": "சந்தை இணைந்த வருமானத்துடன் குடும்பத்துக்கு நிதி பாதுகாப்பும் வழங்கும் யூனிட் இணைந்த, பங்கேற்பு இல்லாத தனிநபர் ஆயுள் காப்பீட்டு சேமிப்பு திட்டம். விவரங்கள் காப்பீட்டு நிறுவனத்தின் இணையதளத்தில் இருந்து எடுக்கப்பட்டவை; பலன்கள், வரம்புகள் மற்றும் பிரீமியம் பாலிசி விதிமுறைகளைப் பொறுத்தது, வாங்கும் முன் ஆலோசகரிடம் உறுதிப்படுத்தவும். யூனிட் இணைந்த திட்டங்களில் சந்தை ஆபத்து உண்டு.",
+   "features": [
+    "உங்கள் விருப்பத்துக்கேற்ற 12 நிதி விருப்பங்கள்",
+    "எப்போது வேண்டுமானாலும் நிதிகளுக்கிடையே மாற்றலாம்",
+    "முதிர்வில் நிதி மதிப்பு, அல்லது செட்டில்மென்ட் விருப்பத்தில் தவணைகளில் பெறலாம்",
+    "5 பாலிசி ஆண்டுகளுக்குப் பிறகு பகுதி பணம் எடுக்கலாம் (காப்பீடு பெறுபவர் குறைந்தது 18 வயது)",
+    "நெகிழ்வான பாலிசி மற்றும் பிரீமியம் செலுத்தும் காலம்",
+    "நடைமுறை வரி சட்டப்படி வரி சலுகைகள்"
+   ]
+  }
+ },
+ {
+  "slug": "hdfc-pension-guaranteed",
+  "category": "life",
+  "insurer": "HDFC Life Insurance",
+  "motif": "sun",
+  "badge": "coins",
+  "featured": false,
+  "en": {
+   "name": "HDFC Life Pension Guaranteed Plan",
+   "summary": "A single premium annuity that pays a guaranteed income for life.",
+   "desc": "A single premium, non-participating, non-linked annuity plan that gives a regular guaranteed income for life after retirement, with immediate or deferred annuity. Details are from the insurer's own website; benefits, limits and premiums depend on the policy terms, so confirm with your advisor before buying.",
+   "features": [
+    "Single premium annuity for a lifelong regular income",
+    "Immediate or deferred annuity (deferment 1 to 10 years)",
+    "Annuity monthly, quarterly, half-yearly or yearly",
+    "Single life or joint life options",
+    "Return of Purchase Price option for your nominee",
+    "Top Up option to increase annuity payouts"
+   ]
+  },
+  "ta": {
+   "name": "HDFC Life Pension Guaranteed Plan",
+   "summary": "வாழ்நாள் முழுவதும் உத்தரவாத வருமானம் வழங்கும் ஒற்றை பிரீமியம் ஆண்யூட்டி.",
+   "desc": "ஓய்வுக்குப் பிறகு வாழ்நாள் முழுவதும் வழக்கமான உத்தரவாத வருமானம் வழங்கும் ஒற்றை பிரீமியம், பங்கேற்பு இல்லாத, இணைக்கப்படாத ஆண்யூட்டி திட்டம்; உடனடி அல்லது ஒத்திவைக்கப்பட்ட ஆண்யூட்டியுடன். விவரங்கள் காப்பீட்டு நிறுவனத்தின் இணையதளத்தில் இருந்து எடுக்கப்பட்டவை; பலன்கள், வரம்புகள் மற்றும் பிரீமியம் பாலிசி விதிமுறைகளைப் பொறுத்தது, வாங்கும் முன் ஆலோசகரிடம் உறுதிப்படுத்தவும்.",
+   "features": [
+    "வாழ்நாள் வழக்கமான வருமானத்துக்கு ஒற்றை பிரீமியம் ஆண்யூட்டி",
+    "உடனடி அல்லது ஒத்திவைக்கப்பட்ட ஆண்யூட்டி (ஒத்திவைப்பு 1 முதல் 10 ஆண்டு)",
+    "மாதாந்திர, காலாண்டு, அரையாண்டு அல்லது ஆண்டு ஆண்யூட்டி",
+    "தனி வாழ்க்கை அல்லது கூட்டு வாழ்க்கை விருப்பங்கள்",
+    "நாமினிக்கு கொள்முதல் விலை திரும்ப வரும் விருப்பம்",
+    "ஆண்யூட்டி தொகையை உயர்த்த டாப்-அப் விருப்பம்"
+   ]
+  }
+ },
+ {
+  "slug": "lic-new-tech-term",
+  "category": "life",
+  "insurer": "LIC",
+  "motif": "shield",
+  "badge": "umbrella",
+  "featured": true,
+  "en": {
+   "name": "LIC's New Tech-Term",
+   "summary": "A pure term plan with high cover and a choice of level or increasing sum assured.",
+   "desc": "A pure risk, online term plan from LIC for people who want high life cover for their family, with level or increasing cover and the option to pay the death benefit in instalments. Details are from the insurer's own website; benefits, limits and premiums depend on the policy terms, so confirm with your advisor before buying.",
+   "features": [
+    "Pure risk plan: no maturity benefit",
+    "Entry age 18 to 65 years; maximum maturity age 80 years",
+    "Minimum basic sum assured ₹50 lakh, no upper limit",
+    "Level or increasing sum assured (increases 10% a year from year 6 to year 15, up to double)",
+    "Option to receive death benefit in instalments",
+    "Special rates for women; separate non-smoker and smoker rates"
+   ]
+  },
+  "ta": {
+   "name": "LIC's New Tech-Term",
+   "summary": "அதிக காப்பீடு மற்றும் நிலையான அல்லது உயரும் காப்பீட்டு தொகை தேர்வுடன் தூய டெர்ம் திட்டம்.",
+   "desc": "குடும்பத்துக்கு அதிக ஆயுள் காப்பீடு விரும்புபவர்களுக்கான எல்ஐசியின் தூய ஆபத்து, ஆன்லைன் டெர்ம் திட்டம்; நிலையான அல்லது உயரும் காப்பீடு மற்றும் இறப்பு பலனை தவணைகளில் வழங்கும் தேர்வுடன். விவரங்கள் காப்பீட்டு நிறுவனத்தின் இணையதளத்தில் இருந்து எடுக்கப்பட்டவை; பலன்கள், வரம்புகள் மற்றும் பிரீமியம் பாலிசி விதிமுறைகளைப் பொறுத்தது, வாங்கும் முன் ஆலோசகரிடம் உறுதிப்படுத்தவும்.",
+   "features": [
+    "தூய ஆபத்து திட்டம்: முதிர்வு பலன் இல்லை",
+    "சேரும் வயது 18 முதல் 65; அதிகபட்ச முதிர்வு வயது 80",
+    "குறைந்தபட்ச அடிப்படை காப்பீட்டு தொகை ₹50 லட்சம், உச்ச வரம்பு இல்லை",
+    "நிலையான அல்லது உயரும் காப்பீட்டு தொகை (6 முதல் 15ஆம் ஆண்டு வரை ஆண்டுக்கு 10% உயர்ந்து இரு மடங்கு வரை)",
+    "இறப்பு பலனை தவணைகளில் பெறும் விருப்பம்",
+    "பெண்களுக்கு சிறப்பு விகிதம்; புகைபிடிக்காதவர்/புகைபிடிப்பவர் தனி விகிதம்"
+   ]
+  }
+ },
+ {
+  "slug": "lic-jeevan-labh",
+  "category": "life",
+  "insurer": "LIC",
+  "motif": "tree",
+  "badge": "coins",
+  "featured": false,
+  "en": {
+   "name": "LIC's Jeevan Labh",
+   "summary": "A limited premium endowment plan with bonuses and life cover.",
+   "desc": "A participating, limited premium endowment plan that combines protection with savings. You pay premiums for a shorter period and receive the sum assured with bonuses at maturity. Details are from the insurer's own website; benefits, limits and premiums depend on the policy terms, so confirm with your advisor before buying.",
+   "features": [
+    "Policy term / premium paying term: 16/10, 21/15 or 25/16 years",
+    "Entry age from 8 years; maximum 59 (16-year term), 54 (21-year) or 50 (25-year)",
+    "Maximum maturity age 75 years; minimum basic sum assured ₹2 lakh",
+    "Maturity: sum assured plus simple reversionary bonuses and final additional bonus",
+    "Option to receive death benefit in instalments over 5, 10 or 15 years",
+    "Participates in the profits of the Corporation"
+   ]
+  },
+  "ta": {
+   "name": "LIC's Jeevan Labh",
+   "summary": "போனஸ் மற்றும் ஆயுள் காப்பீட்டுடன் வரையறுக்கப்பட்ட பிரீமியம் எண்டோமென்ட் திட்டம்.",
+   "desc": "பாதுகாப்பையும் சேமிப்பையும் இணைக்கும் பங்கேற்பு, வரையறுக்கப்பட்ட பிரீமியம் எண்டோமென்ட் திட்டம். குறுகிய காலம் பிரீமியம் செலுத்தி, முதிர்வில் காப்பீட்டு தொகையுடன் போனஸ் பெறலாம். விவரங்கள் காப்பீட்டு நிறுவனத்தின் இணையதளத்தில் இருந்து எடுக்கப்பட்டவை; பலன்கள், வரம்புகள் மற்றும் பிரீமியம் பாலிசி விதிமுறைகளைப் பொறுத்தது, வாங்கும் முன் ஆலோசகரிடம் உறுதிப்படுத்தவும்.",
+   "features": [
+    "பாலிசி காலம் / பிரீமியம் செலுத்தும் காலம்: 16/10, 21/15 அல்லது 25/16 ஆண்டுகள்",
+    "சேரும் வயது 8 முதல்; அதிகபட்சம் 59 (16 ஆண்டு), 54 (21 ஆண்டு) அல்லது 50 (25 ஆண்டு)",
+    "அதிகபட்ச முதிர்வு வயது 75; குறைந்தபட்ச அடிப்படை காப்பீட்டு தொகை ₹2 லட்சம்",
+    "முதிர்வு: காப்பீட்டு தொகையுடன் எளிய மீளுருவாக்க போனஸ் மற்றும் இறுதி கூடுதல் போனஸ்",
+    "இறப்பு பலனை 5, 10 அல்லது 15 ஆண்டுகளில் தவணைகளில் பெறும் விருப்பம்",
+    "கழகத்தின் லாபங்களில் பங்கேற்கும்"
+   ]
+  }
+ },
+ {
+  "slug": "lic-amritbaal",
+  "category": "life",
+  "insurer": "LIC",
+  "motif": "cap",
+  "badge": "shield",
+  "featured": false,
+  "en": {
+   "name": "LIC's Amritbaal",
+   "summary": "A child plan that builds a guaranteed fund for education and future needs.",
+   "desc": "A non-linked child plan from LIC that combines protection and savings for your child's future, with guaranteed additions and a choice of single or limited premium payment. Details are from the insurer's own website; benefits, limits and premiums depend on the policy terms, so confirm with your advisor before buying.",
+   "features": [
+    "Child entry age: 30 days completed to 13 years",
+    "Maturity age 18 to 25 years, chosen by you",
+    "Single premium, or limited premium for 5, 6 or 7 years",
+    "Guaranteed additions on the sum assured",
+    "Option to receive benefit in instalments; optional premium waiver rider",
+    "Minimum basic sum assured ₹2 lakh"
+   ]
+  },
+  "ta": {
+   "name": "LIC's Amritbaal",
+   "summary": "கல்வி மற்றும் எதிர்கால தேவைகளுக்கு உத்தரவாத நிதியை உருவாக்கும் குழந்தைகள் திட்டம்.",
+   "desc": "குழந்தையின் எதிர்காலத்துக்கு பாதுகாப்பையும் சேமிப்பையும் இணைக்கும் எல்ஐசியின் இணைக்கப்படாத குழந்தைகள் திட்டம்; உத்தரவாத கூடுதல் மற்றும் ஒற்றை அல்லது வரையறுக்கப்பட்ட பிரீமியம் தேர்வுடன். விவரங்கள் காப்பீட்டு நிறுவனத்தின் இணையதளத்தில் இருந்து எடுக்கப்பட்டவை; பலன்கள், வரம்புகள் மற்றும் பிரீமியம் பாலிசி விதிமுறைகளைப் பொறுத்தது, வாங்கும் முன் ஆலோசகரிடம் உறுதிப்படுத்தவும்.",
+   "features": [
+    "குழந்தை சேரும் வயது: 30 நாள் முடிந்தது முதல் 13 ஆண்டு வரை",
+    "முதிர்வு வயது 18 முதல் 25, நீங்கள் தேர்வு செய்யலாம்",
+    "ஒற்றை பிரீமியம் அல்லது 5, 6 அல்லது 7 ஆண்டு வரையறுக்கப்பட்ட பிரீமியம்",
+    "காப்பீட்டு தொகையின் மீது உத்தரவாத கூடுதல்",
+    "பலனை தவணைகளில் பெறும் விருப்பம்; விருப்ப பிரீமியம் தள்ளுபடி ரைடர்",
+    "குறைந்தபட்ச அடிப்படை காப்பீட்டு தொகை ₹2 லட்சம்"
+   ]
+  }
+ },
+ {
+  "slug": "lic-jeevan-umang",
+  "category": "life",
+  "insurer": "LIC",
+  "motif": "tree",
+  "badge": "umbrella",
+  "featured": false,
+  "en": {
+   "name": "LIC's Jeevan Umang",
+   "summary": "A whole life plan with a yearly survival benefit and cover up to age 100.",
+   "desc": "A participating whole life plan that pays a regular survival benefit every year after the premium paying term and gives life cover for the whole life, up to 100 years of age. Details are from the insurer's own website; benefits, limits and premiums depend on the policy terms, so confirm with your advisor before buying.",
+   "features": [
+    "Whole life cover: policy term is 100 minus age at entry",
+    "Premium paying term of 15, 20, 25 or 30 years",
+    "Survival benefit of 8% of basic sum assured every year after the premium paying term",
+    "Maturity: sum assured plus vested bonuses and final additional bonus",
+    "Entry age from 30 days; minimum basic sum assured ₹2 lakh"
+   ]
+  },
+  "ta": {
+   "name": "LIC's Jeevan Umang",
+   "summary": "ஆண்டு உயிர்வாழ் பலனுடன் 100 வயது வரை காப்பீடு வழங்கும் முழு ஆயுள் திட்டம்.",
+   "desc": "பிரீமியம் செலுத்தும் காலத்துக்குப் பிறகு ஒவ்வொரு ஆண்டும் வழக்கமான உயிர்வாழ் பலன் வழங்கி, 100 வயது வரை முழு ஆயுள் காப்பீடு அளிக்கும் பங்கேற்பு திட்டம். விவரங்கள் காப்பீட்டு நிறுவனத்தின் இணையதளத்தில் இருந்து எடுக்கப்பட்டவை; பலன்கள், வரம்புகள் மற்றும் பிரீமியம் பாலிசி விதிமுறைகளைப் பொறுத்தது, வாங்கும் முன் ஆலோசகரிடம் உறுதிப்படுத்தவும்.",
+   "features": [
+    "முழு ஆயுள் காப்பீடு: பாலிசி காலம் 100 − சேரும் வயது",
+    "பிரீமியம் செலுத்தும் காலம் 15, 20, 25 அல்லது 30 ஆண்டுகள்",
+    "பிரீமியம் செலுத்தும் காலத்துக்குப் பிறகு ஆண்டுதோறும் அடிப்படை காப்பீட்டு தொகையின் 8% உயிர்வாழ் பலன்",
+    "முதிர்வு: காப்பீட்டு தொகையுடன் சேர்ந்த போனஸ் மற்றும் இறுதி கூடுதல் போனஸ்",
+    "30 நாள் முதல் சேரலாம்; குறைந்தபட்ச அடிப்படை காப்பீட்டு தொகை ₹2 லட்சம்"
+   ]
+  }
+ },
+ {
+  "slug": "lic-jeevan-akshay-vii",
+  "category": "life",
+  "insurer": "LIC",
+  "motif": "sun",
+  "badge": "coins",
+  "featured": false,
+  "en": {
+   "name": "LIC's Jeevan Akshay-VII",
+   "summary": "An immediate annuity plan that pays a regular income for life.",
+   "desc": "An immediate annuity plan from LIC for a regular retirement income. Pay a one-time purchase price and choose the annuity option that suits you and your family. Details are from the insurer's own website; benefits, limits and premiums depend on the policy terms, so confirm with your advisor before buying.",
+   "features": [
+    "Immediate annuity: income starts right after you buy",
+    "Annuity for life, or with a guaranteed period of 5, 10, 15 or 20 years",
+    "Life annuity with return of purchase price to the nominee",
+    "Annuity increasing at a simple 3% a year",
+    "Joint life options for a spouse",
+    "Death benefit can be paid in a lump sum or as an annuity"
+   ]
+  },
+  "ta": {
+   "name": "LIC's Jeevan Akshay-VII",
+   "summary": "வாழ்நாள் முழுவதும் வழக்கமான வருமானம் வழங்கும் உடனடி ஆண்யூட்டி திட்டம்.",
+   "desc": "ஓய்வு கால வழக்கமான வருமானத்துக்கான எல்ஐசியின் உடனடி ஆண்யூட்டி திட்டம். ஒரு முறை கொள்முதல் விலை செலுத்தி, உங்களுக்கும் குடும்பத்துக்கும் ஏற்ற ஆண்யூட்டி விருப்பத்தை தேர்வு செய்யலாம். விவரங்கள் காப்பீட்டு நிறுவனத்தின் இணையதளத்தில் இருந்து எடுக்கப்பட்டவை; பலன்கள், வரம்புகள் மற்றும் பிரீமியம் பாலிசி விதிமுறைகளைப் பொறுத்தது, வாங்கும் முன் ஆலோசகரிடம் உறுதிப்படுத்தவும்.",
+   "features": [
+    "உடனடி ஆண்யூட்டி: வாங்கியவுடன் வருமானம் தொடங்கும்",
+    "வாழ்நாள் ஆண்யூட்டி, அல்லது 5, 10, 15 அல்லது 20 ஆண்டு உத்தரவாத காலத்துடன்",
+    "நாமினிக்கு கொள்முதல் விலை திரும்ப வரும் வாழ்நாள் ஆண்யூட்டி",
+    "ஆண்டுக்கு எளிய 3% உயரும் ஆண்யூட்டி",
+    "துணைவருக்கு கூட்டு வாழ்க்கை விருப்பங்கள்",
+    "இறப்பு பலனை ஒரே தொகையாகவோ ஆண்யூட்டியாகவோ பெறலாம்"
+   ]
+  }
+ },
+ {
+  "slug": "iffco-car-comprehensive",
+  "category": "vehicle",
+  "insurer": "IFFCO-Tokio General Insurance",
+  "motif": "car",
+  "badge": "shield",
+  "featured": true,
+  "en": {
+   "name": "IFFCO-Tokio Comprehensive Car Insurance",
+   "summary": "Complete cover for your car's own damage and third-party liability.",
+   "desc": "A one-stop car policy that combines the mandatory third-party cover with protection for damage to your own car, which you can strengthen with add-ons. Details are from the insurer's own website; benefits, limits and premiums depend on the policy terms, so confirm with your advisor before buying.",
+   "features": [
+    "Own damage from accidents, fire, theft and natural calamities such as floods and cyclones",
+    "Third-party liability cover as required by law",
+    "Zero Depreciation (bumper-to-bumper) add-on",
+    "Engine and gearbox protection add-on",
+    "Consumables, key replacement and tyre protection add-ons",
+    "Roadside assistance add-on",
+    "Cashless repairs at network garages"
+   ]
+  },
+  "ta": {
+   "name": "IFFCO-Tokio Comprehensive Car Insurance",
+   "summary": "உங்கள் காரின் சொந்த சேதம் மற்றும் மூன்றாம் தரப்பு பொறுப்புக்கான முழுமையான காப்பீடு.",
+   "desc": "கட்டாய மூன்றாம் தரப்பு காப்பீட்டுடன் உங்கள் காரின் சொந்த சேதத்துக்கான பாதுகாப்பையும் இணைக்கும் ஒரே பாலிசி; ஆட்-ஆன்களால் மேலும் வலுப்படுத்தலாம். விவரங்கள் காப்பீட்டு நிறுவனத்தின் இணையதளத்தில் இருந்து எடுக்கப்பட்டவை; பலன்கள், வரம்புகள் மற்றும் பிரீமியம் பாலிசி விதிமுறைகளைப் பொறுத்தது, வாங்கும் முன் ஆலோசகரிடம் உறுதிப்படுத்தவும்.",
+   "features": [
+    "விபத்து, தீ, திருட்டு மற்றும் வெள்ளம், புயல் போன்ற இயற்கை பேரிடர்களால் சொந்த சேதம்",
+    "சட்டப்படி தேவையான மூன்றாம் தரப்பு பொறுப்பு காப்பீடு",
+    "ஜீரோ டிப்ரிசியேஷன் (பம்பர்-டு-பம்பர்) ஆட்-ஆன்",
+    "எஞ்சின் மற்றும் கியர்பாக்ஸ் பாதுகாப்பு ஆட்-ஆன்",
+    "கன்சூமபிள்ஸ், சாவி மாற்றம் மற்றும் டயர் பாதுகாப்பு ஆட்-ஆன்கள்",
+    "சாலையோர உதவி ஆட்-ஆன்",
+    "நெட்வொர்க் கேரேஜ்களில் பணமில்லா பழுது"
+   ]
+  }
+ },
+ {
+  "slug": "iffco-two-wheeler",
+  "category": "vehicle",
+  "insurer": "IFFCO-Tokio General Insurance",
+  "motif": "scooter",
+  "badge": "shield",
+  "featured": false,
+  "en": {
+   "name": "IFFCO-Tokio Two Wheeler Insurance",
+   "summary": "Cover for your bike or scooter: damage, theft and third-party liability.",
+   "desc": "Bike insurance that protects your two-wheeler against accidents, theft and natural calamities and covers your legal liability to third parties, with cashless repairs at network garages. Details are from the insurer's own website; benefits, limits and premiums depend on the policy terms, so confirm with your advisor before buying.",
+   "features": [
+    "Third-party liability cover, mandatory by law",
+    "Own damage cover for accidents, theft, fire and natural disasters (optional)",
+    "Cashless repair at network garages",
+    "Paperless, quick settlement for minor damage claims up to ₹50,000",
+    "Choose the cover options that fit you",
+    "Round-the-clock claim support"
+   ]
+  },
+  "ta": {
+   "name": "IFFCO-Tokio Two Wheeler Insurance",
+   "summary": "உங்கள் பைக் அல்லது ஸ்கூட்டருக்கான காப்பீடு: சேதம், திருட்டு மற்றும் மூன்றாம் தரப்பு பொறுப்பு.",
+   "desc": "விபத்து, திருட்டு மற்றும் இயற்கை பேரிடர்களிலிருந்து உங்கள் இருசக்கர வாகனத்தை பாதுகாத்து, மூன்றாம் தரப்புக்கான சட்டப் பொறுப்பையும் உள்ளடக்கும் பைக் காப்பீடு; நெட்வொர்க் கேரேஜ்களில் பணமில்லா பழுதுடன். விவரங்கள் காப்பீட்டு நிறுவனத்தின் இணையதளத்தில் இருந்து எடுக்கப்பட்டவை; பலன்கள், வரம்புகள் மற்றும் பிரீமியம் பாலிசி விதிமுறைகளைப் பொறுத்தது, வாங்கும் முன் ஆலோசகரிடம் உறுதிப்படுத்தவும்.",
+   "features": [
+    "சட்டப்படி கட்டாயமான மூன்றாம் தரப்பு பொறுப்பு காப்பீடு",
+    "விபத்து, திருட்டு, தீ மற்றும் பேரிடர்களுக்கான சொந்த சேத காப்பீடு (விருப்பம்)",
+    "நெட்வொர்க் கேரேஜ்களில் பணமில்லா பழுது",
+    "₹50,000 வரை சிறு சேத கிளைம்களுக்கு காகிதமில்லா, விரைவான தீர்வு",
+    "உங்களுக்கு ஏற்ற காப்பீட்டு விருப்பங்களை தேர்வு செய்யலாம்",
+    "24 மணி நேர கிளைம் உதவி"
+   ]
+  }
+ },
+ {
+  "slug": "iffco-family-health",
+  "category": "health",
+  "insurer": "IFFCO-Tokio General Insurance",
+  "motif": "family",
+  "badge": "heart",
+  "featured": false,
+  "en": {
+   "name": "IFFCO-Tokio Family Health Insurance",
+   "summary": "A family floater that can also cover dependent relatives.",
+   "desc": "A family floater health plan covering you, your spouse, children and parents under one policy. IFFCO-Tokio also allows dependent relatives, such as siblings and in-laws, to be covered. Details are from the insurer's own website; benefits, limits and premiums depend on the policy terms, so confirm with your advisor before buying.",
+   "features": [
+    "One policy for the whole family",
+    "Dependent relatives can also be covered",
+    "Cashless treatment at network hospitals",
+    "Pre and post hospitalisation costs, scans and diagnostics",
+    "380+ day care procedures covered",
+    "Ambulance cover and preventive health check-ups within plan limits",
+    "Critical illness add-on can double the sum insured; wellness rewards"
+   ]
+  },
+  "ta": {
+   "name": "IFFCO-Tokio Family Health Insurance",
+   "summary": "சார்ந்த உறவினர்களையும் உள்ளடக்கக்கூடிய குடும்ப காப்பீடு.",
+   "desc": "நீங்கள், துணைவர், குழந்தைகள் மற்றும் பெற்றோரை ஒரே பாலிசியில் உள்ளடக்கும் குடும்ப உடல்நல திட்டம். சகோதரர்கள், மாமனார்/மாமியார் போன்ற சார்ந்த உறவினர்களையும் இஃப்கோ-டோக்கியோ உள்ளடக்க அனுமதிக்கிறது. விவரங்கள் காப்பீட்டு நிறுவனத்தின் இணையதளத்தில் இருந்து எடுக்கப்பட்டவை; பலன்கள், வரம்புகள் மற்றும் பிரீமியம் பாலிசி விதிமுறைகளைப் பொறுத்தது, வாங்கும் முன் ஆலோசகரிடம் உறுதிப்படுத்தவும்.",
+   "features": [
+    "முழு குடும்பத்துக்கும் ஒரே பாலிசி",
+    "சார்ந்த உறவினர்களையும் உள்ளடக்கலாம்",
+    "நெட்வொர்க் மருத்துவமனைகளில் பணமில்லா சிகிச்சை",
+    "மருத்துவமனைக்கு முன் மற்றும் பின் செலவுகள், ஸ்கேன் மற்றும் பரிசோதனைகள்",
+    "380+ பகல்நேர சிகிச்சைகள் காப்பீடு",
+    "திட்ட வரம்புகளுக்குள் ஆம்புலன்ஸ் மற்றும் தடுப்பு உடல்நல பரிசோதனை",
+    "தீவிர நோய் ஆட்-ஆன் காப்பீட்டு தொகையை இரட்டிப்பாக்கலாம்; ஆரோக்கிய வெகுமதிகள்"
+   ]
+  }
+ },
+ {
+  "slug": "iffco-personal-accident",
+  "category": "health",
+  "insurer": "IFFCO-Tokio General Insurance",
+  "motif": "accident",
+  "badge": "shield",
+  "featured": false,
+  "en": {
+   "name": "IFFCO-Tokio Individual Personal Accident Policy",
+   "summary": "A fixed lump sum if an accident causes death or disability.",
+   "desc": "A fixed-benefit personal accident plan that pays a lump sum for death, permanent disability or temporary disability caused by an accident. Details are from the insurer's own website; benefits, limits and premiums depend on the policy terms, so confirm with your advisor before buying.",
+   "features": [
+    "Accidental death benefit for your dependants or nominee",
+    "Permanent total or partial disability benefit",
+    "Temporary total disability benefit",
+    "Cover for loss of income if an accident leads to loss of employment",
+    "Education benefit for dependent children",
+    "Ambulance and hospital expense cover"
+   ]
+  },
+  "ta": {
+   "name": "IFFCO-Tokio Individual Personal Accident Policy",
+   "summary": "விபத்தால் மரணம் அல்லது ஊனம் ஏற்பட்டால் நிலையான ஒரே தொகை.",
+   "desc": "விபத்தால் ஏற்படும் மரணம், நிரந்தர ஊனம் அல்லது தற்காலிக ஊனத்துக்கு ஒரே தொகை வழங்கும் நிலையான பலன் தனிநபர் விபத்து திட்டம். விவரங்கள் காப்பீட்டு நிறுவனத்தின் இணையதளத்தில் இருந்து எடுக்கப்பட்டவை; பலன்கள், வரம்புகள் மற்றும் பிரீமியம் பாலிசி விதிமுறைகளைப் பொறுத்தது, வாங்கும் முன் ஆலோசகரிடம் உறுதிப்படுத்தவும்.",
+   "features": [
+    "சார்ந்தவர்கள் அல்லது நாமினிக்கு விபத்து மரண பலன்",
+    "நிரந்தர முழு அல்லது பகுதி ஊன பலன்",
+    "தற்காலிக முழு ஊன பலன்",
+    "விபத்தால் வேலை இழந்தால் வருமான இழப்பு காப்பீடு",
+    "சார்ந்த குழந்தைகளுக்கு கல்வி பலன்",
+    "ஆம்புலன்ஸ் மற்றும் மருத்துவமனை செலவு காப்பீடு"
+   ]
+  }
+ },
+ {
+  "slug": "united-india-private-car-package",
+  "category": "vehicle",
+  "insurer": "United India Insurance",
+  "motif": "car",
+  "badge": "shield",
+  "featured": false,
+  "en": {
+   "name": "United India Private Car Package Policy",
+   "summary": "Own damage plus third-party liability for your private car.",
+   "desc": "United India's Motor Private Car Package Policy covers loss or damage to your own car and your liability to third parties, with optional add-ons such as zero depreciation, engine protection, consumables, return to invoice and roadside assistance. Details are from United India's published documents and public listings; confirm the current terms with your advisor before buying.",
+   "features": [
+    "Section 1: loss or damage to your own car",
+    "Section 2: legal liability to third parties",
+    "Optional add-ons: zero depreciation, engine protect, consumables, return to invoice",
+    "Roadside assistance and personal belongings add-ons are commonly offered",
+    "Personal accident cover for the owner-driver as per the policy",
+    "Cashless repairs at network garages"
+   ]
+  },
+  "ta": {
+   "name": "United India Private Car Package Policy",
+   "summary": "உங்கள் தனியார் காருக்கான சொந்த சேதம் மற்றும் மூன்றாம் தரப்பு பொறுப்பு.",
+   "desc": "யுனைடெட் இந்தியாவின் மோட்டார் தனியார் கார் பேக்கேஜ் பாலிசி உங்கள் காரின் இழப்பு அல்லது சேதத்தையும், மூன்றாம் தரப்புக்கான உங்கள் பொறுப்பையும் உள்ளடக்கும்; ஜீரோ டிப்ரிசியேஷன், எஞ்சின் பாதுகாப்பு, கன்சூமபிள்ஸ், ரிட்டர்ன் டு இன்வாய்ஸ் மற்றும் சாலையோர உதவி போன்ற விருப்ப ஆட்-ஆன்களுடன். விவரங்கள் யுனைடெட் இந்தியா வெளியிட்ட ஆவணங்கள் மற்றும் பொது பட்டியல்களில் இருந்து; வாங்கும் முன் தற்போதைய விதிமுறைகளை ஆலோசகரிடம் உறுதிப்படுத்தவும்.",
+   "features": [
+    "பிரிவு 1: உங்கள் காரின் இழப்பு அல்லது சேதம்",
+    "பிரிவு 2: மூன்றாம் தரப்புக்கான சட்டப் பொறுப்பு",
+    "விருப்ப ஆட்-ஆன்கள்: ஜீரோ டிப்ரிசியேஷன், எஞ்சின் பாதுகாப்பு, கன்சூமபிள்ஸ், ரிட்டர்ன் டு இன்வாய்ஸ்",
+    "சாலையோர உதவி மற்றும் தனிப்பட்ட பொருட்கள் ஆட்-ஆன்கள் பொதுவாக கிடைக்கும்",
+    "பாலிசியின்படி உரிமையாளர்-ஓட்டுநருக்கு தனிநபர் விபத்து காப்பீடு",
+    "நெட்வொர்க் கேரேஜ்களில் பணமில்லா பழுது"
+   ]
+  }
+ },
+ {
+  "slug": "united-india-individual-health",
+  "category": "health",
+  "insurer": "United India Insurance",
+  "motif": "heart",
+  "badge": "cross",
+  "featured": false,
+  "en": {
+   "name": "United India Individual Health Insurance Policy",
+   "summary": "Hospital cover for individuals and families, with plans by age at entry.",
+   "desc": "An indemnity health policy for individuals and families residing in India, offered in different plans (such as Platinum and Gold) depending on your age at entry. Details are from United India's published documents and public listings; confirm the current terms with your advisor before buying.",
+   "features": [
+    "Eligible age as per the policy prospectus (18 to 60 years at entry)",
+    "Plans (Platinum, Gold) based on age at entry",
+    "Individual sum insured, or a family package with a separate sum insured for each member",
+    "Sum insured cannot be changed during the policy term",
+    "Ambulance and hospital daily cash available as add-ons"
+   ]
+  },
+  "ta": {
+   "name": "United India Individual Health Insurance Policy",
+   "summary": "தனிநபர்கள் மற்றும் குடும்பங்களுக்கான மருத்துவமனை காப்பீடு, சேரும் வயதுக்கேற்ப திட்டங்களுடன்.",
+   "desc": "இந்தியாவில் வசிக்கும் தனிநபர்கள் மற்றும் குடும்பங்களுக்கான இழப்பீட்டு அடிப்படையிலான உடல்நல பாலிசி; சேரும் வயதுக்கேற்ப பிளாட்டினம், கோல்ட் போன்ற திட்டங்களில் கிடைக்கும். விவரங்கள் யுனைடெட் இந்தியா வெளியிட்ட ஆவணங்கள் மற்றும் பொது பட்டியல்களில் இருந்து; வாங்கும் முன் தற்போதைய விதிமுறைகளை ஆலோசகரிடம் உறுதிப்படுத்தவும்.",
+   "features": [
+    "பாலிசி விவரக்குறிப்பின்படி தகுதி வயது (சேரும்போது 18 முதல் 60)",
+    "சேரும் வயதுக்கேற்ப திட்டங்கள் (பிளாட்டினம், கோல்ட்)",
+    "தனிநபர் காப்பீட்டு தொகை, அல்லது ஒவ்வொரு உறுப்பினருக்கும் தனி தொகையுடன் குடும்ப தொகுப்பு",
+    "பாலிசி காலத்தில் காப்பீட்டு தொகையை மாற்ற முடியாது",
+    "ஆம்புலன்ஸ் மற்றும் மருத்துவமனை தினசரி பணம் ஆட்-ஆன்களாக கிடைக்கும்"
+   ]
+  }
+ }
+]

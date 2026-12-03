@@ -18,9 +18,9 @@ export default function Error({ error, retry }: { error: unknown; retry: () => v
   }, [error]);
   return (
     <main id="main" className="flex flex-1 items-center bg-paper">
-      <div className="mx-auto flex w-full max-w-[720px] flex-col gap-5 px-5 py-20 md:px-8">
-        <h1 className="font-display text-3xl font-bold md:text-5xl">{c.title}</h1>
-        <p className="text-base text-muted md:text-lg">{c.text}</p>
+      <div className="mx-auto flex w-full max-w-[720px] flex-col gap-5 px-5 py-12 md:px-8">
+        <h1 className="font-display text-2xl font-bold md:text-4xl">{c.title}</h1>
+        <p className="text-base text-muted md:text-[1.0625rem]">{c.text}</p>
         <p className="text-base">
           <a href="tel:+919787920117" className="font-semibold text-ember">+91 97879 20117</a>
           {" · "}

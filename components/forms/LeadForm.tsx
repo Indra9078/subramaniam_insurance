@@ -88,7 +88,7 @@ export function LeadForm(props: Props) {
   if (state.ok && state !== dismissed) {
     const time = (state.time && state.time in f.successTime ? state.time : "any") as keyof typeof f.successTime;
     return (
-      <div role="status" className="flex flex-col gap-4 rounded-[1.5rem] border border-[#bfe5cc] bg-[#e7f5ec] p-6 text-ink md:p-8">
+      <div role="status" className="flex flex-col gap-4 rounded-[1.5rem] border border-[#bfe5cc] bg-[#e7f5ec] p-6 text-ink md:p-6">
         <p className="font-display text-2xl font-bold">{f.successTitle}</p>
         <p className="text-base leading-7">
           {f.successTime[time]} {f.successText}

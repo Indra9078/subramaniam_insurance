@@ -21,7 +21,7 @@ export function ListingCard({
   return (
     <article className="group relative flex flex-col overflow-hidden rounded-[1.75rem] border border-line bg-white transition-transform duration-300 hover:-translate-y-2">
       <div
-        className={`relative flex h-48 items-center justify-center bg-gradient-to-br md:h-52 ${listingCovers[index % listingCovers.length]}`}
+        className={`relative flex h-32 items-center justify-center bg-gradient-to-br sm:h-44 md:h-48 ${listingCovers[index % listingCovers.length]}`}
       >
         {photo ? (
           <Image

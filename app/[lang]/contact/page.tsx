@@ -46,11 +46,11 @@ export default async function ContactPage({ params }: PageProps<"/[lang]/contact
         bgTone="warm"
       />
       <div className="flex-1">
-        <section className="mx-auto w-full max-w-[1240px] px-5 pt-14 md:px-8 md:pt-20">
-          <h2 className="font-display text-[1.75rem] font-bold leading-tight tracking-tight md:text-4xl">
+        <section className="mx-auto w-full max-w-[1240px] px-5 pt-9 md:px-8 md:pt-14">
+          <h2 className="font-display text-[1.5rem] font-bold leading-tight tracking-tight md:text-[1.875rem]">
             {cp.channelsTitle}
           </h2>
-          <ul className="mt-7 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          <ul className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {channels.map((ch) => (
               <li key={ch.t} className={`relative flex flex-col gap-2 rounded-[1.75rem] p-6 transition-transform duration-300 hover:-translate-y-2 ${ch.cls}`}>
                 <h3 className="font-display text-xl font-bold">
@@ -77,11 +77,11 @@ export default async function ContactPage({ params }: PageProps<"/[lang]/contact
 
         <Contact lang={lang} dict={dict} />
 
-        <section className="mx-auto w-full max-w-[1240px] px-5 pb-16 md:px-8 md:pb-24">
-          <h2 className="font-display text-[1.75rem] font-bold leading-tight tracking-tight md:text-4xl">
+        <section className="mx-auto w-full max-w-[1240px] px-5 pb-10 md:px-8 md:pb-16">
+          <h2 className="font-display text-[1.5rem] font-bold leading-tight tracking-tight md:text-[1.875rem]">
             {cp.mapTitle}
           </h2>
-          <div className="mt-7 grid gap-5 lg:grid-cols-[1fr_340px]">
+          <div className="mt-5 grid gap-5 lg:grid-cols-[1fr_340px]">
             <div className="h-72 overflow-hidden rounded-[2rem] border border-white/70 shadow-[0_14px_36px_rgba(60,40,120,.12)] md:h-96">
               <iframe
                 title={cp.mapFrame}

@@ -37,7 +37,7 @@ async function EditListing({ params, searchParams }: PageProps<"/[lang]/account/
           eyebrow={dict.account.listingStatus[data.status as keyof typeof dict.account.listingStatus] ?? data.status}
           title={pick("title") || f.editTitle}
         />
-        <div className="mx-auto flex w-full max-w-[760px] flex-col gap-8 px-5 py-12 md:px-8 md:py-16">
+        <div className="mx-auto flex w-full max-w-[760px] flex-col gap-5 px-5 py-8 md:px-8 md:py-12">
           {(sp.created || sp.saved) && (
             <p role="status" className="rounded-[12px] bg-[#e1f4e8] p-4 text-sm font-semibold text-[#1f7a46]">{sp.created ? f.created : dict.account.saved}</p>
           )}
@@ -47,7 +47,7 @@ async function EditListing({ params, searchParams }: PageProps<"/[lang]/account/
           {editable ? (
             <>
               <UserPhotos listingId={id} photos={photos} dict={dict} />
-              <div className="rounded-[1.75rem] border border-line bg-white p-6 md:p-9">
+              <div className="rounded-[1.75rem] border border-line bg-white p-6 md:p-7">
                 <UserListingForm
                   lang={lang}
                   dict={dict}
@@ -68,7 +68,7 @@ async function EditListing({ params, searchParams }: PageProps<"/[lang]/account/
 
 export default function EditListingPage(props: PageProps<"/[lang]/account/listings/[id]">) {
   return (
-    <Suspense fallback={<main id="main" className="flex flex-1 items-center justify-center p-10 text-muted">…</main>}>
+    <Suspense fallback={<main id="main" className="flex flex-1 items-center justify-center p-7 text-muted">…</main>}>
       <EditListing {...props} />
     </Suspense>
   );

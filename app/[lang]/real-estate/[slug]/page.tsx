@@ -69,7 +69,7 @@ export default async function ListingPage({ params }: PageProps<"/[lang]/real-es
             </Button>
           </div>
         </PageHeader>
-        <div className="flex-1 pt-14 md:pt-20">
+        <div className="flex-1 pt-9 md:pt-14">
           <CtaBand lang={lang} dict={dict} />
         </div>
 </main>
@@ -134,8 +134,8 @@ export default async function ListingPage({ params }: PageProps<"/[lang]/real-es
       </PageHeader>
 
       <div className="flex-1">
-        <div className="mx-auto grid w-full max-w-[1240px] gap-10 px-5 py-12 md:px-8 md:py-20 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] lg:gap-12">
-          <div className="flex min-w-0 flex-col gap-10">
+        <div className="mx-auto grid w-full max-w-[1240px] gap-6 px-5 py-8 md:px-8 md:py-14 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] lg:gap-8">
+          <div className="flex min-w-0 flex-col gap-6">
             <div className="grid grid-cols-2 gap-3 md:gap-4">
               {(listing.photos.length ? listing.photos : [null, null, null]).map((src, i) => (
                 <div
@@ -162,11 +162,11 @@ export default async function ListingPage({ params }: PageProps<"/[lang]/real-es
 
             {listing.description[lang] && (
               <section className="flex flex-col gap-4">
-                <h2 className="font-display text-2xl font-bold md:text-3xl">{d.about}</h2>
+                <h2 className="font-display text-2xl font-bold md:text-2xl">{d.about}</h2>
                 {sample ? (
                   <PlaceholderTag block>{listing.description[lang]}</PlaceholderTag>
                 ) : (
-                  <p className="whitespace-pre-line text-base leading-7 text-muted md:text-lg">
+                  <p className="whitespace-pre-line text-base leading-7 text-muted md:text-[1.0625rem]">
                     {listing.description[lang]}
                   </p>
                 )}
@@ -175,7 +175,7 @@ export default async function ListingPage({ params }: PageProps<"/[lang]/real-es
 
             {listing.features[lang].length > 0 && (
               <section className="flex flex-col gap-4">
-                <h2 className="font-display text-2xl font-bold md:text-3xl">{d.features}</h2>
+                <h2 className="font-display text-2xl font-bold md:text-2xl">{d.features}</h2>
                 <ul className="grid gap-3 sm:grid-cols-2">
                   {listing.features[lang].map((f) => (
                     <li key={f} className="flex gap-3 rounded-2xl border border-line bg-white p-4 text-[15px]">
@@ -206,7 +206,7 @@ export default async function ListingPage({ params }: PageProps<"/[lang]/real-es
                 </div>
               ))}
             </dl>
-            <div className="relative flex flex-col gap-4 overflow-hidden rounded-[1.75rem] bg-gradient-to-br from-iris-800 to-iris-950 p-6 text-iris-50 md:p-8">
+            <div className="relative flex flex-col gap-4 overflow-hidden rounded-[1.75rem] bg-gradient-to-br from-iris-800 to-iris-950 p-6 text-iris-50 md:p-6">
               <div className="pointer-events-none absolute -bottom-20 -right-20 size-60 animate-drift rounded-full bg-[radial-gradient(circle,rgba(242,96,43,.35),transparent_70%)]" />
               <h2 className="relative font-display text-2xl font-bold">{d.enquireTitle}</h2>
               <p className="relative text-[15px] leading-relaxed text-iris-100">{d.enquireText}</p>

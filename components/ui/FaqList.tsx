@@ -32,7 +32,7 @@ export function FaqList({
                 aria-expanded={isOpen}
                 aria-controls={panelId}
                 onClick={() => setOpen(isOpen ? null : i)}
-                className="flex min-h-[68px] w-full items-center justify-between gap-4 px-6 py-3 text-left text-base font-semibold md:px-7 md:text-lg"
+                className="flex min-h-[68px] w-full items-center justify-between gap-4 px-6 py-3 text-left text-base font-semibold md:px-7 md:text-[1.0625rem]"
               >
                 <span>{item.q}</span>
                 <span

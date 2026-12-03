@@ -39,8 +39,8 @@ export function Footer({ lang, dict, waText }: { lang: string; dict: Dictionary;
   };
   return (
     <>
-      <footer className="bg-ink pb-20 text-[#e7e5ec] md:pb-0">
-        <div className="mx-auto flex max-w-[1240px] flex-wrap justify-between gap-8 px-5 py-12 md:px-8">
+      <footer className="bg-ink pb-12 text-[#e7e5ec] md:pb-0">
+        <div className="mx-auto flex max-w-[1240px] flex-wrap justify-between gap-5 px-5 py-8 md:px-8">
           <div className="flex max-w-xl flex-col gap-3">
             <div className="font-display text-xl font-bold">A. Subramaniam</div>
             <p className="text-sm leading-7 text-[#bdbac6]">

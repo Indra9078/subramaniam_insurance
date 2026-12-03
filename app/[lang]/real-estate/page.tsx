@@ -45,13 +45,13 @@ export default async function RealEstatePage({ params }: PageProps<"/[lang]/real
         </div>
       </PageHeader>
       <div className="flex-1">
-        <section className="mx-auto w-full max-w-[1240px] px-5 py-14 md:px-8 md:py-20">
-          <h2 className="font-display text-[2rem] font-bold leading-[1.1] tracking-tight md:text-5xl">
+        <section className="mx-auto w-full max-w-[1240px] px-5 py-9 md:px-8 md:py-14">
+          <h2 className="font-display text-[1.625rem] font-bold leading-[1.1] tracking-tight md:text-4xl">
             {r.servicesTitle}
           </h2>
-          <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
             {r.services.map((s, i) => (
-              <article key={s.t} className={`flex flex-col gap-3 rounded-[1.75rem] p-7 transition-transform duration-300 hover:-translate-y-2 ${serviceAccent[i]}`}>
+              <article key={s.t} className={`flex flex-col gap-3 rounded-[1.75rem] p-5 transition-transform duration-300 hover:-translate-y-2 ${serviceAccent[i]}`}>
                 <h3 className="font-display text-2xl font-bold">{s.t}</h3>
                 <p className="text-[15px] leading-relaxed text-muted">{s.d}</p>
               </article>
@@ -59,11 +59,11 @@ export default async function RealEstatePage({ params }: PageProps<"/[lang]/real
           </div>
         </section>
 
-        <section className="mx-auto w-full max-w-[1240px] px-5 pb-14 md:px-8 md:pb-20">
-          <div className="relative flex flex-col gap-5 overflow-hidden rounded-[2rem] bg-gradient-to-br from-iris-800 to-iris-950 p-7 text-iris-50 md:flex-row md:items-center md:justify-between md:p-10">
+        <section className="mx-auto w-full max-w-[1240px] px-5 pb-9 md:px-8 md:pb-14">
+          <div className="relative flex flex-col gap-5 overflow-hidden rounded-[2rem] bg-gradient-to-br from-iris-800 to-iris-950 p-5 text-iris-50 md:flex-row md:items-center md:justify-between md:p-8">
             <div className="pointer-events-none absolute -bottom-24 -right-16 size-80 animate-drift rounded-full bg-[radial-gradient(circle,rgba(242,96,43,.35),transparent_70%)]" />
             <div className="relative flex max-w-2xl flex-col gap-3">
-              <h2 className="font-display text-[1.75rem] font-bold leading-tight md:text-4xl">{r.listCta.title}</h2>
+              <h2 className="font-display text-[1.5rem] font-bold leading-tight md:text-[1.875rem]">{r.listCta.title}</h2>
               <p className="text-base leading-7 text-iris-100">{r.listCta.text}</p>
               <p className="text-sm text-iris-200">{r.listCta.note}</p>
             </div>
@@ -73,9 +73,9 @@ export default async function RealEstatePage({ params }: PageProps<"/[lang]/real
           </div>
         </section>
 
-        <section id="listings" className="mx-auto w-full max-w-[1240px] scroll-mt-4 px-5 pb-14 md:px-8 md:pb-24">
-          <div className="mb-8 flex flex-wrap items-end justify-between gap-4">
-            <h2 className="font-display text-[2rem] font-bold leading-[1.1] tracking-tight md:text-5xl">
+        <section id="listings" className="mx-auto w-full max-w-[1240px] scroll-mt-4 px-5 pb-9 md:px-8 md:pb-16">
+          <div className="mb-6 flex flex-wrap items-end justify-between gap-4">
+            <h2 className="font-display text-[1.625rem] font-bold leading-[1.1] tracking-tight md:text-4xl">
               {r.listingsTitle}
             </h2>
             {hasSamples && <PlaceholderTag>{r.sampleNote}</PlaceholderTag>}
@@ -83,7 +83,7 @@ export default async function RealEstatePage({ params }: PageProps<"/[lang]/real
           {listings.length > 0 ? (
             <ListingBrowser lang={lang} listings={listings} labels={r} />
           ) : (
-            <p className="rounded-[1.5rem] border border-dashed border-line bg-white p-8 text-muted">
+            <p className="rounded-[1.5rem] border border-dashed border-line bg-white p-6 text-muted">
               {r.noListings}
             </p>
           )}

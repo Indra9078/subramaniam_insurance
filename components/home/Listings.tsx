@@ -16,18 +16,18 @@ export function Listings({
   const l = dict.listings;
   const shown = listings.filter((x) => x.status === "published").slice(0, 3);
   return (
-    <section className="mx-auto w-full max-w-[1240px] px-5 py-12 md:px-8 md:py-24">
-      <h2 className="font-display text-[2rem] font-bold leading-[1.1] tracking-tight md:text-6xl">
+    <section className="mx-auto w-full max-w-[1240px] px-5 py-8 md:px-8 md:py-16">
+      <h2 className="font-display text-[1.625rem] font-bold leading-[1.1] tracking-tight md:text-4xl">
         {l.title}
       </h2>
       {shown.length > 0 ? (
-        <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3 md:mt-11">
+        <div className="mt-7 grid gap-6 sm:grid-cols-2 lg:grid-cols-3 md:mt-11">
           {shown.map((item, i) => (
             <ListingCard key={item.id} lang={lang} listing={item} labels={dict.realEstate} index={i} />
           ))}
         </div>
       ) : (
-        <p className="mt-8 rounded-[1.5rem] border border-dashed border-line bg-white p-8 text-muted">
+        <p className="mt-6 rounded-[1.5rem] border border-dashed border-line bg-white p-6 text-muted">
           {dict.realEstate.noListings}
         </p>
       )}

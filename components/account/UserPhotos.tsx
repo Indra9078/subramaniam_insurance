@@ -61,7 +61,7 @@ export function UserPhotos({ listingId, photos, dict }: { listingId: string; pho
   }
 
   return (
-    <section className="flex flex-col gap-4 rounded-[1.5rem] border border-line bg-white p-5 md:p-7">
+    <section className="flex flex-col gap-4 rounded-[1.5rem] border border-line bg-white p-5 md:p-6">
       <div className="flex flex-wrap items-center justify-between gap-3">
         <h2 className="font-display text-xl font-bold">{f.photosTitle}</h2>
         {photos.length < 10 && (

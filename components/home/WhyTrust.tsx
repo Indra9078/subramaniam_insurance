@@ -9,18 +9,18 @@ export function WhyTrust({ dict }: { dict: Dictionary }) {
   return (
     <section
       id="about"
-      className="relative mt-10 scroll-mt-4 overflow-hidden bg-gradient-to-b from-iris-900 via-iris-800 to-iris-950 text-iris-50 md:mt-24"
+      className="relative mt-7 scroll-mt-4 overflow-hidden bg-gradient-to-b from-iris-900 via-iris-800 to-iris-950 text-iris-50 md:mt-24"
     >
       <div className="pointer-events-none absolute -bottom-32 -left-32 size-[520px] animate-drift rounded-full bg-[radial-gradient(circle,rgba(142,124,255,.5),transparent_65%)] [animation-direction:reverse] [animation-duration:18s]" />
-      <div className="relative mx-auto flex max-w-[1240px] flex-col gap-12 px-5 py-16 md:px-8 md:py-28 lg:flex-row lg:items-center lg:gap-14">
+      <div className="relative mx-auto flex max-w-[1240px] flex-col gap-8 px-5 py-10 md:px-8 md:py-20 lg:flex-row lg:items-center lg:gap-9">
         <div className="flex min-w-0 flex-1 flex-col gap-6 md:gap-7">
           <p className="text-sm font-semibold uppercase tracking-wider text-iris-200">
             {w.tag}
           </p>
-          <h2 className="font-display text-[2rem] font-bold leading-[1.1] tracking-tight md:text-[3.25rem]">
+          <h2 className="font-display text-[1.625rem] font-bold leading-[1.1] tracking-tight md:text-4xl">
             {w.title}
           </h2>
-          <p className="max-w-xl text-base leading-7 text-[#d6d0f0] md:text-lg">
+          <p className="max-w-xl text-base leading-7 text-[#d6d0f0] md:text-[1.0625rem]">
             {w.text} <PlaceholderTag tone="dark">{w.story}</PlaceholderTag>
           </p>
         </div>

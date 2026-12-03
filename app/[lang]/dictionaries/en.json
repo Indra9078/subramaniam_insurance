@@ -704,6 +704,7 @@
     "tryIt": "Try the assistant"
   },
   "plans": {
+    "more": "Show more plans",
     "audienceLabel": "Who is it for",
     "allInsurers": "All insurers",
     "categoryTitle": "Plans in this category",

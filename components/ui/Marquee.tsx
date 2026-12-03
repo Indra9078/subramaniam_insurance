@@ -2,11 +2,11 @@
 export function Marquee({ items }: { items: string[] }) {
   const row = (hidden: boolean) => (
     <div
-      className="flex shrink-0 gap-10 pr-10 md:gap-14 md:pr-14"
+      className="flex shrink-0 gap-6 pr-10 md:gap-9 md:pr-14"
       aria-hidden={hidden || undefined}
     >
       {items.map((item, i) => (
-        <span key={i} className="flex gap-10 md:gap-14">
+        <span key={i} className="flex gap-6 md:gap-9">
           <span>{item}</span>
           <span aria-hidden="true">✦</span>
         </span>

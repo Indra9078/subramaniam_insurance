@@ -31,7 +31,7 @@ export function ListingBrowser({
   );
 
   return (
-    <div className="flex flex-col gap-8">
+    <div className="flex flex-col gap-5">
       <div className="flex flex-col gap-4 rounded-[1.5rem] border border-line bg-white p-5 sm:flex-row sm:items-end sm:gap-5">
         <div className="flex flex-col gap-1.5">
           <label htmlFor="filter-type" className="text-sm font-semibold">
@@ -81,7 +81,7 @@ export function ListingBrowser({
           ))}
         </div>
       ) : (
-        <p className="rounded-[1.5rem] border border-dashed border-line bg-white p-8 text-center text-muted">
+        <p className="rounded-[1.5rem] border border-dashed border-line bg-white p-6 text-center text-muted">
           {labels.empty}
         </p>
       )}

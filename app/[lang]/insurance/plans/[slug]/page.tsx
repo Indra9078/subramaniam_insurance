@@ -53,7 +53,7 @@ export default async function PlanPage({ params }: PageProps<"/[lang]/insurance/
               <Button href={`/${lang}/insurance#plans`} variant="light">{p.back}</Button>
             </div>
           </PageHeader>
-          <div className="flex-1 pt-14 md:pt-20">
+          <div className="flex-1 pt-9 md:pt-14">
             <CtaBand lang={lang} dict={dict} />
           </div>
         </main>
@@ -83,8 +83,8 @@ export default async function PlanPage({ params }: PageProps<"/[lang]/insurance/
             </div>
           )}
         </PageHeader>
-        <div className="mx-auto grid w-full max-w-[1240px] gap-10 px-5 py-12 md:px-8 md:py-20 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] lg:gap-12">
-          <div className="flex min-w-0 flex-col gap-10">
+        <div className="mx-auto grid w-full max-w-[1240px] gap-6 px-5 py-8 md:px-8 md:py-14 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] lg:gap-8">
+          <div className="flex min-w-0 flex-col gap-6">
             <div className="relative h-56 overflow-hidden rounded-[1.75rem] md:h-80">
               {plan.image ? (
                 <Image src={plan.image} alt={name} fill priority sizes="(min-width: 1024px) 700px, 100vw" className="object-cover" />
@@ -94,15 +94,15 @@ export default async function PlanPage({ params }: PageProps<"/[lang]/insurance/
             </div>
             {plan.description[lang] && (
               <section className="flex flex-col gap-4">
-                <h2 className="font-display text-2xl font-bold md:text-3xl">{p.about}</h2>
-                <p className="whitespace-pre-line text-base leading-7 text-muted md:text-lg">
+                <h2 className="font-display text-2xl font-bold md:text-2xl">{p.about}</h2>
+                <p className="whitespace-pre-line text-base leading-7 text-muted md:text-[1.0625rem]">
                   {val(plan.description[lang])}
                 </p>
               </section>
             )}
             {plan.features[lang].length > 0 && (
               <section className="flex flex-col gap-4">
-                <h2 className="font-display text-2xl font-bold md:text-3xl">{p.features}</h2>
+                <h2 className="font-display text-2xl font-bold md:text-2xl">{p.features}</h2>
                 <ul className="grid gap-3 sm:grid-cols-2">
                   {plan.features[lang].map((f) => (
                     <li key={f} className="flex gap-3 rounded-2xl border border-line bg-white p-4 text-[15px]">
@@ -120,7 +120,7 @@ export default async function PlanPage({ params }: PageProps<"/[lang]/insurance/
           </div>
 
           <aside id="request" className="flex min-w-0 scroll-mt-4 flex-col gap-5 lg:sticky lg:top-6 lg:self-start">
-            <div className="flex flex-col gap-4 rounded-[1.75rem] border border-line bg-white p-6 shadow-[0_20px_50px_rgba(43,35,80,.1)] md:p-7">
+            <div className="flex flex-col gap-4 rounded-[1.75rem] border border-line bg-white p-6 shadow-[0_20px_50px_rgba(43,35,80,.1)] md:p-6">
               <h2 className="font-display text-2xl font-bold">{p.requestTitle}</h2>
               <p className="text-[15px] leading-relaxed text-muted">{p.requestSub}</p>
               <Suspense fallback={<p className="text-sm text-muted">…</p>}>

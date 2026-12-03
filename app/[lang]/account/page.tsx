@@ -60,8 +60,8 @@ async function Dashboard({ params }: Pick<PageProps<"/[lang]/account">, "params"
           </form>
         </PageHeader>
 
-        <div className="mx-auto flex w-full max-w-[1000px] flex-col gap-10 px-5 py-12 md:px-8 md:py-16">
-          <section className="flex flex-col gap-5 rounded-[1.75rem] border border-line bg-white p-6 md:p-8">
+        <div className="mx-auto flex w-full max-w-[1000px] flex-col gap-6 px-5 py-8 md:px-8 md:py-12">
+          <section className="flex flex-col gap-5 rounded-[1.75rem] border border-line bg-white p-6 md:p-6">
             <h2 className="font-display text-2xl font-bold">{a.detailsTitle}</h2>
             <ProfileForm lang={lang} dict={dict} name={profile.full_name} phone={profile.phone} email={profile.email || user.email} />
           </section>
@@ -153,7 +153,7 @@ const fillName = (t: string, name: string) => t.replace("{name}", name);
 
 export default function AccountPage(props: PageProps<"/[lang]/account">) {
   return (
-    <Suspense fallback={<main id="main" className="flex flex-1 items-center justify-center p-10 text-muted">…</main>}>
+    <Suspense fallback={<main id="main" className="flex flex-1 items-center justify-center p-7 text-muted">…</main>}>
       <Dashboard params={props.params} />
     </Suspense>
   );

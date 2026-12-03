@@ -76,7 +76,7 @@ export function PageHeader({
       {breadcrumbs && <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(breadcrumbs)} />}
       <Navbar lang={lang} nav={dict.nav} />
 
-      <div id="content" tabIndex={-1} className="relative mx-auto flex max-w-[1240px] scroll-mt-4 flex-col gap-5 px-5 pb-14 pt-4 outline-none md:px-8 md:pb-20 md:pt-8">
+      <div id="content" tabIndex={-1} className="relative mx-auto flex max-w-[1240px] scroll-mt-4 flex-col gap-5 px-5 pb-9 pt-4 outline-none md:px-8 md:pb-14 md:pt-8">
         <BackButton label={dict.common.back} root={`/${lang}`} />
         <nav aria-label={dict.common.breadcrumb}>
           <ol className="flex flex-wrap items-center gap-x-2 gap-y-1 text-sm text-iris-200">
@@ -102,11 +102,11 @@ export function PageHeader({
         <p className="text-sm font-semibold uppercase tracking-wider text-ember-soft">
           {eyebrow}
         </p>
-        <h1 className="max-w-4xl font-display text-[2.25rem] font-bold leading-[1.08] tracking-tight text-white sm:text-5xl lg:text-6xl">
+        <h1 className="max-w-4xl font-display text-[1.875rem] font-bold leading-[1.08] tracking-tight text-white sm:text-4xl lg:text-5xl">
           {title}
         </h1>
         {sub && (
-          <p className="max-w-2xl text-base leading-7 text-iris-100/90 md:text-lg">{sub}</p>
+          <p className="max-w-2xl text-base leading-7 text-iris-100/90 md:text-[1.0625rem]">{sub}</p>
         )}
         {children}
       </div>

@@ -13,14 +13,14 @@ export function NotFoundContent() {
   return (
     <main id="main" className="relative flex flex-1 items-center overflow-hidden bg-gradient-to-br from-iris-900 via-iris-800 to-iris-950 text-iris-50">
       <div className="pointer-events-none absolute -right-24 -top-24 size-[420px] animate-drift rounded-full bg-[radial-gradient(circle,rgba(242,96,43,.3),transparent_65%)]" />
-      <div className="relative mx-auto flex w-full max-w-[960px] flex-col gap-10 px-5 py-20 md:px-8">
+      <div className="relative mx-auto flex w-full max-w-[960px] flex-col gap-6 px-5 py-12 md:px-8">
         <p className="font-display text-7xl font-bold text-ember-soft md:text-8xl">404</p>
         {(["en", "ta"] as const).map((l, n) => {
           const Heading = n === 0 ? "h1" : "h2";
           return (
           <section key={l} lang={l} className="flex flex-col gap-4">
-            <Heading className="font-display text-3xl font-bold text-white md:text-5xl">{t[l].title}</Heading>
-            <p className="text-base text-iris-100 md:text-lg">{t[l].text}</p>
+            <Heading className="font-display text-2xl font-bold text-white md:text-4xl">{t[l].title}</Heading>
+            <p className="text-base text-iris-100 md:text-[1.0625rem]">{t[l].text}</p>
             <nav aria-label={t[l].title} className="flex flex-wrap gap-3">
               {[
                 ["", t[l].home],

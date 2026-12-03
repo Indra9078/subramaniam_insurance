@@ -11,13 +11,13 @@ export function Contact({ lang, dict }: { lang: string; dict: Dictionary }) {
   return (
     <section
       id="contact"
-      className="mx-auto flex w-full max-w-[1240px] scroll-mt-4 flex-col gap-10 px-5 py-14 md:px-8 md:py-24 lg:flex-row lg:gap-12"
+      className="mx-auto flex w-full max-w-[1240px] scroll-mt-4 flex-col gap-6 px-5 py-9 md:px-8 md:py-16 lg:flex-row lg:gap-8"
     >
       <div className="flex min-w-0 flex-1 flex-col gap-5">
-        <h2 className="font-display text-[2rem] font-bold leading-[1.1] tracking-tight md:text-[3.25rem]">
+        <h2 className="font-display text-[1.625rem] font-bold leading-[1.1] tracking-tight md:text-4xl">
           {c.title}
         </h2>
-        <p className="text-base leading-7 text-muted md:text-lg">{c.sub}</p>
+        <p className="text-base leading-7 text-muted md:text-[1.0625rem]">{c.sub}</p>
         <div className="flex flex-wrap gap-3">
           <Button href={site.phoneHref} variant="dark">
             {c.call}
@@ -33,7 +33,7 @@ export function Contact({ lang, dict }: { lang: string; dict: Dictionary }) {
         </p>
       </div>
 
-      <div className="min-w-0 flex-1 rounded-[2rem] border border-line bg-white p-6 shadow-[0_30px_60px_rgba(43,35,80,.12)] md:p-9">
+      <div className="min-w-0 flex-1 rounded-[2rem] border border-line bg-white p-6 shadow-[0_30px_60px_rgba(43,35,80,.12)] md:p-7">
         <LeadForm kind="callback" lang={lang} dict={dict} waHref={wa} />
       </div>
     </section>

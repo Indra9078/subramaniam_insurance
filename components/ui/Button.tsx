@@ -4,12 +4,13 @@ import type { ReactNode } from "react";
 
 type Variant = "primary" | "light" | "dark" | "outline" | "outlineLight";
 
+/** Frosted-glass buttons. `light` and `outline` are frost on a light page; `outlineLight` is clear glass for dark bands. */
 const variants: Record<Variant, string> = {
-  primary: "btn-sheen text-white",
-  light: "bg-white text-iris-900 hover:bg-iris-50",
-  dark: "bg-ink text-white hover:bg-iris-900",
-  outline: "border border-line bg-white text-ink hover:border-ink",
-  outlineLight: "border border-iris-200/55 text-iris-50 hover:bg-white/10",
+  primary: "gb gb-ember",
+  light: "gb",
+  dark: "gb gb-dark",
+  outline: "gb",
+  outlineLight: "gb gb-clear",
 };
 
 type ButtonProps = {
@@ -29,7 +30,7 @@ export function Button({
     <Link
       href={href}
       className={clsx(
-        "inline-flex min-h-12 items-center justify-center rounded-full px-7 text-base font-semibold transition-colors",
+        "rounded-full px-7 text-base font-semibold",
         variants[variant],
         className,
       )}

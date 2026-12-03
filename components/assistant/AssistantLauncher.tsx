@@ -76,7 +76,7 @@ export function AssistantLauncher(props: {
         onClick={show}
         aria-expanded={open}
         aria-controls="assistant-panel"
-        className={`fixed bottom-[84px] right-4 z-30 inline-flex min-h-12 items-center gap-2 rounded-full bg-iris-900 px-4 text-sm font-semibold text-white shadow-[0_10px_30px_rgba(43,35,80,.35)] transition-transform hover:scale-105 md:bottom-24 md:right-6 ${open ? "invisible" : ""}`}
+        className={`gb gb-dark fixed bottom-24 right-6 z-30 hidden items-center gap-2 rounded-full px-4 text-sm font-semibold text-white transition-transform hover:scale-105 md:inline-flex ${open ? "invisible" : ""}`}
       >
         <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
           <path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12Z" />
@@ -90,7 +90,7 @@ export function AssistantLauncher(props: {
           role="dialog"
           aria-modal="false"
           aria-labelledby="assistant-title"
-          className="fixed inset-0 z-50 flex flex-col overflow-hidden bg-paper md:inset-auto md:bottom-6 md:right-6 md:h-[min(680px,calc(100vh-3rem))] md:w-[400px] md:rounded-[1.5rem] md:border md:border-line md:shadow-[0_30px_80px_rgba(27,26,31,.25)]"
+          className="glass-panel fixed inset-x-2 bottom-2 top-[10dvh] z-50 flex flex-col overflow-hidden rounded-[28px] pb-[env(safe-area-inset-bottom)] md:inset-auto md:bottom-6 md:right-6 md:h-[min(680px,calc(100vh-3rem))] md:w-[400px] md:pb-0"
         >
           <AssistantPanel {...props} onClose={close} headingRef={headingRef} />
         </div>

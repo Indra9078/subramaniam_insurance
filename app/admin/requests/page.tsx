@@ -33,13 +33,13 @@ async function Requests({ searchParams }: { searchParams: PageProps<"/admin/requ
 
   return (
     <>
-      <nav aria-label="Filter requests" className="mb-5 flex flex-wrap gap-2">
+      <nav aria-label="Filter requests" className="seg mb-5 max-w-full overflow-x-auto">
         {["all", ...statuses].map((s) => (
           <Link
             key={s}
             href={s === "all" ? "/admin/requests" : `/admin/requests?status=${s}`}
             aria-current={filter === s ? "page" : undefined}
-            className={`inline-flex min-h-10 items-center gap-2 rounded-full px-4 text-sm font-semibold ${filter === s ? "bg-ink text-white" : "border border-line bg-white"}`}
+            className="gap-2 whitespace-nowrap text-sm"
           >
             {s === "all" ? "All" : label[s as keyof typeof label]}
             <span className={`rounded-full px-2 text-xs ${s === "new" && counts[s] > 0 ? "bg-ember text-white" : "bg-black/10"}`}>{counts[s]}</span>

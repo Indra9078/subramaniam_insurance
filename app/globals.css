@@ -280,3 +280,344 @@ html.theme-sunset body {
     radial-gradient(900px 380px at 100% 0%, rgba(255, 170, 90, 0.22), transparent 70%),
     var(--color-paper);
 }
+
+/* =========================================================================
+   Frosted glass system (iOS-style)
+   -------------------------------------------------------------------------
+   Buttons, tabs, chips, bars and sheets share one look: translucent fill,
+   background blur + saturation, a bright top edge and a soft sheen. Colour is
+   tinted per variant. Everything falls back to solid colours when the device
+   has no backdrop blur, or the visitor prefers reduced transparency.
+   Sizes adapt by themselves: touch targets grow on phones (--tap), the blur is
+   lighter on small screens, and bars respect the phone's safe areas.
+   ========================================================================= */
+:root {
+  --tap: 46px;
+  --glass-blur: 18px;
+  --g-ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+@media (pointer: coarse) {
+  :root {
+    --tap: clamp(48px, 11.5vw, 56px);
+  }
+}
+@media (max-width: 640px) {
+  :root {
+    --glass-blur: 14px;
+  }
+}
+@media (min-width: 1800px) {
+  html {
+    font-size: 106.25%;
+  }
+}
+
+/* A soft colour wash behind everything, so the glass has something to frost. */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    radial-gradient(640px 420px at 92% 6%, rgba(255, 138, 91, 0.2), transparent 70%),
+    radial-gradient(720px 520px at 4% 46%, rgba(142, 124, 255, 0.18), transparent 70%),
+    radial-gradient(560px 420px at 78% 92%, rgba(95, 212, 164, 0.13), transparent 70%);
+}
+html.theme-sunset body::before {
+  background:
+    radial-gradient(640px 420px at 92% 4%, rgba(255, 170, 70, 0.3), transparent 70%),
+    radial-gradient(720px 520px at 2% 50%, rgba(255, 110, 90, 0.16), transparent 70%),
+    radial-gradient(560px 420px at 80% 94%, rgba(255, 200, 120, 0.2), transparent 70%);
+}
+
+/* ---- Variant variables (default: frost on a light page) ---------------- */
+.gb,
+.gb-ember,
+.gb-dark,
+.gb-green,
+.gb-clear,
+.btn-sheen,
+:is(a, button, label).rounded-full:is(.bg-ink, .bg-white, .bg-\[\#1f7a46\], .border-line, .bg-white\/10, [class*="border-iris-200"], [class*="border-white"]):not([class*="size-"]) {
+  --g-bg: linear-gradient(180deg, rgba(255, 255, 255, 0.82), rgba(255, 255, 255, 0.46));
+  --g-solid: #ffffff;
+  --g-ink: #1b1a1f;
+  --g-border: rgba(255, 255, 255, 0.95);
+  --g-ring: rgba(27, 26, 31, 0.1);
+  --g-shadow: rgba(94, 60, 160, 0.2);
+  --g-sheen: rgba(255, 255, 255, 0.7);
+}
+html.theme-sunset :is(.gb, a, button, label) {
+  --g-shadow: rgba(186, 60, 15, 0.22);
+}
+
+/* ---- Base glass button -------------------------------------------------- */
+.gb,
+.btn-sheen,
+:is(a, button, label).rounded-full:is(.bg-ink, .bg-white, .bg-\[\#1f7a46\], .border-line, .bg-white\/10, [class*="border-iris-200"], [class*="border-white"]):not([class*="size-"]) {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  min-height: var(--tap);
+  align-items: center;
+  justify-content: center;
+  color: var(--g-ink);
+  background: var(--g-bg);
+  background-size: auto;
+  border: 1px solid var(--g-border);
+  -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(170%);
+  backdrop-filter: blur(var(--glass-blur)) saturate(170%);
+  box-shadow:
+    0 0 0 1px var(--g-ring),
+    inset 0 1.5px 0 rgba(255, 255, 255, 0.75),
+    inset 0 -1px 0 rgba(255, 255, 255, 0.16),
+    0 10px 24px var(--g-shadow);
+  animation: none;
+  transition:
+    transform 0.18s var(--g-ease),
+    box-shadow 0.22s,
+    filter 0.22s;
+  -webkit-tap-highlight-color: transparent;
+}
+/* The bright "wet" highlight across the top, kept behind the label. */
+.gb::after,
+.btn-sheen::after,
+:is(a, button, label).rounded-full:is(.bg-ink, .bg-white, .bg-\[\#1f7a46\], .border-line, .bg-white\/10, [class*="border-iris-200"], [class*="border-white"]):not([class*="size-"])::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  left: 6%;
+  right: 6%;
+  top: 2px;
+  height: 44%;
+  border-radius: 999px;
+  background: linear-gradient(180deg, var(--g-sheen), rgba(255, 255, 255, 0));
+  pointer-events: none;
+}
+@media (hover: hover) {
+  .gb:hover,
+  .btn-sheen:hover,
+  :is(a, button, label).rounded-full:is(.bg-ink, .bg-white, .bg-\[\#1f7a46\], .border-line, .bg-white\/10, [class*="border-iris-200"], [class*="border-white"]):not([class*="size-"]):hover {
+    transform: translateY(-1px);
+    filter: brightness(1.06) saturate(1.05);
+  }
+}
+.gb:active,
+.btn-sheen:active,
+:is(a, button, label).rounded-full:is(.bg-ink, .bg-white, .bg-\[\#1f7a46\], .border-line, .bg-white\/10, [class*="border-iris-200"], [class*="border-white"]):not([class*="size-"]):active {
+  transform: scale(0.96);
+  transition-duration: 0.08s;
+}
+:is(.gb, .btn-sheen):disabled,
+button.rounded-full:disabled {
+  opacity: 0.65;
+  transform: none;
+}
+
+/* ---- Tints. Selectors carry an id-sized :not() so a variant always wins over
+        the Tailwind utilities that were on the element before. -------------- */
+:is(.gb-ember, .btn-sheen):not(#_) {
+  --g-bg: linear-gradient(180deg, rgba(214, 78, 26, 0.94), rgba(160, 48, 10, 0.96));
+  --g-solid: #b83b0b;
+  --g-ink: #ffffff;
+  --g-border: rgba(255, 205, 178, 0.7);
+  --g-ring: rgba(120, 32, 4, 0.35);
+  --g-shadow: rgba(186, 60, 15, 0.38);
+  --g-sheen: rgba(255, 226, 205, 0.5);
+}
+:is(.gb-dark, a.rounded-full.bg-ink, button.rounded-full.bg-ink):not([class*="size-"]):not(#_) {
+  --g-bg: linear-gradient(180deg, rgba(70, 56, 112, 0.9), rgba(27, 26, 31, 0.94));
+  --g-solid: #2b2350;
+  --g-ink: #ffffff;
+  --g-border: rgba(255, 255, 255, 0.26);
+  --g-ring: rgba(10, 6, 30, 0.4);
+  --g-shadow: rgba(30, 20, 70, 0.36);
+  --g-sheen: rgba(255, 255, 255, 0.3);
+}
+:is(.gb-green, a.rounded-full.bg-\[\#1f7a46\], button.rounded-full.bg-\[\#1f7a46\]):not([class*="size-"]):not(#_) {
+  --g-bg: linear-gradient(180deg, rgba(38, 140, 84, 0.94), rgba(20, 92, 52, 0.96));
+  --g-solid: #1f7a46;
+  --g-ink: #ffffff;
+  --g-border: rgba(190, 255, 215, 0.55);
+  --g-ring: rgba(8, 60, 30, 0.35);
+  --g-shadow: rgba(31, 122, 70, 0.4);
+  --g-sheen: rgba(220, 255, 235, 0.45);
+}
+/* Clear glass for use on the dark purple hero and bands. */
+:is(.gb-clear, a.rounded-full[class*="border-iris-200"], button.rounded-full[class*="border-iris-200"], a.rounded-full[class*="border-white"], button.rounded-full[class*="border-white"], a.rounded-full.bg-white\/10):not(.bg-ink):not([class*="size-"]):not(#_) {
+  --g-bg: linear-gradient(180deg, rgba(255, 255, 255, 0.26), rgba(255, 255, 255, 0.08));
+  --g-solid: #3a2f7a;
+  --g-ink: #ffffff;
+  --g-border: rgba(255, 255, 255, 0.45);
+  --g-ring: rgba(10, 6, 30, 0.25);
+  --g-shadow: rgba(10, 6, 30, 0.3);
+  --g-sheen: rgba(255, 255, 255, 0.45);
+}
+
+/* ---- Segmented tabs (language toggle, filters, log in / sign up) ---------- */
+.seg {
+  max-width: 100%;
+  gap: 2px;
+  padding: 4px;
+  border-radius: 999px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  --seg-ink: #4a4750;
+  --seg-thumb: linear-gradient(180deg, #ffffff, rgba(255, 255, 255, 0.72));
+  --seg-thumb-ink: #1b1a1f;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.7), rgba(255, 255, 255, 0.38));
+  border: 1px solid rgba(255, 255, 255, 0.95);
+  -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(170%);
+  backdrop-filter: blur(var(--glass-blur)) saturate(170%);
+  box-shadow:
+    0 0 0 1px rgba(27, 26, 31, 0.08),
+    inset 0 1.5px 0 rgba(255, 255, 255, 0.8),
+    0 8px 22px rgba(94, 60, 160, 0.16);
+}
+.seg::-webkit-scrollbar {
+  display: none;
+}
+.seg.seg-dark {
+  --seg-ink: rgba(255, 255, 255, 0.88);
+  --seg-thumb: linear-gradient(180deg, rgba(255, 255, 255, 0.95), rgba(255, 255, 255, 0.72));
+  --seg-thumb-ink: #2b2350;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.24), rgba(255, 255, 255, 0.08));
+  border-color: rgba(255, 255, 255, 0.4);
+  box-shadow:
+    0 0 0 1px rgba(10, 6, 30, 0.25),
+    inset 0 1.5px 0 rgba(255, 255, 255, 0.5),
+    0 8px 22px rgba(10, 6, 30, 0.3);
+}
+.seg > :is(a, button) {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  min-height: calc(var(--tap) - 10px);
+  min-width: calc(var(--tap) - 10px);
+  padding-inline: 1rem;
+  border-radius: 999px;
+  border: 0;
+  background: transparent;
+  color: var(--seg-ink);
+  font-weight: 600;
+  white-space: nowrap;
+  transition:
+    background 0.25s var(--g-ease),
+    color 0.2s,
+    box-shadow 0.25s,
+    transform 0.15s;
+  -webkit-tap-highlight-color: transparent;
+}
+.seg > :is(a, button):active {
+  transform: scale(0.96);
+}
+.seg > :is([aria-selected="true"], [aria-pressed="true"], [aria-current="true"], [aria-current="page"], .is-on) {
+  background: var(--seg-thumb);
+  color: var(--seg-thumb-ink);
+  box-shadow:
+    0 4px 14px rgba(20, 10, 50, 0.22),
+    inset 0 1px 0 #fff;
+}
+@media (hover: hover) {
+  .seg > :is(a, button):not([aria-selected="true"], [aria-pressed="true"], [aria-current="true"], [aria-current="page"], .is-on):hover {
+    background: rgba(255, 255, 255, 0.35);
+  }
+}
+
+/* ---- Panels: dock, menus, sheets ------------------------------------------ */
+.glass-panel {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.78), rgba(255, 255, 255, 0.5));
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  -webkit-backdrop-filter: blur(calc(var(--glass-blur) + 6px)) saturate(180%);
+  backdrop-filter: blur(calc(var(--glass-blur) + 6px)) saturate(180%);
+  box-shadow:
+    0 0 0 1px rgba(27, 26, 31, 0.07),
+    inset 0 1.5px 0 rgba(255, 255, 255, 0.85),
+    0 18px 44px rgba(43, 35, 80, 0.22);
+  color: #1b1a1f;
+}
+.glass-panel.glass-panel-dark {
+  background: linear-gradient(180deg, rgba(70, 56, 120, 0.72), rgba(34, 28, 61, 0.84));
+  border-color: rgba(255, 255, 255, 0.3);
+  box-shadow:
+    0 0 0 1px rgba(10, 6, 30, 0.4),
+    inset 0 1.5px 0 rgba(255, 255, 255, 0.35),
+    0 18px 44px rgba(10, 6, 30, 0.5);
+  color: #fff;
+}
+.dock-safe {
+  bottom: max(0.75rem, env(safe-area-inset-bottom));
+}
+
+/* ---- Fields get a light frosted look too ---------------------------------- */
+:is(input, select, textarea):not([type="checkbox"], [type="radio"], [type="file"], [type="hidden"], [type="range"]):not(#_) {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.88), rgba(255, 255, 255, 0.62));
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  border-color: rgba(110, 91, 224, 0.28);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.9);
+  font-size: max(1rem, 16px); /* 16px+ stops iOS from zooming the page on focus */
+}
+html.theme-sunset :is(input, select, textarea):not([type="checkbox"], [type="radio"], [type="file"], [type="hidden"], [type="range"]):not(#_) {
+  border-color: rgba(194, 65, 12, 0.3);
+}
+
+/* ---- Fallbacks -------------------------------------------------------------- */
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  :is(.gb, .btn-sheen, .seg, .glass-panel, a.rounded-full, button.rounded-full, label.rounded-full):not(#_) {
+    background: var(--g-solid, #fff);
+  }
+  .seg {
+    background: #fff;
+  }
+  .glass-panel {
+    background: #fff;
+  }
+  .glass-panel.glass-panel-dark {
+    background: #2b2350;
+  }
+}
+@media (prefers-reduced-transparency: reduce) {
+  :is(.gb, .btn-sheen, .seg, .glass-panel, a.rounded-full, button.rounded-full, label.rounded-full, input, select, textarea):not(#_) {
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+  .gb,
+  .btn-sheen,
+  :is(a, button, label).rounded-full:is(.bg-ink, .bg-white, .bg-\[\#1f7a46\], .border-line, .bg-white\/10, [class*="border-iris-200"], [class*="border-white"]):not([class*="size-"]) {
+    background: var(--g-solid);
+  }
+  .seg {
+    background: #fff;
+  }
+  .seg.seg-dark {
+    background: #3a2f7a;
+  }
+  .glass-panel {
+    background: #fff;
+  }
+  .glass-panel.glass-panel-dark {
+    background: #2b2350;
+  }
+}
+@media (forced-colors: active) {
+  .gb,
+  .btn-sheen,
+  .seg,
+  .glass-panel {
+    border: 1px solid ButtonText;
+    background: ButtonFace;
+    color: ButtonText;
+  }
+}
+
+/* Dock item accent for the assistant (dark enough on frosted white) */
+.gb-ember-text { color: #a8330a; }
+
+/* Layered so Tailwind's hidden / sm:inline-flex / md:flex utilities can still win */
+@layer base {
+  .seg { display: inline-flex; }
+  .gb, .btn-sheen,
+  :is(a, button, label).rounded-full:is(.bg-ink, .bg-white, .bg-\[\#1f7a46\], .border-line, .bg-white\/10, [class*="border-iris-200"], [class*="border-white"]):not([class*="size-"]) { display: inline-flex; }
+}

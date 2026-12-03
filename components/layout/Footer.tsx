@@ -2,6 +2,7 @@ import Link from "next/link";
 import { PlaceholderTag } from "@/components/ui/PlaceholderTag";
 import { site } from "@/lib/site";
 import { siteUrl, waLink } from "@/lib/whatsapp";
+import { MobileDock } from "@/components/layout/MobileDock";
 import { AssistantLauncher } from "@/components/assistant/AssistantLauncher";
 import type { AssistantDict } from "@/components/assistant/AssistantPanel";
 import { productInsurers, productSlugs } from "@/lib/products";
@@ -65,21 +66,16 @@ export function Footer({ lang, dict, waText }: { lang: string; dict: Dictionary;
           </nav>
         </div>
 
-      <nav
-        aria-label={actionBar.label}
-        className="fixed inset-x-0 bottom-0 z-30 grid grid-cols-3 gap-2 border-t border-line bg-white/95 px-3 pb-[max(0.5rem,env(safe-area-inset-bottom))] pt-2 shadow-[0_-8px_24px_rgba(27,26,31,.08)] backdrop-blur md:hidden"
-      >
-        <a href={site.phoneHref} className="flex min-h-12 items-center justify-center rounded-full bg-ink text-sm font-semibold text-white">
-          {actionBar.call}
-        </a>
-        <a href={wa} target="_blank" rel="noopener" className="flex min-h-12 items-center justify-center gap-1.5 rounded-full bg-[#1f7a46] text-sm font-semibold text-white">
-          <WhatsAppIcon className="size-4" />
-          {actionBar.whatsapp}
-        </a>
-        <Link href={`/${lang}/contact#contact`} className="btn-sheen flex min-h-12 items-center justify-center rounded-full text-sm font-semibold text-white">
-          {actionBar.enquire}
-        </Link>
-      </nav>
+      <MobileDock
+        label={actionBar.label}
+        call={actionBar.call}
+        whatsapp={actionBar.whatsapp}
+        enquire={actionBar.enquire}
+        assistant={dict.assistant.name}
+        phoneHref={site.phoneHref}
+        waHref={wa}
+        contactHref={`/${lang}/contact#contact`}
+      />
 
 
       <a
@@ -87,7 +83,7 @@ export function Footer({ lang, dict, waText }: { lang: string; dict: Dictionary;
         target="_blank"
         rel="noopener"
         aria-label={actionBar.whatsapp}
-        className="fixed bottom-6 right-6 z-30 hidden size-14 items-center justify-center rounded-full bg-[#1f7a46] text-white shadow-[0_10px_30px_rgba(31,122,70,.45)] transition-transform hover:scale-105 md:flex"
+        className="gb gb-green fixed bottom-6 right-6 z-30 hidden size-14 items-center justify-center rounded-full p-0 text-white transition-transform hover:scale-105 md:flex"
       >
         <WhatsAppIcon className="size-7" />
       </a>

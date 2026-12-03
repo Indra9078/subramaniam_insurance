@@ -104,6 +104,13 @@ Twelve client changes built and deployed together. Everything works before the n
 - Bugs found and fixed while building: scroll-reveal left streamed-in content invisible (now observes new content), orbit captions colliding with insurer badges, white text contrast on chart segments, long error messages overflowing on phones.
 - End-to-end test against the live project (2026-12-03, after the SQL was run and sign-ups enabled): 25 checks passed. Real sign-up with profile saved from the form, duplicate email refused, plan request sent and a second one for the same plan refused, property submitted and kept hidden while pending, 2 photos uploaded, admin saw it under Pending approval with the owner's contact, approved it and it went live with photos, visitor saw "Live on the site" and could no longer edit, admin updated a request and the visitor saw the status and note (also in Tamil), plan image upload and removal, dashboard counts updated. All test listings, photos and requests were deleted; the test account `e2e-test-...@example.com` must be deleted in Supabase Authentication > Users (the site cannot delete auth users). The 8 sample plans were loaded through the admin account. Supabase has "Confirm email" off for now (turn on before launch).
 
+## Stage 9: batch 2, frosted-glass UI (2026-12-03)
+- iPhone-style frosted glass on buttons and tabs across the public site and the admin: `gb` buttons (ember, dark, green, clear, frost), `seg` segmented tabs (language toggle, main nav, plan filters, log in / create account, admin nav and list filters), `glass-panel` surfaces (mobile menu, assistant, dock). Existing pill buttons are restyled by CSS so nothing was left flat.
+- Phones: a floating glass dock (Call, WhatsApp, Enquire, Vinu) replaces the flat bottom bar; the assistant opens as a bottom sheet; the floating "Need help?" button shows on tablets and up only.
+- Automatic sizing: touch size `--tap` grows on touch screens (48 to 56 px), blur is lighter on phones, safe-area insets respected, `dvh` for the sheet. No manual size control (as chosen).
+- Fallbacks: solid frosted look without `backdrop-filter`, `prefers-reduced-transparency`, and `forced-colors`.
+- Checked: lint, types, build; EN and TA at phone and desktop widths (no horizontal overflow); axe on public pages (no violations). Not checked here: admin pages visually (needs the admin login, password is not kept in the environment). Please look at /admin on a phone.
+
 ## Open items and risks
 
 - Tamil text is my translation. A native speaker must review it before launch.

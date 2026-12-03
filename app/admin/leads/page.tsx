@@ -20,13 +20,13 @@ async function LeadsList({ searchParams }: { searchParams: PageProps<"/admin/lea
 
   return (
     <>
-      <nav aria-label="Filter leads" className="mb-5 flex flex-wrap gap-2">
+      <nav aria-label="Filter leads" className="seg mb-5 max-w-full overflow-x-auto">
         {statuses.map((s) => (
           <Link
             key={s}
             href={s === "all" ? "/admin/leads" : `/admin/leads?status=${s}`}
             aria-current={filter === s ? "page" : undefined}
-            className={`inline-flex min-h-10 items-center rounded-full px-4 text-sm font-semibold capitalize ${filter === s ? "bg-ink text-white" : "border border-line bg-white"}`}
+            className="whitespace-nowrap text-sm capitalize"
           >
             {s}
           </Link>

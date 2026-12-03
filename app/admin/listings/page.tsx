@@ -24,13 +24,13 @@ async function ListingsTable({ searchParams }: { searchParams: PageProps<"/admin
 
   return (
     <>
-      <nav aria-label="Filter listings" className="mb-5 flex flex-wrap gap-2">
+      <nav aria-label="Filter listings" className="seg mb-5 max-w-full overflow-x-auto">
         {tabs.map((t) => (
           <Link
             key={t}
             href={t === "all" ? "/admin/listings" : `/admin/listings?status=${t}`}
             aria-current={filter === t ? "page" : undefined}
-            className={`inline-flex min-h-10 items-center gap-2 rounded-full px-4 text-sm font-semibold capitalize ${filter === t ? "bg-ink text-white" : "border border-line bg-white"}`}
+            className="gap-2 whitespace-nowrap text-sm capitalize"
           >
             {t === "pending" ? "Pending approval" : t}
             <span className={`rounded-full px-2 text-xs ${t === "pending" && counts[t] > 0 ? "bg-ember text-white" : "bg-black/10"}`}>{counts[t]}</span>

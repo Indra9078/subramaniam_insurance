@@ -37,20 +37,9 @@ export function Navbar({ lang, nav }: NavbarProps) {
           A. Subramaniam
         </Link>
 
-        <nav
-          aria-label="Main"
-          className="hidden gap-7 text-[15px] font-medium text-iris-100 lg:flex"
-        >
+        <nav aria-label="Main" className="seg seg-dark hidden lg:inline-flex">
           {links.map((l) => (
-            <Link
-              key={l.href}
-              href={l.href}
-              aria-current={isActive(l.href) ? "page" : undefined}
-              className={clsx(
-                "underline-offset-8 hover:text-white",
-                isActive(l.href) && "text-white underline decoration-ember-soft decoration-2",
-              )}
-            >
+            <Link key={l.href} href={l.href} aria-current={isActive(l.href) ? "page" : undefined} className="text-[15px]">
               {l.label}
             </Link>
           ))}
@@ -60,7 +49,7 @@ export function Navbar({ lang, nav }: NavbarProps) {
           <LanguageToggle lang={lang} label={nav.language} />
           <Link
             href={`/${lang}/contact`}
-            className="btn-sheen hidden min-h-11 items-center rounded-full px-5 text-[15px] font-semibold text-white sm:inline-flex"
+            className="gb gb-ember hidden rounded-full px-5 text-[15px] font-semibold sm:inline-flex"
           >
             {nav.call}
           </Link>
@@ -70,7 +59,7 @@ export function Navbar({ lang, nav }: NavbarProps) {
             aria-expanded={open}
             aria-controls="mobile-menu"
             aria-label={nav.menu}
-            className="flex size-11 items-center justify-center rounded-full border border-iris-200/45 bg-white/10 text-white lg:hidden"
+            className="gb gb-clear h-[var(--tap)] w-[var(--tap)] rounded-full p-0 lg:hidden"
           >
             <svg
               aria-hidden="true"
@@ -96,7 +85,7 @@ export function Navbar({ lang, nav }: NavbarProps) {
         <nav
           id="mobile-menu"
           aria-label="Mobile"
-          className="mx-5 mb-2 flex flex-col gap-1 rounded-3xl border border-iris-200/30 bg-iris-950/95 p-3 backdrop-blur lg:hidden"
+          className="glass-panel glass-panel-dark mx-5 mb-2 flex flex-col gap-1 rounded-[28px] p-3 lg:hidden"
         >
           {links.map((l) => (
             <Link
@@ -105,8 +94,8 @@ export function Navbar({ lang, nav }: NavbarProps) {
               onClick={() => setOpen(false)}
               aria-current={isActive(l.href) ? "page" : undefined}
               className={clsx(
-                "flex min-h-12 items-center rounded-2xl px-4 text-base font-medium text-iris-50 hover:bg-white/10",
-                isActive(l.href) && "bg-white/10",
+                "flex min-h-[var(--tap)] items-center rounded-2xl px-4 text-base font-medium text-iris-50 transition-colors hover:bg-white/10",
+                isActive(l.href) && "bg-white/20 font-semibold",
               )}
             >
               {l.label}
@@ -115,7 +104,7 @@ export function Navbar({ lang, nav }: NavbarProps) {
           <Link
             href={`/${lang}/contact`}
             onClick={() => setOpen(false)}
-            className="btn-sheen mt-1 flex min-h-12 items-center justify-center rounded-2xl px-4 text-base font-semibold text-white"
+            className="gb gb-ember mt-1 flex rounded-2xl px-4 text-base font-semibold"
           >
             {nav.call}
           </Link>

@@ -20,13 +20,7 @@ export function AuthForm({ lang, next, dict, initial = "login", linkError }: { l
   const message = state.error ? a.errors[state.error] : linkError && !state.info ? a.errors.link : "";
 
   const tab = (m: "login" | "signup", label: string) => (
-    <button
-      type="button"
-      role="tab"
-      aria-selected={mode === m}
-      onClick={() => setMode(m)}
-      className={`min-h-11 flex-1 rounded-full text-sm font-semibold transition-colors ${mode === m ? "bg-ink text-white" : "text-ink hover:bg-paper"}`}
-    >
+    <button type="button" role="tab" aria-selected={mode === m} onClick={() => setMode(m)} className="flex-1 text-sm">
       {label}
     </button>
   );
@@ -39,7 +33,7 @@ export function AuthForm({ lang, next, dict, initial = "login", linkError }: { l
 
   return (
     <div className="flex flex-col gap-6">
-      <div role="tablist" aria-label={a.loginTitle} className="flex gap-1 rounded-full border border-line bg-white p-1">
+      <div role="tablist" aria-label={a.loginTitle} className="seg w-full">
         {tab("login", a.tabLogin)}
         {tab("signup", a.tabSignup)}
       </div>

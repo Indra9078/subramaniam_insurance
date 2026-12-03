@@ -38,6 +38,7 @@ export default async function InsurancePage({ params }: PageProps<"/[lang]/insur
         eyebrow={ins.eyebrow}
         title={ins.title}
         sub={ins.sub}
+        bg="/images/insurance-bg.webp"
       />
       <Marquee items={[...insurers, dict.marquee]} />
       <div className="flex-1">

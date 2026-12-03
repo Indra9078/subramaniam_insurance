@@ -70,6 +70,7 @@ export default async function ProductPage({ params }: PageProps<"/[lang]/insuran
         eyebrow={p.name}
         title={p.title}
         sub={p.intro}
+        bg="/images/insurance-bg.webp"
       >
         <div className="flex flex-wrap items-center gap-2.5 text-sm">
           <span className="text-iris-200">{l.insurers}:</span>

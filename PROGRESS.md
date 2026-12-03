@@ -119,7 +119,7 @@ Twelve client changes built and deployed together. Everything works before the n
 
 ## Stage 9: batch 4 (2026-12-03)
 - Real working hours added (Mon–Sat 9 AM–6 PM, Sun 10 AM–5 PM) in the home contact block, the Contact page (day-by-day card) and the assistant.
-- Contact page now has a live Google map of the office plus an "Open in Google Maps" button; the Visit card links to the map. Only the written street address is still a placeholder.
+- Contact page now has a live Google map of the office plus an "Open in Google Maps" button; the Visit card links to the map. The written address is now real (Opp. Kanna Tiles Mart, near Indian Oil petrol bunk, Mettupalayam Main Road); its Tamil wording is mine and needs the native-speaker review.
 
 ## Open items and risks
 

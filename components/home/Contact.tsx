@@ -1,5 +1,4 @@
 import { Button } from "@/components/ui/Button";
-import { PlaceholderTag } from "@/components/ui/PlaceholderTag";
 import { LeadForm } from "@/components/forms/LeadForm";
 import { site } from "@/lib/site";
 import { waLink } from "@/lib/whatsapp";
@@ -27,7 +26,7 @@ export function Contact({ lang, dict }: { lang: string; dict: Dictionary }) {
           <Button href={wa}>{c.whatsapp}</Button>
         </div>
         <p className="text-sm leading-8 text-muted">
-          {c.office} <PlaceholderTag>{c.address}</PlaceholderTag>{" "}
+          {c.office} <span className="font-semibold text-ink">{c.address}</span>{" "}
           <a href={site.mapsHref} target="_blank" rel="noopener" className="font-semibold text-ember underline underline-offset-2">{c.mapOpen}</a>
           <br />
           {c.hours} <span className="font-semibold text-ink">{c.hoursValue}</span>

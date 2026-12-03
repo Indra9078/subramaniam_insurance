@@ -29,7 +29,7 @@ export default async function ContactPage({ params }: PageProps<"/[lang]/contact
     { t: c.call, d: cp.callD, v: site.phoneDisplay, href: site.phoneHref, cls: "bg-[#ffe9df]", ph: false },
     { t: c.whatsapp, d: cp.whatsappD, v: site.phoneDisplay, href: waLink(dict.whatsappText.general), cls: "bg-[#e7f5ec]", ph: false },
     { t: cp.email, d: cp.emailD, v: site.email, href: `mailto:${site.email}`, cls: "bg-iris-100", ph: false },
-    { t: cp.visit, d: cp.visitD, v: c.address, href: site.mapsHref, cls: "bg-[#fff3cf]", ph: true },
+    { t: cp.visit, d: cp.visitD, v: c.address, href: site.mapsHref, cls: "bg-[#fff3cf]", ph: false },
   ];
 
   return (

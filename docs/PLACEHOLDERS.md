@@ -16,9 +16,7 @@ console, `document.querySelectorAll('[data-placeholder]').length` should be `0` 
 | 4 | Portrait photo | About (top) | Add photo to `public/`, update `app/[lang]/about/page.tsx` |
 | 5 | Short personal story | Home → Why people trust me; About → My story | Dictionaries `why.story`, `about.story` |
 | 6 | Real numbers: years of experience, families served, claims assisted | Home hero (top); About | `components/home/Hero.tsx`, `app/[lang]/about/page.tsx` (only real, verifiable numbers) |
-| 7 | Office address and map link | Home and Contact page contact section; Contact → Visit card | Dictionaries `contact.address` |
-| 8 | Map | Contact page | `app/[lang]/contact/page.tsx` (embed or link) |
-| 9 | Working days and hours | Contact section; assistant → Talk to Mr. Subramaniam | Dictionaries `contact.hoursPh` |
+| 7 | Office street address (text only; the map pin and "Open in Google Maps" link are live) | Home and Contact page contact section; Contact → Visit card | Dictionaries `contact.address` |
 | 10 | Product details to confirm | Home → Insurance card | Dictionaries `services.confirm` (remove tag once confirmed) |
 | 11 | Property types and areas covered | Home → Real estate card; Real estate page header | Dictionaries `services.propConfirm`, `realEstate.areasPh` |
 | 12 | Which insurer for vehicle cover, and whether corporate / group cover is sold | Vehicle and Corporate product pages; assistant | `lib/products.ts` (`confirmed: true`) |

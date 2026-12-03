@@ -132,7 +132,8 @@
     "office": "Office",
     "address": "[Address and map link]",
     "hours": "Hours",
-    "hoursPh": "[Working days and hours]",
+    "hoursValue": "Mon–Sat 9 AM–6 PM · Sun 10 AM–5 PM",
+    "mapOpen": "Open in Google Maps",
     "form": {
       "name": "Your name",
       "phone": "Mobile number",
@@ -466,7 +467,9 @@
     "visit": "Visit",
     "visitD": "Meet me at the office.",
     "mapTitle": "Find the office",
-    "mapPh": "Map to add"
+    "mapFrame": "Map showing the office location",
+    "hoursTitle": "Working hours",
+    "days": [["Monday","9 AM–6 PM"],["Tuesday","9 AM–6 PM"],["Wednesday","9 AM–6 PM"],["Thursday","9 AM–6 PM"],["Friday","9 AM–6 PM"],["Saturday","9 AM–6 PM"],["Sunday","10 AM–5 PM"]]
   },
   "legal": {
     "updated": "Last updated",

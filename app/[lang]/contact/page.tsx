@@ -5,6 +5,7 @@ import { PageHeader } from "@/components/layout/PageHeader";
 import { Footer } from "@/components/layout/Footer";
 import { Contact } from "@/components/home/Contact";
 import { PageFaq } from "@/components/ui/PageFaq";
+import { Button } from "@/components/ui/Button";
 import { PlaceholderTag } from "@/components/ui/PlaceholderTag";
 import { site } from "@/lib/site";
 import { waLink } from "@/lib/whatsapp";
@@ -28,7 +29,7 @@ export default async function ContactPage({ params }: PageProps<"/[lang]/contact
     { t: c.call, d: cp.callD, v: site.phoneDisplay, href: site.phoneHref, cls: "bg-[#ffe9df]", ph: false },
     { t: c.whatsapp, d: cp.whatsappD, v: site.phoneDisplay, href: waLink(dict.whatsappText.general), cls: "bg-[#e7f5ec]", ph: false },
     { t: cp.email, d: cp.emailD, v: site.email, href: `mailto:${site.email}`, cls: "bg-iris-100", ph: false },
-    { t: cp.visit, d: cp.visitD, v: c.address, href: undefined, cls: "bg-[#fff3cf]", ph: true },
+    { t: cp.visit, d: cp.visitD, v: c.address, href: site.mapsHref, cls: "bg-[#fff3cf]", ph: true },
   ];
 
   return (
@@ -78,8 +79,30 @@ export default async function ContactPage({ params }: PageProps<"/[lang]/contact
           <h2 className="font-display text-[1.75rem] font-bold leading-tight tracking-tight md:text-4xl">
             {cp.mapTitle}
           </h2>
-          <div className="mt-7 flex h-64 items-center justify-center rounded-[2rem] border border-line bg-[linear-gradient(135deg,#e9e5ff,#f4f2ee)] md:h-80">
-            <PlaceholderTag>{cp.mapPh}</PlaceholderTag>
+          <div className="mt-7 grid gap-5 lg:grid-cols-[1fr_340px]">
+            <div className="h-72 overflow-hidden rounded-[2rem] border border-white/70 shadow-[0_14px_36px_rgba(60,40,120,.12)] md:h-96">
+              <iframe
+                title={cp.mapFrame}
+                src={site.mapsEmbed}
+                loading="lazy"
+                referrerPolicy="no-referrer-when-downgrade"
+                className="size-full border-0"
+              />
+            </div>
+            <div className="flex flex-col gap-4 rounded-[1.75rem] border border-line bg-white p-6">
+              <h3 className="font-display text-xl font-bold">{cp.hoursTitle}</h3>
+              <dl className="flex flex-col gap-2 text-[15px]">
+                {cp.days.map(([day, time]) => (
+                  <div key={day} className="flex justify-between gap-3">
+                    <dt className="text-muted">{day}</dt>
+                    <dd className="font-semibold">{time}</dd>
+                  </div>
+                ))}
+              </dl>
+              <Button href={site.mapsHref} variant="outline" className="mt-1 self-start">
+                {c.mapOpen}
+              </Button>
+            </div>
           </div>
         </section>
       </div>

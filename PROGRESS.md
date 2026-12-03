@@ -117,6 +117,10 @@ Twelve client changes built and deployed together. Everything works before the n
 - Every card is frosted glass: white cards, pastel tiles (insurance categories, contact, real estate, home bento), dark cards, chips and the orbit pills.
 - Glass buttons are softer and more translucent (lower contrast edges, rings and shadows); text stays at 4.5:1 or better.
 
+## Stage 9: batch 4 (2026-12-03)
+- Real working hours added (Mon–Sat 9 AM–6 PM, Sun 10 AM–5 PM) in the home contact block, the Contact page (day-by-day card) and the assistant.
+- Contact page now has a live Google map of the office plus an "Open in Google Maps" button; the Visit card links to the map. Only the written street address is still a placeholder.
+
 ## Open items and risks
 
 - Tamil text is my translation. A native speaker must review it before launch.

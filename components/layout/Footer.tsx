@@ -33,7 +33,7 @@ export function Footer({ lang, dict, waText }: { lang: string; dict: Dictionary;
     ) as AssistantDict["products"],
     insurers: productInsurers,
     types: dict.realEstate.types,
-    hours: { label: dict.contact.hours, ph: dict.contact.hoursPh },
+    hours: { label: dict.contact.hours, value: dict.contact.hoursValue },
     confirm: dict.products.labels.confirm,
     form: { contact: dict.contact, productForm: dict.productForm, propertyForm: dict.propertyForm },
   };

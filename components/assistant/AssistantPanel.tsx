@@ -19,7 +19,7 @@ export type AssistantDict = {
   products: Record<ProductSlug, { name: string; covers: string[]; suits: string[]; documents: string[] }>;
   insurers: Record<ProductSlug, { names: string[]; confirmed: boolean }>;
   types: Dictionary["realEstate"]["types"];
-  hours: { label: string; ph: string };
+  hours: { label: string; value: string };
   /** "To confirm" label for insurers the client has not confirmed yet. */
   confirm: string;
   form: LeadFormDict;
@@ -415,7 +415,7 @@ export function AssistantPanel({
             <Bubble>
               {a.talk}
               <span className="mt-1 block text-sm text-muted">
-                {d.hours.label} <PlaceholderTag>{d.hours.ph}</PlaceholderTag>
+                {d.hours.label} <strong className="font-semibold text-ink">{d.hours.value}</strong>
               </span>
             </Bubble>
           ),

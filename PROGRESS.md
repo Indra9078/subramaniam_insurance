@@ -163,3 +163,4 @@ Twelve client changes built and deployed together. Everything works before the n
 - Insurance page and the four insurance category pages use the family photo header (`public/images/insurance-bg.webp`) via a new `bg` option on `PageHeader`.
 - Real estate pages (listing page and each listing) use the futuristic land/buildings photo header (`public/images/realestate-bg.webp`) with a teal tint (`bgTone="teal"` on `PageHeader`).
 - Contact page uses the warm window/phone photo header (`public/images/contact-bg.webp`, `bgTone="warm"`).
+- About page uses the indigo and gold study photo header (`public/images/about-bg.webp`, `bgTone="indigo"`). All four main pages now have their own photo header.

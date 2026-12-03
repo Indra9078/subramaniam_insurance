@@ -36,6 +36,8 @@ export default async function AboutPage({ params }: PageProps<"/[lang]/about">) 
         eyebrow={a.eyebrow}
         title={a.title}
         sub={a.sub}
+        bg="/images/about-bg.webp"
+        bgTone="indigo"
       />
       <div className="flex-1">
         <section className="mx-auto grid w-full max-w-[1240px] gap-10 px-5 py-14 md:px-8 md:py-24 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:gap-14">

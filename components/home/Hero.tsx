@@ -10,7 +10,7 @@ import type { Dictionary } from "@/app/[lang]/dictionaries";
 export function Hero({ lang, dict }: { lang: string; dict: Dictionary }) {
   const { hero } = dict;
   return (
-    <div className="relative overflow-hidden bg-[#0a3a6b] text-iris-50">
+    <div className="relative flex flex-col overflow-hidden bg-[#0a3a6b] text-iris-50 lg:h-[calc(100svh-4.5rem)] lg:min-h-[600px]">
       {/* Ice-blue marketing background (public/images/hero-ice.webp), softened with a slight blur and a navy scrim so the text stays readable. */}
       <Image
         src="/images/hero-ice.webp"
@@ -27,16 +27,16 @@ export function Hero({ lang, dict }: { lang: string; dict: Dictionary }) {
 
       <Navbar lang={lang} nav={dict.nav} />
 
-      <div id="content" tabIndex={-1} className="relative mx-auto flex max-w-[1240px] flex-col items-center gap-10 outline-none px-5 pb-16 pt-6 md:px-8 lg:flex-row lg:gap-12 lg:pb-28 lg:pt-10">
-        <div className="flex min-w-0 flex-1 flex-col gap-6 lg:gap-7">
+      <div id="content" tabIndex={-1} className="relative mx-auto flex w-full max-w-[1240px] flex-col items-center gap-10 px-5 pb-16 pt-6 outline-none md:px-8 lg:min-h-0 lg:flex-1 lg:flex-row lg:gap-12 lg:pb-6 lg:pt-2">
+        <div className="flex min-w-0 flex-1 flex-col gap-6 lg:gap-[clamp(.75rem,2.2vh,1.75rem)]">
           <div className="inline-flex items-center gap-2.5 self-start rounded-full border border-iris-200/35 bg-white/10 px-4 py-2 text-sm font-medium text-iris-100">
             <span className="size-2 shrink-0 rounded-full bg-ember-soft shadow-[0_0_10px_#ff8a5b]" />
             {hero.eyebrow}
           </div>
-          <h1 className="font-display text-[2.5rem] font-bold leading-[1.08] tracking-tight text-white sm:text-6xl lg:text-7xl">
+          <h1 className="font-display text-[2.5rem] font-bold leading-[1.08] tracking-tight text-white sm:text-6xl lg:text-[clamp(2.5rem,7.2vh,4.5rem)]">
             {hero.titleA} <span className="gradient-text">{hero.titleB}</span>
           </h1>
-          <p className="max-w-xl text-base leading-7 text-iris-100/90 md:text-lg">
+          <p className="max-w-xl text-base leading-7 text-iris-100/90 md:text-lg lg:text-[clamp(.95rem,2.1vh,1.125rem)] lg:leading-relaxed">
             {hero.sub}
           </p>
           <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:gap-3.5">
@@ -66,7 +66,7 @@ export function Hero({ lang, dict }: { lang: string; dict: Dictionary }) {
           </p>
         </div>
 
-        <div className="w-full max-w-[540px] flex-1">
+        <div className="w-full max-w-[540px] flex-1 lg:max-w-[min(540px,calc(100svh-12rem))]">
           <OrbitHero coreLabel={dict.orbit.core} label={dict.orbit.label} />
         </div>
       </div>

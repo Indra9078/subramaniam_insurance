@@ -164,3 +164,4 @@ Twelve client changes built and deployed together. Everything works before the n
 - Real estate pages (listing page and each listing) use the futuristic land/buildings photo header (`public/images/realestate-bg.webp`) with a teal tint (`bgTone="teal"` on `PageHeader`).
 - Contact page uses the warm window/phone photo header (`public/images/contact-bg.webp`, `bgTone="warm"`).
 - About page uses the indigo and gold study photo header (`public/images/about-bg.webp`, `bgTone="indigo"`). All four main pages now have their own photo header.
+- Home hero now fits one screen on desktop (lg+): hero height = viewport minus the orange marquee, content scales with viewport height, so the marquee sits flush at the bottom at 100% zoom (checked 1280x720 to 1920x1080, EN and TA).

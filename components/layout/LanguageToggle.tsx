@@ -31,7 +31,7 @@ export function LanguageToggle({
           hrefLang={code}
           lang={code}
           aria-current={code === lang ? "true" : undefined}
-          className="text-sm"
+          className="px-3 text-sm sm:px-4"
         >
           {text}
         </Link>

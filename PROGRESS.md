@@ -111,6 +111,12 @@ Twelve client changes built and deployed together. Everything works before the n
 - Fallbacks: solid frosted look without `backdrop-filter`, `prefers-reduced-transparency`, and `forced-colors`.
 - Checked: lint, types, build; EN and TA at phone and desktop widths (no horizontal overflow); axe on public pages (no violations). Not checked here: admin pages visually (needs the admin login, password is not kept in the environment). Please look at /admin on a phone.
 
+## Stage 9: batch 3 (2026-12-03)
+- Account is now an icon-only glass button at the top right of the header (all pages, label for screen readers), no longer in the main tabs.
+- Phone header compacted (smaller logo, tighter language toggle, 44 px icons) so nothing is clipped down to 320 px.
+- Every card is frosted glass: white cards, pastel tiles (insurance categories, contact, real estate, home bento), dark cards, chips and the orbit pills.
+- Glass buttons are softer and more translucent (lower contrast edges, rings and shadows); text stays at 4.5:1 or better.
+
 ## Open items and risks
 
 - Tamil text is my translation. A native speaker must review it before launch.

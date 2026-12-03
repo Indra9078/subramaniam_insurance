@@ -22,17 +22,16 @@ export function Navbar({ lang, nav }: NavbarProps) {
     { href: `/${lang}/real-estate`, label: nav.realEstate },
     { href: `/${lang}/about`, label: nav.about },
     { href: `/${lang}/contact`, label: nav.contact },
-    { href: `/${lang}/account`, label: nav.account },
   ];
   const isActive = (href: string) =>
     pathname === href || pathname.startsWith(`${href}/`);
 
   return (
     <header className="relative z-20">
-      <div className="mx-auto flex max-w-[1240px] items-center justify-between gap-3 px-5 py-5 md:px-8">
+      <div className="mx-auto flex max-w-[1240px] items-center justify-between gap-2 px-3 py-4 sm:gap-3 sm:px-5 sm:py-5 md:px-8">
         <Link
           href={`/${lang}`}
-          className="font-display text-xl font-bold text-white md:text-[22px]"
+          className="min-w-0 font-display text-[15px] font-bold leading-tight text-white sm:text-xl md:text-[22px]"
         >
           A. Subramaniam
         </Link>
@@ -45,7 +44,7 @@ export function Navbar({ lang, nav }: NavbarProps) {
           ))}
         </nav>
 
-        <div className="flex items-center gap-2 md:gap-3">
+        <div className="flex shrink-0 items-center gap-1 sm:gap-2 md:gap-3">
           <LanguageToggle lang={lang} label={nav.language} />
           <Link
             href={`/${lang}/contact`}
@@ -59,7 +58,7 @@ export function Navbar({ lang, nav }: NavbarProps) {
             aria-expanded={open}
             aria-controls="mobile-menu"
             aria-label={nav.menu}
-            className="gb gb-clear h-[var(--tap)] w-[var(--tap)] rounded-full p-0 lg:hidden"
+            className="hdr-icon gb gb-clear h-[var(--tap)] w-[var(--tap)] rounded-full p-0 lg:hidden"
           >
             <svg
               aria-hidden="true"
@@ -78,6 +77,18 @@ export function Navbar({ lang, nav }: NavbarProps) {
               )}
             </svg>
           </button>
+          <Link
+            href={`/${lang}/account`}
+            aria-label={nav.account}
+            title={nav.account}
+            aria-current={isActive(`/${lang}/account`) ? "page" : undefined}
+            className="hdr-icon gb gb-clear h-[var(--tap)] w-[var(--tap)] rounded-full p-0"
+          >
+            <svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round">
+              <circle cx="12" cy="8" r="4" />
+              <path d="M4 20c1.2-3.6 4.2-5.5 8-5.5s6.8 1.9 8 5.5" />
+            </svg>
+          </Link>
         </div>
       </div>
 
@@ -85,7 +96,7 @@ export function Navbar({ lang, nav }: NavbarProps) {
         <nav
           id="mobile-menu"
           aria-label="Mobile"
-          className="glass-panel glass-panel-dark mx-5 mb-2 flex flex-col gap-1 rounded-[28px] p-3 lg:hidden"
+          className="glass-panel glass-panel-dark mx-3 mb-2 flex flex-col sm:mx-5 gap-1 rounded-[28px] p-3 lg:hidden"
         >
           {links.map((l) => (
             <Link

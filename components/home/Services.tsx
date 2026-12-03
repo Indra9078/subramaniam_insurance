@@ -3,9 +3,9 @@ import { PlaceholderTag } from "@/components/ui/PlaceholderTag";
 import type { Dictionary } from "@/app/[lang]/dictionaries";
 
 const bentoStyles = [
-  "bg-[#ffe9df]",
-  "bg-[#e7f5ec]",
-  "bg-iris-100",
+  "tint-glass tint-peach",
+  "tint-glass tint-mint",
+  "tint-glass tint-iris",
 ];
 
 export function Services({ lang, dict }: { lang: string; dict: Dictionary }) {

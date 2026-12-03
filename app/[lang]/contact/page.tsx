@@ -42,6 +42,8 @@ export default async function ContactPage({ params }: PageProps<"/[lang]/contact
         eyebrow={cp.eyebrow}
         title={cp.title}
         sub={cp.sub}
+        bg="/images/contact-bg.webp"
+        bgTone="warm"
       />
       <div className="flex-1">
         <section className="mx-auto w-full max-w-[1240px] px-5 pt-14 md:px-8 md:pt-20">

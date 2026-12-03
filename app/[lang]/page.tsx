@@ -3,7 +3,7 @@ import { getDictionary, hasLocale } from "./dictionaries";
 import { Footer } from "@/components/layout/Footer";
 import { insurers } from "@/lib/site";
 import { Marquee } from "@/components/ui/Marquee";
-import { Hero } from "@/components/home/Hero";
+import { Hero, HeroOrbitStrip } from "@/components/home/Hero";
 import { Services } from "@/components/home/Services";
 import { HowItWorks } from "@/components/home/HowItWorks";
 import { WhyTrust } from "@/components/home/WhyTrust";
@@ -28,6 +28,7 @@ export default async function HomePage({ params }: PageProps<"/[lang]">) {
       <main id="main" className="flex flex-1 flex-col">
       <Hero lang={lang} dict={dict} />
       <Marquee items={[...insurers, dict.marquee]} />
+      <HeroOrbitStrip dict={dict} />
       <div className="flex-1">
         <Services lang={lang} dict={dict} />
         <HowItWorks dict={dict} />

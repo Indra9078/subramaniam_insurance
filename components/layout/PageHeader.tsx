@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import type { ReactNode } from "react";
+import { BackButton } from "@/components/ui/BackButton";
 import { Navbar } from "@/components/layout/Navbar";
 import type { Dictionary } from "@/app/[lang]/dictionaries";
 import { jsonLd } from "@/lib/meta";
@@ -52,6 +53,7 @@ export function PageHeader({
       <Navbar lang={lang} nav={dict.nav} />
 
       <div id="content" tabIndex={-1} className="relative mx-auto flex max-w-[1240px] scroll-mt-4 flex-col gap-5 px-5 pb-14 pt-4 outline-none md:px-8 md:pb-20 md:pt-8">
+        <BackButton label={dict.common.back} root={`/${lang}`} />
         <nav aria-label={dict.common.breadcrumb}>
           <ol className="flex flex-wrap items-center gap-x-2 gap-y-1 text-sm text-iris-200">
             {trail.map((c, i) => {

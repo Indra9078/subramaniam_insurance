@@ -182,6 +182,7 @@
     }
   },
   "common": {
+    "back": "Back",
     "home": "Home",
     "learnMore": "Learn more",
     "viewAll": "View all",
@@ -703,6 +704,12 @@
     "tryIt": "Try the assistant"
   },
   "plans": {
+    "audienceLabel": "Who is it for",
+    "allInsurers": "All insurers",
+    "categoryTitle": "Plans in this category",
+    "categorySub": "Pick a plan to see the details, or ask me which one suits you.",
+    "noMatch": "No plans match these filters.",
+    "audience": {"all": "Everyone", "individual": "Individual", "family": "Family", "senior": "Senior citizens"},
     "title": "Insurance plans",
     "sub": "Browse plans from the insurers I work with. Open a plan to see the details and request it.",
     "all": "All plans",

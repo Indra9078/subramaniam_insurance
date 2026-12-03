@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { Suspense, type ReactNode } from "react";
+import { BackButton } from "@/components/ui/BackButton";
 import { AdminNav } from "./AdminNav";
 import { signOut } from "@/app/admin/actions";
 
@@ -32,7 +33,8 @@ export function AdminShell({ children }: { children: ReactNode }) {
           </Suspense>
         </div>
       </header>
-      <main className="mx-auto w-full max-w-[1180px] flex-1 px-4 py-8 md:px-6 md:py-10">
+      <main className="mx-auto flex w-full max-w-[1180px] flex-1 flex-col px-4 py-8 md:px-6 md:py-10">
+        <BackButton label="Back" root="/admin" tone="light" className="mb-5" />
         {children}
       </main>
     </>

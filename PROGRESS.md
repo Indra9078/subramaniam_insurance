@@ -154,3 +154,8 @@ Twelve client changes built and deployed together. Everything works before the n
 - Plan sheet: https://claude.ai/artifact/9mJ7HSBqCNtZyZCcJFsRDJ
 - Home page design canvas: https://claude.ai/artifact/N38mQMDiY7wQEcRG1tyHTf
 - Repo: https://github.com/Indra9078/subramaniam_insurance
+
+### Stage 9, batch 6 (back buttons, category plans, Star Health)
+- Glass `BackButton` on every inner public/account page (in `PageHeader`) and on admin sub-pages (in `AdminShell`); goes to the previous page on this site, else the parent section.
+- Insurance category pages (`/insurance/health|life|vehicle|corporate`) now list that category's plans, with Insurer and "Who is it for" (individual / family / senior) filters; the same filters are on `/insurance`. Audience is mapped by plan slug in `lib/plan-audience.ts`.
+- 8 more Star Health plans written (EN + TA): Senior Citizens Red Carpet, Young Star, Women Care, Health Premier, Medi Classic, Arogya Sanjeevani, Diabetes Safe, Hospital Cash. Definitions in `docs/insurer-plans.json`; loading them into the database needs the admin sign-in.

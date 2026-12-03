@@ -12,7 +12,8 @@ import { FaqList } from "@/components/ui/FaqList";
 import { PlaceholderTag } from "@/components/ui/PlaceholderTag";
 import { isProductSlug, productAccent, productInsurers, productSlugs } from "@/lib/products";
 import { pageMetadata } from "@/lib/meta";
-import { getFaqs } from "@/lib/data";
+import { getFaqs, getPlans } from "@/lib/data";
+import { PlanBrowser } from "@/components/insurance/PlanBrowser";
 
 export function generateStaticParams() {
   return productSlugs.map((product) => ({ product }));
@@ -47,7 +48,8 @@ function ListCard({ title, items, className }: { title: string; items: string[];
 export default async function ProductPage({ params }: PageProps<"/[lang]/insurance/[product]">) {
   const { lang, product } = await params;
   if (!hasLocale(lang) || !isProductSlug(product)) notFound();
-  const [dict, allFaqs] = await Promise.all([getDictionary(lang), getFaqs()]);
+  const [dict, allFaqs, allPlans] = await Promise.all([getDictionary(lang), getFaqs(), getPlans()]);
+  const plans = allPlans.filter((x) => x.category === product);
   const p = dict.products.items[product];
   const faqs = allFaqs
     .filter((f) => f.category === product)
@@ -81,6 +83,17 @@ export default async function ProductPage({ params }: PageProps<"/[lang]/insuran
       </PageHeader>
 
       <div className="flex-1">
+        {plans.length > 0 && (
+          <section id="plans" className="mx-auto w-full max-w-[1240px] scroll-mt-4 px-5 pt-14 md:px-8 md:pt-20">
+            <h2 className="font-display text-[1.75rem] font-bold leading-[1.1] tracking-tight md:text-4xl">
+              {dict.plans.categoryTitle} ({plans.length})
+            </h2>
+            <p className="mt-3 max-w-2xl text-muted">{dict.plans.categorySub}</p>
+            <div className="mt-7">
+              <PlanBrowser lang={lang} plans={plans} dict={dict} lockCategory={product} />
+            </div>
+          </section>
+        )}
         <section className="mx-auto grid w-full max-w-[1240px] gap-5 px-5 py-14 md:px-8 md:py-20 lg:grid-cols-3">
           <ListCard title={l.covers} items={p.covers} className={productAccent[product]} />
           <ListCard title={l.suits} items={p.suits} className="border border-line bg-white" />

@@ -248,6 +248,280 @@
   }
  },
  {
+  "slug": "star-senior-citizens-red-carpet",
+  "category": "health",
+  "insurer": "Star Health Insurance",
+  "motif": "sun",
+  "badge": "shield",
+  "featured": true,
+  "en": {
+   "name": "Star Senior Citizens Red Carpet Health Insurance Policy",
+   "summary": "Health cover for ages 60 to 75, with lifelong renewal.",
+   "desc": "A policy designed for senior citizens aged 60 to 75, with constant premium and lifelong renewal. It is available on an individual or floater basis. Details are from the insurer's own website; benefits, limits and premiums depend on the policy terms, so confirm with your advisor before buying.",
+   "features": [
+    "Entry age 60 to 75 years, with lifelong renewal",
+    "Individual or floater basis; 1, 2 or 3 year terms",
+    "Sum insured from ₹1 lakh up to ₹25 lakh",
+    "Pre-hospitalisation 30 days; post-hospitalisation up to 7% of the hospital expenses",
+    "Room rent up to ₹10,000 for the highest sum insured",
+    "30% co-payment on all claims",
+    "Waiting period of 12 months for pre-existing diseases"
+   ]
+  },
+  "ta": {
+   "name": "Star Senior Citizens Red Carpet Health Insurance Policy",
+   "summary": "60 முதல் 75 வயதினருக்கான உடல்நல காப்பீடு, வாழ்நாள் புதுப்பித்தலுடன்.",
+   "desc": "60 முதல் 75 வயதுள்ள மூத்த குடிமக்களுக்காக வடிவமைக்கப்பட்ட பாலிசி; நிலையான பிரீமியம் மற்றும் வாழ்நாள் புதுப்பித்தலுடன். தனிநபர் அல்லது குடும்ப அடிப்படையில் கிடைக்கும். விவரங்கள் காப்பீட்டு நிறுவனத்தின் இணையதளத்தில் இருந்து எடுக்கப்பட்டவை; பலன்கள், வரம்புகள் மற்றும் பிரீமியம் பாலிசி விதிமுறைகளைப் பொறுத்தது, வாங்கும் முன் ஆலோசகரிடம் உறுதிப்படுத்தவும்.",
+   "features": [
+    "சேரும் வயது 60 முதல் 75, வாழ்நாள் புதுப்பித்தலுடன்",
+    "தனிநபர் அல்லது குடும்ப அடிப்படை; 1, 2 அல்லது 3 ஆண்டு காலம்",
+    "காப்பீட்டு தொகை ₹1 லட்சம் முதல் ₹25 லட்சம் வரை",
+    "மருத்துவமனைக்கு முன் 30 நாட்கள்; பின் மருத்துவமனை செலவுகளில் 7% வரை",
+    "அதிகபட்ச காப்பீட்டு தொகைக்கு அறை வாடகை ₹10,000 வரை",
+    "அனைத்து கிளைம்களுக்கும் 30% இணை-செலுத்தல்",
+    "முன்பே உள்ள நோய்களுக்கு 12 மாத காத்திருப்பு"
+   ]
+  }
+ },
+ {
+  "slug": "star-young-star",
+  "category": "health",
+  "insurer": "Star Health Insurance",
+  "motif": "star",
+  "badge": "heart",
+  "featured": false,
+  "en": {
+   "name": "Young Star Insurance Policy",
+   "summary": "Health cover made for young adults aged 18 to 40, alone or with family.",
+   "desc": "A health plan for young adults covering hospitalisation, day care procedures and pre and post hospital costs, with a focus on wellness and preventive care. Details are from the insurer's own website; benefits, limits and premiums depend on the policy terms, so confirm with your advisor before buying.",
+   "features": [
+    "Entry age 18 to 40 years",
+    "Individual or floater basis",
+    "Up to 3 dependent children (91 days to 25 years) on floater",
+    "Pre-hospitalisation 60 days; post-hospitalisation 90 days",
+    "Single private A/C room covered",
+    "Wellness and preventive health check-up benefits"
+   ]
+  },
+  "ta": {
+   "name": "Young Star Insurance Policy",
+   "summary": "18 முதல் 40 வயது இளைஞர்களுக்கான உடல்நல காப்பீடு, தனியாகவோ குடும்பத்துடனோ.",
+   "desc": "மருத்துவமனை தங்குதல், பகல்நேர சிகிச்சைகள் மற்றும் முன்/பின் செலவுகளை உள்ளடக்கும் இளைஞர்களுக்கான உடல்நல திட்டம்; ஆரோக்கியம் மற்றும் தடுப்பு பராமரிப்பில் கவனத்துடன். விவரங்கள் காப்பீட்டு நிறுவனத்தின் இணையதளத்தில் இருந்து எடுக்கப்பட்டவை; பலன்கள், வரம்புகள் மற்றும் பிரீமியம் பாலிசி விதிமுறைகளைப் பொறுத்தது, வாங்கும் முன் ஆலோசகரிடம் உறுதிப்படுத்தவும்.",
+   "features": [
+    "சேரும் வயது 18 முதல் 40",
+    "தனிநபர் அல்லது குடும்ப அடிப்படை",
+    "குடும்ப அடிப்படையில் 3 சார்ந்த குழந்தைகள் வரை (91 நாள் முதல் 25 வயது)",
+    "மருத்துவமனைக்கு முன் 60 நாட்கள்; பின் 90 நாட்கள்",
+    "தனி ஏசி அறை காப்பீடு",
+    "ஆரோக்கியம் மற்றும் தடுப்பு உடல்நல பரிசோதனை பலன்கள்"
+   ]
+  }
+ },
+ {
+  "slug": "star-women-care",
+  "category": "health",
+  "insurer": "Star Health Insurance",
+  "motif": "ribbon",
+  "badge": "heart",
+  "featured": false,
+  "en": {
+   "name": "Star Women Care Insurance Policy",
+   "summary": "A health plan for women with maternity, newborn and women-specific critical illness cover.",
+   "desc": "A specialised health plan for women covering maternity benefits, newborn care and critical illnesses specific to women, with wellness benefits such as regular health check-ups. Details are from the insurer's own website; benefits, limits and premiums depend on the policy terms, so confirm with your advisor before buying.",
+   "features": [
+    "Individual cover for women aged 18 to 75 years",
+    "Floater needs at least one woman aged 18 to 75 in the family",
+    "Up to 3 dependent children (91 days to 25 years) on floater",
+    "Sum insured from ₹5 lakh up to ₹1 crore",
+    "Maternity and newborn care benefits",
+    "Pre-hospitalisation 60 days; post-hospitalisation 90 days; terms of 1, 2 or 3 years"
+   ]
+  },
+  "ta": {
+   "name": "Star Women Care Insurance Policy",
+   "summary": "பிரசவம், பிறந்த குழந்தை மற்றும் பெண்களுக்கான தீவிர நோய் காப்பீட்டுடன் பெண்களுக்கான திட்டம்.",
+   "desc": "பிரசவ நன்மைகள், பிறந்த குழந்தை பராமரிப்பு மற்றும் பெண்களுக்கே உரிய தீவிர நோய்களை உள்ளடக்கும் சிறப்பு திட்டம்; வழக்கமான உடல்நல பரிசோதனை போன்ற ஆரோக்கிய பலன்களுடன். விவரங்கள் காப்பீட்டு நிறுவனத்தின் இணையதளத்தில் இருந்து எடுக்கப்பட்டவை; பலன்கள், வரம்புகள் மற்றும் பிரீமியம் பாலிசி விதிமுறைகளைப் பொறுத்தது, வாங்கும் முன் ஆலோசகரிடம் உறுதிப்படுத்தவும்.",
+   "features": [
+    "18 முதல் 75 வயது பெண்களுக்கு தனிநபர் காப்பீடு",
+    "குடும்ப அடிப்படைக்கு குடும்பத்தில் 18 முதல் 75 வயது பெண் ஒருவராவது தேவை",
+    "குடும்ப அடிப்படையில் 3 சார்ந்த குழந்தைகள் வரை (91 நாள் முதல் 25 வயது)",
+    "காப்பீட்டு தொகை ₹5 லட்சம் முதல் ₹1 கோடி வரை",
+    "பிரசவம் மற்றும் பிறந்த குழந்தை பராமரிப்பு பலன்கள்",
+    "மருத்துவமனைக்கு முன் 60 நாட்கள்; பின் 90 நாட்கள்; 1, 2 அல்லது 3 ஆண்டு காலம்"
+   ]
+  }
+ },
+ {
+  "slug": "star-health-premier",
+  "category": "health",
+  "insurer": "Star Health Insurance",
+  "motif": "cross",
+  "badge": "star",
+  "featured": false,
+  "en": {
+   "name": "Star Health Premier Insurance Policy",
+   "summary": "High sum insured options for individuals and families who want wide cover.",
+   "desc": "A comprehensive plan with high sum insured options, covering in-patient and day care treatment, pre and post hospital costs, for individuals or families. Details are from the insurer's own website; benefits, limits and premiums depend on the policy terms, so confirm with your advisor before buying.",
+   "features": [
+    "Individual or floater basis (up to 2 adults and 3 children)",
+    "Sum insured from ₹10 lakh up to ₹1 crore",
+    "Terms of 1, 2 or 3 years",
+    "Pre-hospitalisation 60 days; post-hospitalisation 90 days",
+    "Room rent up to 1% of the sum insured, maximum ₹20,000 a day",
+    "20% co-payment if the age at entry is above 65"
+   ]
+  },
+  "ta": {
+   "name": "Star Health Premier Insurance Policy",
+   "summary": "பரந்த காப்பீடு விரும்பும் தனிநபர்கள் மற்றும் குடும்பங்களுக்கு உயர் காப்பீட்டு தொகை விருப்பங்கள்.",
+   "desc": "உயர் காப்பீட்டு தொகை விருப்பங்களுடன், உள்நோயாளி மற்றும் பகல்நேர சிகிச்சை, முன்/பின் மருத்துவமனை செலவுகளை தனிநபர் அல்லது குடும்பத்துக்கு உள்ளடக்கும் பரந்த திட்டம். விவரங்கள் காப்பீட்டு நிறுவனத்தின் இணையதளத்தில் இருந்து எடுக்கப்பட்டவை; பலன்கள், வரம்புகள் மற்றும் பிரீமியம் பாலிசி விதிமுறைகளைப் பொறுத்தது, வாங்கும் முன் ஆலோசகரிடம் உறுதிப்படுத்தவும்.",
+   "features": [
+    "தனிநபர் அல்லது குடும்ப அடிப்படை (2 பெரியவர்கள் மற்றும் 3 குழந்தைகள் வரை)",
+    "காப்பீட்டு தொகை ₹10 லட்சம் முதல் ₹1 கோடி வரை",
+    "1, 2 அல்லது 3 ஆண்டு காலம்",
+    "மருத்துவமனைக்கு முன் 60 நாட்கள்; பின் 90 நாட்கள்",
+    "அறை வாடகை காப்பீட்டு தொகையின் 1% வரை, நாளுக்கு அதிகபட்சம் ₹20,000",
+    "சேரும் வயது 65க்கு மேல் இருந்தால் 20% இணை-செலுத்தல்"
+   ]
+  }
+ },
+ {
+  "slug": "star-medi-classic",
+  "category": "health",
+  "insurer": "Star Health Insurance",
+  "motif": "cross",
+  "badge": "cross",
+  "featured": false,
+  "en": {
+   "name": "Star Medi Classic Insurance Policy",
+   "summary": "Simple individual hospital cover from age 5 months to 65 years, with bonus options.",
+   "desc": "An individual health policy that reimburses hospitalisation expenses from illness or accidental injury, with bonus options that can increase the sum insured. Details are from the insurer's own website; benefits, limits and premiums depend on the policy terms, so confirm with your advisor before buying.",
+   "features": [
+    "Entry age 5 months to 65 years (Gold plan: 16 days to 65 years)",
+    "Sum insured from ₹1.5 lakh up to ₹15 lakh (Gold plan up to ₹25 lakh)",
+    "Pre-hospitalisation 30 days; post-hospitalisation 60 days",
+    "Room rent up to 2% of the basic sum insured (₹5,000 a day)",
+    "Bonus options to increase the sum insured",
+    "10% co-payment if the age at entry is 61 or above"
+   ]
+  },
+  "ta": {
+   "name": "Star Medi Classic Insurance Policy",
+   "summary": "5 மாதம் முதல் 65 வயது வரை எளிய தனிநபர் மருத்துவமனை காப்பீடு, போனஸ் விருப்பங்களுடன்.",
+   "desc": "நோய் அல்லது விபத்து காயத்தால் ஏற்படும் மருத்துவமனை செலவுகளை திருப்பிச் செலுத்தும் தனிநபர் உடல்நல பாலிசி; காப்பீட்டு தொகையை உயர்த்தக்கூடிய போனஸ் விருப்பங்களுடன். விவரங்கள் காப்பீட்டு நிறுவனத்தின் இணையதளத்தில் இருந்து எடுக்கப்பட்டவை; பலன்கள், வரம்புகள் மற்றும் பிரீமியம் பாலிசி விதிமுறைகளைப் பொறுத்தது, வாங்கும் முன் ஆலோசகரிடம் உறுதிப்படுத்தவும்.",
+   "features": [
+    "சேரும் வயது 5 மாதம் முதல் 65 (கோல்ட் திட்டம்: 16 நாள் முதல் 65)",
+    "காப்பீட்டு தொகை ₹1.5 லட்சம் முதல் ₹15 லட்சம் வரை (கோல்ட் திட்டம் ₹25 லட்சம் வரை)",
+    "மருத்துவமனைக்கு முன் 30 நாட்கள்; பின் 60 நாட்கள்",
+    "அறை வாடகை அடிப்படை காப்பீட்டு தொகையின் 2% வரை (நாளுக்கு ₹5,000)",
+    "காப்பீட்டு தொகையை உயர்த்த போனஸ் விருப்பங்கள்",
+    "சேரும் வயது 61 அல்லது அதற்கு மேல் இருந்தால் 10% இணை-செலுத்தல்"
+   ]
+  }
+ },
+ {
+  "slug": "star-arogya-sanjeevani",
+  "category": "health",
+  "insurer": "Star Health Insurance",
+  "motif": "cross",
+  "badge": "shield",
+  "featured": false,
+  "en": {
+   "name": "Arogya Sanjeevani Policy (Star Health)",
+   "summary": "An affordable standard health policy with AYUSH and cataract cover.",
+   "desc": "An affordable, standard health plan covering hospitalisation, day care procedures and pre and post hospital costs, including AYUSH treatments, modern treatments and cataract surgery. Details are from the insurer's own website; benefits, limits and premiums depend on the policy terms, so confirm with your advisor before buying.",
+   "features": [
+    "Entry age 18 to 65 years",
+    "Individual or floater basis; one-year term",
+    "Sum insured from ₹50,000 to ₹10 lakh, in steps of ₹50,000",
+    "Pre-hospitalisation 30 days; post-hospitalisation 60 days",
+    "Room rent up to 2% of the sum insured, maximum ₹5,000 a day",
+    "5% co-payment on each claim; 36 months wait for pre-existing diseases"
+   ]
+  },
+  "ta": {
+   "name": "Arogya Sanjeevani Policy (Star Health)",
+   "summary": "ஆயுஷ் மற்றும் கண்புரை காப்பீட்டுடன் குறைந்த செலவில் நிலையான உடல்நல பாலிசி.",
+   "desc": "மருத்துவமனை தங்குதல், பகல்நேர சிகிச்சைகள் மற்றும் முன்/பின் செலவுகளை, ஆயுஷ் சிகிச்சைகள், நவீன சிகிச்சைகள் மற்றும் கண்புரை அறுவை உட்பட உள்ளடக்கும் குறைந்த செலவு நிலையான திட்டம். விவரங்கள் காப்பீட்டு நிறுவனத்தின் இணையதளத்தில் இருந்து எடுக்கப்பட்டவை; பலன்கள், வரம்புகள் மற்றும் பிரீமியம் பாலிசி விதிமுறைகளைப் பொறுத்தது, வாங்கும் முன் ஆலோசகரிடம் உறுதிப்படுத்தவும்.",
+   "features": [
+    "சேரும் வயது 18 முதல் 65",
+    "தனிநபர் அல்லது குடும்ப அடிப்படை; ஓராண்டு காலம்",
+    "காப்பீட்டு தொகை ₹50,000 முதல் ₹10 லட்சம் வரை, ₹50,000 படிகளில்",
+    "மருத்துவமனைக்கு முன் 30 நாட்கள்; பின் 60 நாட்கள்",
+    "அறை வாடகை காப்பீட்டு தொகையின் 2% வரை, நாளுக்கு அதிகபட்சம் ₹5,000",
+    "ஒவ்வொரு கிளைமுக்கும் 5% இணை-செலுத்தல்; முன்பே உள்ள நோய்களுக்கு 36 மாத காத்திருப்பு"
+   ]
+  }
+ },
+ {
+  "slug": "star-diabetes-safe",
+  "category": "health",
+  "insurer": "Star Health Insurance",
+  "motif": "pulse",
+  "badge": "heart",
+  "featured": false,
+  "en": {
+   "name": "Star Diabetes Safe Insurance Policy",
+   "summary": "Hospital cover designed for people living with diabetes.",
+   "desc": "A health policy for people with diabetes, covering hospital stays, treatment and related complications, with cover starting without the usual wait for diabetes under Plan A. Details are from the insurer's own website; benefits, limits and premiums depend on the policy terms, so confirm with your advisor before buying.",
+   "features": [
+    "Entry age 18 to 65 years",
+    "Individual basis, or a floater for a family of 2",
+    "Pre-hospitalisation 30 days; post-hospitalisation 60 days",
+    "Single standard A/C room covered",
+    "No waiting period for diabetes and its complications under Plan A",
+    "Cover for regular hospital care linked to diabetes"
+   ]
+  },
+  "ta": {
+   "name": "Star Diabetes Safe Insurance Policy",
+   "summary": "நீரிழிவு உள்ளவர்களுக்காக வடிவமைக்கப்பட்ட மருத்துவமனை காப்பீடு.",
+   "desc": "நீரிழிவு உள்ளவர்களுக்கான உடல்நல பாலிசி; மருத்துவமனை தங்குதல், சிகிச்சை மற்றும் தொடர்புடைய சிக்கல்களை உள்ளடக்கும்; திட்டம் A-இல் நீரிழிவுக்கு வழக்கமான காத்திருப்பு இல்லை. விவரங்கள் காப்பீட்டு நிறுவனத்தின் இணையதளத்தில் இருந்து எடுக்கப்பட்டவை; பலன்கள், வரம்புகள் மற்றும் பிரீமியம் பாலிசி விதிமுறைகளைப் பொறுத்தது, வாங்கும் முன் ஆலோசகரிடம் உறுதிப்படுத்தவும்.",
+   "features": [
+    "சேரும் வயது 18 முதல் 65",
+    "தனிநபர் அடிப்படை, அல்லது 2 உறுப்பினர் குடும்பத்துக்கு குடும்ப அடிப்படை",
+    "மருத்துவமனைக்கு முன் 30 நாட்கள்; பின் 60 நாட்கள்",
+    "தனி ஸ்டாண்டர்டு ஏசி அறை காப்பீடு",
+    "திட்டம் A-இல் நீரிழிவு மற்றும் அதன் சிக்கல்களுக்கு காத்திருப்பு இல்லை",
+    "நீரிழிவு தொடர்பான மருத்துவமனை பராமரிப்புக்கு காப்பீடு"
+   ]
+  }
+ },
+ {
+  "slug": "star-hospital-cash",
+  "category": "health",
+  "insurer": "Star Health Insurance",
+  "motif": "coins",
+  "badge": "coins",
+  "featured": false,
+  "en": {
+   "name": "Star Hospital Cash Insurance Policy",
+   "summary": "A fixed cash amount for every day you are in hospital, for individuals or families.",
+   "desc": "A policy that pays a lump sum for each day of hospitalisation caused by sickness or accidental injury, available for an individual or a family floater. The daily allowance starts from ₹1,000. Details are from the insurer's own website; benefits, limits and premiums depend on the policy terms, so confirm with your advisor before buying.",
+   "features": [
+    "Fixed daily cash for each day in hospital, from ₹1,000",
+    "Individual or family floater",
+    "Entry age 18 to 65 years; children from 91 days to 25 years on floater",
+    "Terms of 1, 2 or 3 years",
+    "Helps with the extra costs during a hospital stay",
+    "36 months wait for pre-existing diseases (Basic plan)"
+   ]
+  },
+  "ta": {
+   "name": "Star Hospital Cash Insurance Policy",
+   "summary": "மருத்துவமனையில் இருக்கும் ஒவ்வொரு நாளுக்கும் நிலையான பணம், தனிநபர் அல்லது குடும்பத்துக்கு.",
+   "desc": "நோய் அல்லது விபத்து காயத்தால் மருத்துவமனையில் இருக்கும் ஒவ்வொரு நாளுக்கும் ஒரே தொகை வழங்கும் பாலிசி; தனிநபர் அல்லது குடும்ப அடிப்படையில் கிடைக்கும். தினசரி தொகை ₹1,000 முதல் தொடங்கும். விவரங்கள் காப்பீட்டு நிறுவனத்தின் இணையதளத்தில் இருந்து எடுக்கப்பட்டவை; பலன்கள், வரம்புகள் மற்றும் பிரீமியம் பாலிசி விதிமுறைகளைப் பொறுத்தது, வாங்கும் முன் ஆலோசகரிடம் உறுதிப்படுத்தவும்.",
+   "features": [
+    "மருத்துவமனையில் இருக்கும் ஒவ்வொரு நாளுக்கும் நிலையான தினசரி பணம், ₹1,000 முதல்",
+    "தனிநபர் அல்லது குடும்ப அடிப்படை",
+    "சேரும் வயது 18 முதல் 65; குடும்ப அடிப்படையில் குழந்தைகள் 91 நாள் முதல் 25 வயது",
+    "1, 2 அல்லது 3 ஆண்டு காலம்",
+    "மருத்துவமனை தங்குதலின் கூடுதல் செலவுகளுக்கு உதவும்",
+    "முன்பே உள்ள நோய்களுக்கு 36 மாத காத்திருப்பு (அடிப்படை திட்டம்)"
+   ]
+  }
+ },
+ {
   "slug": "tata-sampoorna-raksha-promise",
   "category": "life",
   "insurer": "Tata AIA Life Insurance",

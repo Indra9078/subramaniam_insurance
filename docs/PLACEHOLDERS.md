@@ -15,7 +15,7 @@ console, `document.querySelectorAll('[data-placeholder]').length` should be `0` 
 | 3 | Certificates and awards | About → Registration | Dictionaries `about.certificatesPh` |
 | 4 | Portrait photo | About (top) | Add photo to `public/`, update `app/[lang]/about/page.tsx` |
 | 5 | Short personal story | Home → Why people trust me; About → My story | Dictionaries `why.story`, `about.story` |
-| 6 | Real numbers: years of experience, families served, claims assisted | Home hero (top); About | `components/home/Hero.tsx`, `app/[lang]/about/page.tsx` (only real, verifiable numbers) |
+| 6 | ~~Real numbers~~ Done: 20 years, 10,000 families, 1,000 claims, biggest claim ₹50 lakh (client supplied; keep them verifiable) | Home hero; About | `app/[lang]/dictionaries/*.json` (`why.stats`, `why.statValues`) |
 | 10 | Product details to confirm | Home → Insurance card | Dictionaries `services.confirm` (remove tag once confirmed) |
 | 11 | Property types and areas covered | Home → Real estate card; Real estate page header | Dictionaries `services.propConfirm`, `realEstate.areasPh` |
 | 12 | Which insurer for vehicle cover, and whether corporate / group cover is sold | Vehicle and Corporate product pages; assistant | `lib/products.ts` (`confirmed: true`) |

@@ -10,7 +10,6 @@ import { getTestimonials } from "@/lib/data";
 import { insurers } from "@/lib/site";
 import { pageMetadata } from "@/lib/meta";
 
-const statPlaceholders = ["[00]+", "[000]+", "[00]+"];
 const roleAccent = ["bg-[#ffe9df]", "bg-iris-100", "bg-[#e7f5ec]", "bg-[#fff3cf]"];
 
 export async function generateMetadata({ params }: PageProps<"/[lang]/about">): Promise<Metadata> {
@@ -54,7 +53,7 @@ export default async function AboutPage({ params }: PageProps<"/[lang]/about">) 
               {dict.why.stats.map((label, i) => (
                 <li key={label} className="min-w-[140px] flex-1 rounded-[22px] border border-line bg-white p-4">
                   <div className="font-display text-[1.3125rem] font-bold md:text-[1.75rem]">
-                    <PlaceholderTag>{statPlaceholders[i]}</PlaceholderTag>
+                    {dict.why.statValues[i]}
                   </div>
                   <div className="mt-2 text-sm text-muted">{label}</div>
                 </li>

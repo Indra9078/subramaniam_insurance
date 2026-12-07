@@ -2,7 +2,6 @@ import Image from "next/image";
 import { Navbar } from "@/components/layout/Navbar";
 import { OrbitHero } from "@/components/hero/OrbitHero";
 import { Button } from "@/components/ui/Button";
-import { PlaceholderTag } from "@/components/ui/PlaceholderTag";
 import { site } from "@/lib/site";
 import { waLink } from "@/lib/whatsapp";
 import type { Dictionary } from "@/app/[lang]/dictionaries";
@@ -48,13 +47,11 @@ export function Hero({ lang, dict }: { lang: string; dict: Dictionary }) {
               {hero.btnWhatsapp}
             </Button>
           </div>
-          <ul className="grid max-w-xl grid-cols-3 [@media(max-height:900px)]:max-md:hidden gap-2.5 sm:gap-3">
+          <ul className="grid max-w-xl grid-cols-4 gap-2 [@media(max-height:900px)]:max-md:hidden sm:gap-2.5">
             {dict.why.stats.map((label, i) => (
-              <li key={label} className="rounded-[18px] border border-iris-200/30 bg-white/10 p-3 backdrop-blur-sm sm:p-4">
-                <div className="font-display text-lg font-bold text-white sm:text-3xl">
-                  <PlaceholderTag tone="dark">{["[00]+", "[000]+", "[00]+"][i]}</PlaceholderTag>
-                </div>
-                <div className="mt-1.5 text-[11px] leading-snug text-iris-100 sm:text-sm">{label}</div>
+              <li key={label} className="rounded-[14px] border border-iris-200/30 bg-white/10 px-2.5 py-2.5 backdrop-blur-sm sm:px-3">
+                <div className="font-display text-base font-bold leading-tight text-white sm:whitespace-nowrap sm:text-xl">{dict.why.statValues[i]}</div>
+                <div className="mt-0.5 text-[11px] leading-tight text-iris-100 sm:text-xs">{label}</div>
               </li>
             ))}
           </ul>

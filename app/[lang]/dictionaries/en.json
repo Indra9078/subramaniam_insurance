@@ -99,7 +99,14 @@
     "stats": [
       "Years of experience",
       "Families served",
-      "Claims assisted"
+      "Claims assisted",
+      "Biggest claim"
+    ],
+    "statValues": [
+      "20",
+      "10,000",
+      "1,000",
+      "₹50 lakh"
     ]
   },
   "chat": {
@@ -470,7 +477,36 @@
     "mapTitle": "Find the office",
     "mapFrame": "Map showing the office location",
     "hoursTitle": "Working hours",
-    "days": [["Monday","9 AM⁠–⁠6 PM"],["Tuesday","9 AM⁠–⁠6 PM"],["Wednesday","9 AM⁠–⁠6 PM"],["Thursday","9 AM⁠–⁠6 PM"],["Friday","9 AM⁠–⁠6 PM"],["Saturday","9 AM⁠–⁠6 PM"],["Sunday","10 AM⁠–⁠5 PM"]]
+    "days": [
+      [
+        "Monday",
+        "9 AM⁠–⁠6 PM"
+      ],
+      [
+        "Tuesday",
+        "9 AM⁠–⁠6 PM"
+      ],
+      [
+        "Wednesday",
+        "9 AM⁠–⁠6 PM"
+      ],
+      [
+        "Thursday",
+        "9 AM⁠–⁠6 PM"
+      ],
+      [
+        "Friday",
+        "9 AM⁠–⁠6 PM"
+      ],
+      [
+        "Saturday",
+        "9 AM⁠–⁠6 PM"
+      ],
+      [
+        "Sunday",
+        "10 AM⁠–⁠5 PM"
+      ]
+    ]
   },
   "legal": {
     "updated": "Last updated",
@@ -710,7 +746,12 @@
     "categoryTitle": "Plans in this category",
     "categorySub": "Pick a plan to see the details, or ask me which one suits you.",
     "noMatch": "No plans match these filters.",
-    "audience": {"all": "Everyone", "individual": "Individual", "family": "Family", "senior": "Senior citizens"},
+    "audience": {
+      "all": "Everyone",
+      "individual": "Individual",
+      "family": "Family",
+      "senior": "Senior citizens"
+    },
     "title": "Insurance plans",
     "sub": "Browse plans from the insurers I work with. Open a plan to see the details and request it.",
     "all": "All plans",
